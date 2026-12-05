@@ -1,85 +1,75 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-04T10:45:36+00:00",
- "changed_at": "2026-12-04T10:45:36+00:00",
- "count": 16,
+ "fetched_at": "2026-12-05T02:59:45+00:00",
+ "changed_at": "2026-12-05T02:59:45+00:00",
+ "count": 14,
  "items": [
   {
-   "repo": "backnotprop/plannotator",
-   "desc": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-   "lang": "TypeScript",
-   "stars": "1,153",
+   "repo": "anthropics/formal-math",
+   "desc": "",
+   "lang": "Lean",
+   "stars": "761",
+   "topics": [],
+   "total_stars": 1932,
+   "homepage": "",
+   "readme": "formal-math Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`. | Project | Statement | Lean / Mathlib | |---|---|---| | `zeta23/` | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpög"
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": "2,050",
    "topics": [
-    "agents",
-    "claude-code",
-    "code-review",
-    "codex",
-    "obsidian",
-    "opencode"
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm"
    ],
-   "total_stars": 16448,
-   "homepage": "https://plannotator.ai",
-   "readme": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agent. &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Plannotator Inbox · Official site · Code Review · Visual HTML Skills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW:** Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants. P"
+   "total_stars": 45519,
+   "homepage": "https://heretic-project.org",
+   "readme": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship**, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC. &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Modify any LLM that you can run on your hardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the `quantization` option to `bnb_4bit` to en"
   },
   {
-   "repo": "google-labs-code/stitch-skills",
-   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "lang": "TypeScript",
-   "stars": "2,852",
-   "topics": [],
-   "total_stars": 16345,
-   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-   "readme": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. Prerequisites These skills require the **Stitch MCP** server (`https://stitch.googleapis.com/mcp`). Create a Stitch API key** at stitch.withgoogle.com (**Settings → API Keys**), or see the Stitch MCP Setup Instructions for OAuth / Google Cloud authentication. Add the `stitch` MCP server** for your agent below *(store API keys in your global/user config or environment variables — never commit keys to git)*: Antigravity — ~/.gemini/config/mcp_config.json Add to `~"
-  },
-  {
-   "repo": "GoogleChrome/modern-web-guidance-src",
-   "desc": "Keep your coding agent up to date with the latest web best practices",
-   "lang": "TypeScript",
-   "stars": "1,319",
-   "topics": [],
-   "total_stars": 12583,
-   "homepage": "https://goo.gle/modern-web-guidance",
-   "readme": "Modern Web Guidance (Source) This repo is the source repository for GoogleChrome/modern-web-guidance and includes the code and documentation for authoring, calibrating, and evaluating its contents. Modern Web Guidance** is a set of skills that embed web platform expertise, best practices, and browser compatibility data directly into your coding agents. It helps to steer your coding agents away from legacy patterns, and instead toward solutions that harness the power and capabilities of the modern web platform. See CONTRIBUTING.md and GOVERNANCE.md for how we work on the project and orientation of the codebase. Stewarded by the Google Chrome, Microsoft Edge, Mozilla Firefox, and MDN teams, al"
-  },
-  {
-   "repo": "n8n-io/nod",
-   "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-   "lang": "TypeScript",
-   "stars": "2,652",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
+   "lang": "Python",
+   "stars": "9,864",
    "topics": [
-    "agents",
-    "ai-agent",
-    "ai-assistant",
+    "ai-security",
     "anthropic",
-    "automation",
-    "browser-automation"
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd"
    ],
-   "total_stars": 6671,
-   "homepage": "https://nod.n8n.io/",
-   "readme": "It chases invoices, preps your calls and cancels trials, on real websites. It runs on your machine with the model you choose, and asks before it acts for you. macOS 14+ (Apple silicon or Intel ) · Windows 11 preview · Linux x64 preview · Free and open source · ChatGPT Plus or Pro, or an AI key On your machine · The hard ones · Memory · Your rules · Measured · Under the hood · Next · Answers · Get Nod · Build with us It gets on with the work across Gmail, Calendar, Slack, Notion, and the web, and asks before it speaks for you. Every morning, Nod reads your threads, your calendar, and the client's latest news, then writes a one-page brief for each call. It drafts the reply you owe from your ow"
+   "total_stars": 35345,
+   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+   "readme": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by **Sachin Sharma** — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What is this? `claude-bughunter` is a drop-in skill bundle for t"
   },
   {
-   "repo": "alibaba/open-code-review",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
-   "lang": "Go",
-   "stars": "1,511",
+   "repo": "zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": "4,676",
    "topics": [
-    "agent",
-    "agent-skills",
-    "code-review",
-    "code-review-assistant",
-    "harness",
-    "repository-level-context"
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin"
    ],
-   "total_stars": 58165,
-   "homepage": "https://open-codereview.ai",
-   "readme": "OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can r"
+   "total_stars": 22115,
+   "homepage": "https://autoclip.tv/",
+   "readme": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; AI Style Cloner (New) &nbsp;&middot;&nbsp; Template Gallery (36) &nbsp;&middot;&nbsp; Download &nbsp;&middot;&nbsp; Live Replays (v1.6) &nbsp;&middot;&nbsp; Showcase &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Por"
   },
   {
    "repo": "mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
    "lang": "Python",
-   "stars": "4,623",
+   "stars": "4,550",
    "topics": [
     "agent-skills",
     "artificial-intelligence",
@@ -88,150 +78,139 @@
     "command-line",
     "data-science"
    ],
-   "total_stars": 80483,
+   "total_stars": 80724,
    "homepage": "",
    "readme": "/last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.** This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace):** Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:** (`-g` installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, Open"
   },
   {
-   "repo": "ChromeDevTools/chrome-devtools-mcp",
-   "desc": "Chrome DevTools for coding agents",
-   "lang": "TypeScript",
-   "stars": "933",
+   "repo": "VoltAgent/awesome-design-md",
+   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "lang": "",
+   "stars": "3,289",
    "topics": [
-    "browser",
-    "chrome",
-    "chrome-devtools",
-    "debugging",
-    "devtools",
-    "mcp"
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page"
    ],
-   "total_stars": 60436,
-   "homepage": "https://developer.chrome.com/docs/devtools/agents",
-   "readme": "Chrome DevTools for agents Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. [Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles] Key features Get performance insights**: Uses Chrome DevTools to record traces a"
+   "total_stars": 133542,
+   "homepage": "https://getdesign.md/design-md-pro",
+   "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands"
   },
   {
-   "repo": "tradermonty/claude-trading-skills",
-   "desc": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-   "lang": "Python",
-   "stars": "1,089",
-   "topics": [],
-   "total_stars": 9701,
-   "homepage": "https://tradermonty.github.io/claude-trading-skills/",
-   "readme": "Claude Trading Skills Data handling:** Privacy policy · Security policy Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors. It is designed for investors who use long-term investing, ETFs, and dividend stocks as their core, while using disciplined swing trading as a satellite strategy when market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the workflows, checklis"
-  },
-  {
-   "repo": "ag-ui-protocol/ag-ui",
-   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "lang": "TypeScript",
-   "stars": "753",
-   "topics": [
-    "ag-ui-protocol",
-    "agent-frontend",
-    "agent-ui",
-    "agentic-workflow",
-    "ai-agents"
-   ],
-   "total_stars": 22597,
-   "homepage": "https://ag-ui.com",
-   "readme": "The open protocol that connects any agent to any app. Docs** · **Examples** · **Spec** · **Discord** AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.** Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack. [!IMPORTANT] AG-UI 1.0 is here.** T"
-  },
-  {
-   "repo": "meta/astryx",
-   "desc": "An open source design system that's fully customizable and agent ready",
-   "lang": "TypeScript",
-   "stars": "1,409",
-   "topics": [],
-   "total_stars": 34839,
-   "homepage": "http://astryx.atmeta.com",
-   "readme": "Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents working alongside them. Currently in Beta** · Built on React 19+ and StyleX Docs** · **Storybook** · **Sandbox** · **Contributing** · **Discord** Overview Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and "
-  },
-  {
-   "repo": "pookjw/HermesEnabler",
-   "desc": "Enable Hermès Watch Faces on any Apple Watch devices",
-   "lang": "Objective-C",
-   "stars": "248",
-   "topics": [],
-   "total_stars": 2795,
-   "homepage": "",
-   "readme": "HermesEnabler 2 English · Tiếng Việt · 한국어 · 简体中文 · 繁體中文 · 日本語 · Español · Français · Deutsch · Português Supported on watchOS 27.0 through 27.3 beta 1. If you’re using an unsupported watchOS version, use Clocky. Installation macOS On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode. Either way, the iPhone must be paired with the target Apple Watch, and the Watch must run a supported watchOS version. Install the IPA Download the IPA from Releases. Install Sideloadly on your Mac, connect your iPhone with a cable, and select it in Sideloadly. Drag the IPA into Sideloadly and enter your Apple ID. Turn off **Use automatic bundle ID**, set a fixed Bundle"
-  },
-  {
-   "repo": "we-promise/sure",
-   "desc": "The personal finance app for everyone (by everyone)",
-   "lang": "Ruby",
-   "stars": "929",
-   "topics": [],
-   "total_stars": 19074,
-   "homepage": "https://sure.am",
-   "readme": "Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Sure: The personal finance app for everyone Get involved: Discord • Website • Issues [!IMPORTANT] This repository is a community fork of the now-abandoned Maybe Finance project. Learn more in their final release doc. Backstory The Maybe Finance (archived/abandoned repo) team spent most of 2021–2022 building a full-featured personal finance and wealth management app. It even included an “Ask an Advisor” feature that connected users with a real CFP/CFA — all included with your subscription. The business end of things didn't work out, and so they stopped developing the app in mid-2023. After spending nearly $1 million on develo"
-  },
-  {
-   "repo": "obsidianmd/obsidian-skills",
-   "desc": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "lang": "Shell",
-   "stars": "2,175",
-   "topics": [
-    "agents",
-    "agentskills",
-    "bases",
-    "chatgpt",
-    "claude",
-    "claude-code"
-   ],
-   "total_stars": 56199,
-   "homepage": "",
-   "readme": "Agent Skills for use with Obsidian. These skills follow the Agent Skills specification, so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenCode, and many more. Installation Obsidian is an official plugin for Claude, ChatGPT, Dots, Cursor, Grok Bot, Hermes, and Kiro. Most other agents can install the skills from GitHub. Claude Add Obsidian from the official Claude plugin directory. For the Claude Code CLI use: From within a Claude Code session: To get new skills later, run `claude plugin update obsidian@obsidian-skills`. ChatGPT Add Obsidian from the ChatGPT plugin directory. Th"
-  },
-  {
-   "repo": "dream-num/univer",
-   "desc": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-   "lang": "TypeScript",
-   "stars": "675",
-   "topics": [
-    "board",
-    "collaboration",
-    "doc",
-    "docx",
-    "excel",
-    "offce365"
-   ],
-   "total_stars": 32529,
-   "homepage": "https://univer.ai",
-   "readme": "Build your own AI office with Univer Office SDK. Start with open-source Sheets and Docs, then connect your own application or agent. 🚀 Quick start · 💼 Workspace · 📚 Documentation · ⚖️ Feature comparison · 🌐 Website · 🎮 Showcase · 🔧 API Reference · 📝 Blog English · Français · Deutsch · Español · 简体中文 · 繁體中文 · 日本語 · 한국어 Table of contents 💡 What is Univer? Open-source capabilities 🚀 Build on the open-source foundation Quick start: an open-source spreadsheet editor Connect your application to editable content 🏗️ Explore the open-source architecture Give custom features clear boundaries Compose cross-feature edits and undo/redo Connect applications and agents through Facade APIs and events 🧩 Exte"
-  },
-  {
-   "repo": "kajisho5/ffmpeg-skill",
-   "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-   "lang": "Python",
-   "stars": "2,577",
+   "repo": "cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+   "lang": "HTML",
+   "stars": "4,880",
    "topics": [
     "agent-skills",
+    "claude-code",
+    "codex",
+    "data-visualization",
+    "diagrams",
+    "drawio"
+   ],
+   "total_stars": 79217,
+   "homepage": "https://diagramdesign.dev",
+   "readme": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.** Website · Gallery · Changelog** Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing npx skills add cathrynlavery/diagram-design Ask your agent in plain words: \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"* \"I need a quadrant showing Q2 projects by impact vs effort.\"* \"Give me a sequence of a bearer call with token refresh on 401.\"* \"Onboard diagram-design to https://yoursite.com\"* (pulls your palette and fonts so every diagram after this one matches your site) The agent picks the"
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "lang": "Python",
+   "stars": "4,236",
+   "topics": [],
+   "total_stars": 71021,
+   "homepage": "https://clianything.cc/",
+   "readme": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub**: `pip install cli-anything-hub` then `cli-hub install ` — browse, install, and manage all community-built CLIs. Want to add your own? Open a PR — the hub updates instantly. 🎬 See Demos**: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]**: Join us! Sign up to build a new CLI harness — once reviewed and merge"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "lang": "Shell",
+   "stars": "6,175",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills"
+   ],
+   "total_stars": 332872,
+   "homepage": "",
+   "readme": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry How it works It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, "
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "lang": "TypeScript",
+   "stars": "2,963",
+   "topics": [],
+   "total_stars": 16503,
+   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
+   "readme": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. Prerequisites These skills require the **Stitch MCP** server (`https://stitch.googleapis.com/mcp`). Create a Stitch API key** at stitch.withgoogle.com (**Settings → API Keys**), or see the Stitch MCP Setup Instructions for OAuth / Google Cloud authentication. Add the `stitch` MCP server** for your agent below *(store API keys in your global/user config or environment variables — never commit keys to git)*: Antigravity — ~/.gemini/config/mcp_config.json Add to `~"
+  },
+  {
+   "repo": "stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": "14,211",
+   "topics": [
+    "agent-ide",
     "ai-agents",
-    "audio-processing",
-    "captions",
+    "automation",
+    "bot",
     "claude-code",
     "codex"
    ],
-   "total_stars": 14142,
-   "homepage": "https://www.npmjs.com/package/ffmpeg-skill",
-   "readme": "Give your coding agent a video editor. Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output. No cloud · No API keys · Python standard library What you install and what it touches Website · Quick start · Use cases · Demos · Tools · MCP · npm &nbsp; &nbsp; English · 日本語 · 日本語（サイト） Use cases, end to end: a vertical short with captions · a podcast as an audiogram · cleaning a phone clip · a cut-down of a long recording · one master, several platforms · a talk from two cameras caption.py --animate pop --karaoke fit.py --aspect 9:16 --fit crop silence.py --threshold -35 loudness.py -I -14 --tp -1 Twelve clips edited by asking: colour, slow m"
+   "total_stars": 156628,
+   "homepage": "https://orca.dev",
+   "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orchestrate Agents"
   },
   {
-   "repo": "jiwoochris/artex-global",
-   "desc": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-2",
-   "lang": "Go",
-   "stars": "658",
+   "repo": "toeverything/AFFiNE",
+   "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "lang": "TypeScript",
+   "stars": "3,257",
    "topics": [
-    "ai-agent",
-    "autonomous-agents",
-    "blue-team",
-    "cybersecurity",
-    "detection-engineering",
-    "i18n"
+    "app",
+    "crdt",
+    "editor",
+    "electron",
+    "knowledge-base",
+    "markdown"
    ],
-   "total_stars": 5906,
+   "total_stars": 82408,
+   "homepage": "https://affine.pro",
+   "readme": "AFFiNE.Pro Write, Draw and Plan All at Once A privacy-focused, local-first, open-source, and ready-to-use alternative for Notion & Miro. One hyper-fused platform for wildly creative minds. Home Page | Discord | Live Demo | Blog | Documentation [![All Contributors][all-contributors-badge]](#contributors) [![TypeScript-version-icon]](https://www.typescriptlang.org/) Docs, canvas and tables are hyper-merged with AFFiNE - just like the word affine (əˈfʌɪn | a-fine). Getting started & staying tuned with us. Star us, and you will receive all release notifications from GitHub without any delay! What is AFFiNE AFFiNE is an open-source, all-in-one workspace and an operating system for all the buildin"
+  },
+  {
+   "repo": "yc-software/qm",
+   "desc": "Multiplayer agent harness for teams",
+   "lang": "TypeScript",
+   "stars": "440",
+   "topics": [
+    "ai",
+    "assistant",
+    "harness",
+    "qm"
+   ],
+   "total_stars": 16278,
+   "homepage": "https://labs.ycombinator.com/qm",
+   "readme": "A multiplayer agent harness for teams. In Slack and on the web.** Run it in your own cloud, with your own models and keys. Deploy · How it works · Security model · Customize · Contribute · Documentation Overview Most agents are designed like personal assistants. You can make one work for a whole team, but it quickly gets complex. QM is designed for teams. Everyone gets their own isolated workspace, and can also collaborate with the agent in channels, group messages, and projects. Each person and each room has its own scoped memory, files, keychain view, permissions, crons, web apps, and durable sandbox. Agents are always on. Each one has its own computer and memory, and keeps working on sche"
+  },
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "1,667",
+   "topics": [],
+   "total_stars": 21682,
    "homepage": "",
-   "readme": "ARTEX — Global Edition An autonomous penetration-testing system driven by LLM multi-agents** (Go backend + Next.js frontend) The UI and generated output default to English, and **can be switched to Korean, Chinese, Spanish or Japanese in Settings (System → Settings → Display language).** Changing the language also changes the language of agent-generated reports, summaries and chat replies. English · 한국어 · 中文 · Español · 日本語 🚨 Security & misuse warning — read this first This repository is published for use only within authorized environments, and only to build defensive and detection capabilities.** ARTEX is an autonomous offensive tool powerful enough to carry an attack from reconnaissance t"
+   "readme": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team K"
   }
  ]
 }
