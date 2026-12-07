@@ -1,31 +1,50 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-06T02:36:31+00:00",
- "changed_at": "2026-12-06T02:36:31+00:00",
- "count": 14,
+ "fetched_at": "2026-12-07T02:46:26+00:00",
+ "changed_at": "2026-12-07T02:46:26+00:00",
+ "count": 12,
  "items": [
   {
-   "repo": "Infisical/infisical",
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "lang": "TypeScript",
-   "stars": "499",
+   "repo": "Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": "1,170",
+   "topics": [],
+   "total_stars": 54174,
+   "homepage": "",
+   "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. &nbsp; Qwen4-35B-A3B | Pack | Size | Made for | | --- | --- | --- | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | Unsloth:** UD-Q4_K_XL, "
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": "276",
    "topics": [
-    "acme",
-    "agents",
-    "ai-agents",
-    "certificate-management",
-    "devsecops",
-    "environment-variables"
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
    ],
-   "total_stars": 32010,
-   "homepage": "https://infisical.com",
-   "readme": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring (Remote/SF) Introduction Infisical** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and configuration across every environment, with versioning, rota"
+   "total_stars": 91740,
+   "homepage": "https://bitcoincore.org/en/download",
+   "readme": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regu"
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": "427",
+   "topics": [],
+   "total_stars": 21440,
+   "homepage": "http://openworker.com",
+   "readme": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a pre"
   },
   {
    "repo": "jundot/omlx",
    "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
    "lang": "Python",
-   "stars": "81",
+   "stars": "306",
    "topics": [
     "apple-silicon",
     "inference-server",
@@ -34,127 +53,42 @@
     "mlx",
     "openai-api"
    ],
-   "total_stars": 24507,
+   "total_stars": 24782,
    "homepage": "https://omlx.ai",
    "readme": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本語 · Italiano Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar.* oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for r"
   },
   {
-   "repo": "unslothai/unsloth",
-   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-   "lang": "Python",
-   "stars": "181",
-   "topics": [
-    "agent",
-    "ai",
-    "chatgpt",
-    "deepseek",
-    "fine-tuning",
-    "gemma"
-   ],
-   "total_stars": 81251,
-   "homepage": "https://unsloth.ai",
-   "readme": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from Unsloth or GitHub Releases. Or if you prefer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image `unsloth/unsloth` is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. Community: Discord 𝕏 (Twitter) Reddit ⭐ Features Unsloth "
-  },
-  {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "1,125",
+   "repo": "jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": "304",
    "topics": [],
-   "total_stars": 340550,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
+   "total_stars": 3480,
+   "homepage": "https://basalt.jgulfo.com",
+   "readme": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements L"
   },
   {
-   "repo": "bitcoin/bitcoin",
-   "desc": "Bitcoin Core integration/staging tree",
-   "lang": "C++",
-   "stars": "307",
-   "topics": [
-    "bitcoin",
-    "c-plus-plus",
-    "cryptocurrency",
-    "cryptography",
-    "p2p"
-   ],
-   "total_stars": 91327,
-   "homepage": "https://bitcoincore.org/en/download",
-   "readme": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regu"
-  },
-  {
-   "repo": "Niko1221/Strata",
-   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "lang": "C++",
-   "stars": "804",
-   "topics": [],
-   "total_stars": 52076,
-   "homepage": "",
-   "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. &nbsp; Qwen4-35B-A3B | Pack | Size | Made for | | --- | --- | --- | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | Unsloth:** UD-Q4_K_XL, "
-  },
-  {
-   "repo": "ggml-org/llama.cpp",
-   "desc": "LLM inference in C/C++",
-   "lang": "C++",
-   "stars": "173",
-   "topics": [
-    "ggml"
-   ],
-   "total_stars": 137669,
-   "homepage": "https://llama.app",
-   "readme": "llama.cpp LLM inference in C/C++ v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API Description The main goal of `llama.cpp` is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The `llama.cpp` project is built on top of the ggml library. Quick start A few options to get `llama.cpp` installed on your machine: Visit https://llama.app and follow the instructions Run with Docker - see our Docker documentation Download pre-built binaries from the releases page Build from source by cloning this repository - check out our build guide Once install"
-  },
-  {
-   "repo": "cursor/plugins",
-   "desc": "Cursor plugin specification and official plugins",
+   "repo": "Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "lang": "TypeScript",
-   "stars": "274",
-   "topics": [],
-   "total_stars": 21917,
-   "homepage": "",
-   "readme": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team K"
-  },
-  {
-   "repo": "thesysdev/openui",
-   "desc": "The Open Standard for Generative UI",
-   "lang": "TypeScript",
-   "stars": "964",
+   "stars": "702",
    "topics": [
-    "ag-ui",
-    "agent",
+    "acme",
     "agents",
-    "ai",
-    "generative-ui",
-    "javascript"
+    "ai-agents",
+    "certificate-management",
+    "devsecops",
+    "environment-variables"
    ],
-   "total_stars": 18290,
-   "homepage": "https://www.openui.com",
-   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. What is OpenUI At the center of OpenUI is **OpenUI Lang**: a compact, streaming-first l"
-  },
-  {
-   "repo": "Alishahryar1/free-claude-code",
-   "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harn",
-   "lang": "Python",
-   "stars": "397",
-   "topics": [],
-   "total_stars": 77344,
-   "homepage": "",
-   "readme": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features Route any supported harness to models from any supported provider. supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or VS Code Chat. Preserved native streaming, tool use, and interleaved thinking for maximum performance. For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. Use any model through any of four APIs: Anthropic Messages (`/v1/messages`), OpenAI Chat Completions (`/v1/chat/comp"
-  },
-  {
-   "repo": "figma/mcp-server-guide",
-   "desc": "A guide on how to use the Figma MCP server",
-   "lang": "Python",
-   "stars": "14",
-   "topics": [],
-   "total_stars": 2411,
-   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
-   "readme": "Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. [!NOTE] Rate limits apply to Figma MCP server tools that read data from Figma. Some tools, such as those that write to Figma files, are exempt from the rate limits. Users on the Starter plan or with View or Collab seats on paid plans will be limited to up to 6 tool calls per month. Users with a Dev or Full seat on the Professional, Organization, or Enterprise plans have per minute rate limits, which follow the same limits as the Tier 1 Figma REST API. As with Figma’s REST API, Figma reserves the right "
+   "total_stars": 32630,
+   "homepage": "https://infisical.com",
+   "readme": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring (Remote/SF) Introduction Infisical** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and configuration across every environment, with versioning, rota"
   },
   {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "desc": "Chrome DevTools for coding agents",
    "lang": "TypeScript",
-   "stars": "345",
+   "stars": "405",
    "topics": [
     "browser",
     "chrome",
@@ -163,32 +97,59 @@
     "devtools",
     "mcp"
    ],
-   "total_stars": 61019,
+   "total_stars": 61387,
    "homepage": "https://developer.chrome.com/docs/devtools/agents",
    "readme": "Chrome DevTools for agents Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. [Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles] Key features Get performance insights**: Uses Chrome DevTools to record traces a"
   },
   {
-   "repo": "VoltAgent/awesome-design-md",
-   "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-   "lang": "",
-   "stars": "1,600",
+   "repo": "RinDig/icm-architect",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "lang": "Python",
+   "stars": "2,723",
+   "topics": [],
+   "total_stars": 7426,
+   "homepage": "",
+   "readme": "icm-architect An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, an"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": "476",
    "topics": [
-    "awesome-list",
-    "design-md",
-    "design-system",
-    "design-tokens",
-    "figma",
-    "landing-page"
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma"
    ],
-   "total_stars": 134899,
-   "homepage": "https://getdesign.md/design-md-pro",
-   "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands"
+   "total_stars": 81704,
+   "homepage": "https://unsloth.ai",
+   "readme": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from Unsloth or GitHub Releases. Or if you prefer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image `unsloth/unsloth` is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. Community: Discord 𝕏 (Twitter) Reddit ⭐ Features Unsloth "
+  },
+  {
+   "repo": "thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "1,056",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript"
+   ],
+   "total_stars": 19427,
+   "homepage": "https://www.openui.com",
+   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. What is OpenUI At the center of OpenUI is **OpenUI Lang**: a compact, streaming-first l"
   },
   {
    "repo": "ArnasDon/wacrm",
    "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
    "lang": "TypeScript",
-   "stars": "167",
+   "stars": "357",
    "topics": [
     "crm",
     "crm-template",
@@ -197,9 +158,26 @@
     "no-code",
     "open-source-crm"
    ],
-   "total_stars": 3289,
+   "total_stars": 3612,
    "homepage": "https://wacrm.tech",
    "readme": "wacrm — open-source WhatsApp CRM Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech** · Docs · Compare with Kommo, Trengo, Chatwoot and others · Guides This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at wacrm.tech. Not to be confused with** the WACRM Chrome extension, the WACRM Shopify app or wacrm.net. Those are separate products with a similar name; this project is the open-source one at wacrm.tech. How wacrm compares | | wacrm | Hosted WhatsApp CRM"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "73",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai"
+   ],
+   "total_stars": 7893,
+   "homepage": "https://decepticon.red",
+   "readme": "Decepticon — Autonomous Red Team Agent Project status:** Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Install These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites**: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali). macOS / Linux / WSL2**"
   }
  ]
 }
