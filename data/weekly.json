@@ -1,16 +1,16 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-07T02:46:32+00:00",
- "changed_at": "2026-12-07T02:46:32+00:00",
- "count": 15,
+ "fetched_at": "2026-12-08T07:13:38+00:00",
+ "changed_at": "2026-12-08T07:13:38+00:00",
+ "count": 14,
  "items": [
   {
    "repo": "anthropics/formal-math",
    "desc": "",
    "lang": "Lean",
-   "stars": "949",
+   "stars": "1,039",
    "topics": [],
-   "total_stars": 2143,
+   "total_stars": 2254,
    "homepage": "",
    "readme": "formal-math Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`. | Project | Statement | Lean / Mathlib | |---|---|---| | `zeta23/` | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpög"
   },
@@ -18,7 +18,7 @@
    "repo": "VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "lang": "",
-   "stars": "5,939",
+   "stars": "6,680",
    "topics": [
     "awesome-list",
     "design-md",
@@ -27,83 +27,15 @@
     "figma",
     "landing-page"
    ],
-   "total_stars": 135903,
+   "total_stars": 137030,
    "homepage": "https://getdesign.md/design-md-pro",
    "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands"
-  },
-  {
-   "repo": "p-e-w/heretic",
-   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-   "lang": "Python",
-   "stars": "2,057",
-   "topics": [
-    "abliteration",
-    "anti-censorship",
-    "anticensorship",
-    "censorship",
-    "censorship-resistance",
-    "llm"
-   ],
-   "total_stars": 46068,
-   "homepage": "https://heretic-project.org",
-   "readme": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship**, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC. &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Modify any LLM that you can run on your hardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the `quantization` option to `bnb_4bit` to en"
-  },
-  {
-   "repo": "mvanhorn/last30days-skill",
-   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-   "lang": "Python",
-   "stars": "4,233",
-   "topics": [
-    "agent-skills",
-    "artificial-intelligence",
-    "automation",
-    "bot",
-    "command-line",
-    "data-science"
-   ],
-   "total_stars": 81497,
-   "homepage": "",
-   "readme": "/last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.** This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace):** Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:** (`-g` installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, Open"
-  },
-  {
-   "repo": "zhouxiaoka/autoclip",
-   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-   "lang": "Python",
-   "stars": "4,162",
-   "topics": [
-    "ai-agent",
-    "ai-video-editor",
-    "claude-code",
-    "content-repurposing",
-    "desktop-app",
-    "douyin"
-   ],
-   "total_stars": 22708,
-   "homepage": "https://autoclip.tv/",
-   "readme": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; AI Style Cloner (New) &nbsp;&middot;&nbsp; Template Gallery (36) &nbsp;&middot;&nbsp; Download &nbsp;&middot;&nbsp; Live Replays (v1.6) &nbsp;&middot;&nbsp; Showcase &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Por"
-  },
-  {
-   "repo": "stablyai/orca",
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "lang": "TypeScript",
-   "stars": "15,240",
-   "topics": [
-    "agent-ide",
-    "ai-agents",
-    "automation",
-    "bot",
-    "claude-code",
-    "codex"
-   ],
-   "total_stars": 160594,
-   "homepage": "https://orca.dev",
-   "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orche"
   },
   {
    "repo": "thesysdev/openui",
    "desc": "The Open Standard for Generative UI",
    "lang": "TypeScript",
-   "stars": "3,232",
+   "stars": "4,419",
    "topics": [
     "ag-ui",
     "agent",
@@ -112,32 +44,49 @@
     "generative-ui",
     "javascript"
    ],
-   "total_stars": 19427,
+   "total_stars": 20946,
    "homepage": "https://www.openui.com",
-   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. What is OpenUI At the center of OpenUI is **OpenUI Lang**: a compact, streaming-first l"
+   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and `@openuidev/channels` renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI na"
   },
   {
-   "repo": "elementalsouls/Claude-BugHunter",
-   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
-   "lang": "Python",
-   "stars": "7,983",
+   "repo": "stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": "15,894",
    "topics": [
-    "ai-security",
-    "anthropic",
-    "application-security",
-    "bug-bounty",
-    "bugbounty",
-    "bugcrowd"
+    "agent-ide",
+    "ai-agents",
+    "automation",
+    "bot",
+    "claude-code",
+    "codex"
    ],
-   "total_stars": 35948,
-   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-   "readme": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by **Sachin Sharma** — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What is this? `claude-bughunter` is a drop-in skill bundle for t"
+   "total_stars": 164465,
+   "homepage": "https://orca.dev",
+   "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orche"
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "lang": "Python",
+   "stars": "2,245",
+   "topics": [
+    "abliteration",
+    "anti-censorship",
+    "anticensorship",
+    "censorship",
+    "censorship-resistance",
+    "llm"
+   ],
+   "total_stars": 46315,
+   "homepage": "https://heretic-project.org",
+   "readme": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship**, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC. &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Modify any LLM that you can run on your hardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the `quantization` option to `bnb_4bit` to en"
   },
   {
    "repo": "kunkundi/crossdesk",
    "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
    "lang": "C++",
-   "stars": "2,822",
+   "stars": "2,738",
    "topics": [
     "cli",
     "cplusplus",
@@ -146,15 +95,49 @@
     "mcp",
     "remote-control"
    ],
-   "total_stars": 12100,
+   "total_stars": 12553,
    "homepage": "https://www.crossdesk.cn",
    "readme": "A lightweight, cross-platform remote desktop for computers, browsers, mobile devices, and terminals, with DeskHub for viewing and controlling multiple desktops. Website · Download · Build guide · Open Web Client · 中文 · Русский · 日本語 Special Sponsors HuaLongAI 华龙算力 A stable, efficient API relay for Codex, zero-injection Kiro, and Claude models. HuaLongAI sources 100% of its models directly from official providers, with no substitutions. It offers high availability and reports an average SLA above 99.2%. Token-level billing lets you verify each charge. Enterprise contracts and invoices are available. ZhenAPI.AI 真API A transparent, reliable enterprise-grade LLM API relay supporting the full lin"
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": "3,834",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin"
+   ],
+   "total_stars": 23133,
+   "homepage": "https://autoclip.tv/",
+   "readme": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; AI Style Cloner (New) &nbsp;&middot;&nbsp; Template Gallery (36) &nbsp;&middot;&nbsp; Download &nbsp;&middot;&nbsp; Live Replays (v1.6) &nbsp;&middot;&nbsp; Showcase &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; Issues English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Por"
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+   "lang": "Python",
+   "stars": "3,959",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science"
+   ],
+   "total_stars": 82071,
+   "homepage": "",
+   "readme": "/last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.** This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace):** Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:** (`-g` installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, Open"
   },
   {
    "repo": "cathrynlavery/diagram-design",
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "lang": "HTML",
-   "stars": "4,658",
+   "stars": "4,403",
    "topics": [
     "agent-skills",
     "claude-code",
@@ -163,77 +146,66 @@
     "diagrams",
     "drawio"
    ],
-   "total_stars": 79963,
+   "total_stars": 80519,
    "homepage": "https://diagramdesign.dev",
    "readme": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.** Website · Gallery · Changelog** Install · What it makes · Quickstart · Match your brand · Import · Export · Contributing npx skills add cathrynlavery/diagram-design Ask your agent in plain words: \"Make me an architecture diagram of my app: frontend, backend, database, Redis cache.\"* \"I need a quadrant showing Q2 projects by impact vs effort.\"* \"Give me a sequence of a bearer call with token refresh on 401.\"* \"Onboard diagram-design to https://yoursite.com\"* (pulls your palette and fonts so every diagram after this one matches your site) The agent picks the"
   },
   {
-   "repo": "obra/superpowers",
-   "desc": "An agentic skills framework &amp; software development methodology that works.",
-   "lang": "Shell",
-   "stars": "5,642",
-   "topics": [
-    "ai",
-    "brainstorming",
-    "coding",
-    "obra",
-    "sdlc",
-    "skills"
-   ],
-   "total_stars": 333966,
-   "homepage": "",
-   "readme": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry How it works It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, "
+   "repo": "jesdga95/basalt",
+   "desc": "Local inference engine optimized for NVIDIA Blackwell",
+   "lang": "C++",
+   "stars": "1,296",
+   "topics": [],
+   "total_stars": 4229,
+   "homepage": "https://basalt.jgulfo.com",
+   "readme": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join the Discord. Requirements L"
   },
   {
-   "repo": "yc-software/qm",
-   "desc": "Multiplayer agent harness for teams",
-   "lang": "TypeScript",
-   "stars": "405",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
+   "lang": "Python",
+   "stars": "6,959",
    "topics": [
-    "ai",
-    "assistant",
-    "harness",
-    "qm"
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd"
    ],
-   "total_stars": 16434,
-   "homepage": "https://labs.ycombinator.com/qm",
-   "readme": "A multiplayer agent harness for teams. In Slack and on the web.** Run it in your own cloud, with your own models and keys. Deploy · How it works · Security model · Customize · Contribute · Documentation Overview Most agents are designed like personal assistants. You can make one work for a whole team, but it quickly gets complex. QM is designed for teams. Everyone gets their own isolated workspace, and can also collaborate with the agent in channels, group messages, and projects. Each person and each room has its own scoped memory, files, keychain view, permissions, crons, web apps, and durable sandbox. Agents are always on. Each one has its own computer and memory, and keeps working on sche"
+   "total_stars": 36474,
+   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+   "readme": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · **85 skills** · 16 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by **Sachin Sharma** — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What is this? `claude-bughunter` is a drop-in skill bundle for t"
   },
   {
    "repo": "cursor/plugins",
    "desc": "Cursor plugin specification and official plugins",
    "lang": "TypeScript",
-   "stars": "1,798",
+   "stars": "1,750",
    "topics": [],
-   "total_stars": 22139,
+   "total_stars": 22380,
    "homepage": "",
    "readme": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team K"
-  },
-  {
-   "repo": "bitcoin/bitcoin",
-   "desc": "Bitcoin Core integration/staging tree",
-   "lang": "C++",
-   "stars": "724",
-   "topics": [
-    "bitcoin",
-    "c-plus-plus",
-    "cryptocurrency",
-    "cryptography",
-    "p2p"
-   ],
-   "total_stars": 91740,
-   "homepage": "https://bitcoincore.org/en/download",
-   "readme": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regu"
   },
   {
    "repo": "google-labs-code/stitch-skills",
    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "lang": "TypeScript",
-   "stars": "2,853",
+   "stars": "2,534",
    "topics": [],
-   "total_stars": 16990,
+   "total_stars": 17244,
    "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
-   "readme": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode. Prerequisites These skills require the **Stitch MCP** server (`https://stitch.googleapis.com/mcp`). Create a Stitch API key** at stitch.withgoogle.com (**Settings → API Keys**), or see the Stitch MCP Setup Instructions for OAuth / Google Cloud authentication. Add the `stitch` MCP server** for your agent below *(store API keys in your global/user config or environment variables — never commit keys to git)*: Antigravity — ~/.gemini/config/mcp_config.json Add to `~"
+   "readme": ""
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "lang": "Shell",
+   "stars": "5,405",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   }
  ]
 }
