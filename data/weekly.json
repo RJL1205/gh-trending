@@ -1,14 +1,31 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-09T06:00:43+00:00",
- "changed_at": "2026-12-09T06:00:43+00:00",
- "count": 15,
+ "fetched_at": "2026-12-10T09:54:18+00:00",
+ "changed_at": "2026-12-10T09:54:18+00:00",
+ "count": 18,
  "items": [
+  {
+   "repo": "thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "6,157",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript"
+   ],
+   "total_stars": 22272,
+   "homepage": "https://www.openui.com",
+   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and `@openuidev/channels` renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI na"
+  },
   {
    "repo": "VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "lang": "",
-   "stars": "7,273",
+   "stars": "7,360",
    "topics": [
     "awesome-list",
     "design-md",
@@ -17,52 +34,55 @@
     "figma",
     "landing-page"
    ],
-   "total_stars": 137697,
+   "total_stars": 138410,
    "homepage": "https://getdesign.md/design-md-pro",
    "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands"
   },
   {
-   "repo": "anthropics/formal-math",
-   "desc": "",
-   "lang": "Lean",
-   "stars": "804",
+   "repo": "magnitudedev/magnitude",
+   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "lang": "Rust",
+   "stars": "4,609",
    "topics": [],
-   "total_stars": 2331,
-   "homepage": "",
-   "readme": "formal-math Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`. | Project | Statement | Lean / Mathlib | |---|---|---| | `zeta23/` | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpög"
-  },
-  {
-   "repo": "p-e-w/heretic",
-   "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-   "lang": "Python",
-   "stars": "1,942",
-   "topics": [
-    "abliteration",
-    "anti-censorship",
-    "anticensorship",
-    "censorship",
-    "censorship-resistance",
-    "llm"
-   ],
-   "total_stars": 46472,
-   "homepage": "https://heretic-project.org",
-   "readme": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship**, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC. &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Modify any LLM that you can run on your hardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the `quantization` option to `bnb_4bit` to en"
+   "total_stars": 15550,
+   "homepage": "https://magnitude.dev",
+   "readme": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: macOS:** Apple silicon · Intel Windows:** x64 Linux x64:** .deb · .rpm · .pkg.tar.zst Linux ARM64:** .deb · .rpm [!NOTE] Updating from Desktop 0.3.21 or 0.3.22?** In-app updates fail on those two versions. Download and run the l"
   },
   {
    "repo": "jesdga95/basalt",
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
    "lang": "C++",
-   "stars": "1,879",
+   "stars": "2,308",
    "topics": [],
-   "total_stars": 4717,
+   "total_stars": 5373,
    "homepage": "https://basalt.jgulfo.com",
    "readme": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted:** spare Blackwell compute for testing? See Contributing. Questions, help or ju"
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "desc": "",
+   "lang": "Python",
+   "stars": "2,660",
+   "topics": [],
+   "total_stars": 22723,
+   "homepage": "http://openworker.com",
+   "readme": "OpenWorker A Desktop App for everyday work. OpenWorker agent harness SDK to power your AI ideas. openworker.com · Desktop App · OpenWorker harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. "
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lang": "C++",
+   "stars": "8,593",
+   "topics": [],
+   "total_stars": 59325,
+   "homepage": "",
+   "readme": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits. &nbsp; Qwen4-35B-A3B | Pack | Size | Made for | | --- | --- | --- | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | Unsloth:** UD-Q4_K_XL, "
   },
   {
    "repo": "stablyai/orca",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "lang": "TypeScript",
-   "stars": "17,137",
+   "stars": "17,969",
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -71,51 +91,15 @@
     "claude-code",
     "codex"
    ],
-   "total_stars": 167289,
+   "total_stars": 171135,
    "homepage": "https://orca.dev",
    "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orche"
-  },
-  {
-   "repo": "andrewyng/openworker",
-   "desc": "",
-   "lang": "Python",
-   "stars": "2,300",
-   "topics": [],
-   "total_stars": 22287,
-   "homepage": "http://openworker.com",
-   "readme": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**. Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval. This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the **OpenWorker Harness SDK README**. Use the OpenWorker Desktop App An AI coworker for your everyday work. Go from a request to a pre"
-  },
-  {
-   "repo": "magnitudedev/magnitude",
-   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "lang": "Rust",
-   "stars": "3,172",
-   "topics": [],
-   "total_stars": 13533,
-   "homepage": "https://magnitude.dev",
-   "readme": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: macOS:** Apple silicon · Intel Windows:** x64 Linux x64:** .deb · .rpm · .pkg.tar.zst Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Docker. "
-  },
-  {
-   "repo": "bitcoin/bitcoin",
-   "desc": "Bitcoin Core integration/staging tree",
-   "lang": "C++",
-   "stars": "1,486",
-   "topics": [
-    "bitcoin",
-    "c-plus-plus",
-    "cryptocurrency",
-    "cryptography",
-    "p2p"
-   ],
-   "total_stars": 92234,
-   "homepage": "https://bitcoincore.org/en/download",
-   "readme": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regu"
   },
   {
    "repo": "jundot/omlx",
    "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
    "lang": "Python",
-   "stars": "1,007",
+   "stars": "1,097",
    "topics": [
     "apple-silicon",
     "inference-server",
@@ -124,65 +108,146 @@
     "mlx",
     "openai-api"
    ],
-   "total_stars": 25191,
+   "total_stars": 25326,
    "homepage": "https://omlx.ai",
    "readme": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本語 · Italiano Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar.* oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for r"
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "desc": "Bitcoin Core integration/staging tree",
+   "lang": "C++",
+   "stars": "1,541",
+   "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+   ],
+   "total_stars": 92294,
+   "homepage": "https://bitcoincore.org/en/download",
+   "readme": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License Bitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT. Development Process The `master` branch is regu"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "lang": "TypeScript",
+   "stars": "2,562",
+   "topics": [
+    "acme",
+    "agents",
+    "ai-agents",
+    "certificate-management",
+    "devsecops",
+    "environment-variables"
+   ],
+   "total_stars": 33572,
+   "homepage": "https://infisical.com",
+   "readme": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring (Remote/SF) Introduction Infisical** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and configuration across every environment, with versioning, rota"
+  },
+  {
+   "repo": "anthropics/formal-math",
+   "desc": "",
+   "lang": "Lean",
+   "stars": "750",
+   "topics": [],
+   "total_stars": 2408,
+   "homepage": "",
+   "readme": "formal-math Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (`Challenge.lean` / `Solution.lean` / `comparator.json` / `formalization.yaml` at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root `LICENSE`. | Project | Statement | Lean / Mathlib | |---|---|---| | `zeta23/` | More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line (Alpög"
+  },
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "1,758",
+   "topics": [],
+   "total_stars": 22914,
+   "homepage": "",
+   "readme": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team K"
+  },
+  {
+   "repo": "ArnasDon/wacrm",
+   "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "lang": "TypeScript",
+   "stars": "1,118",
+   "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm"
+   ],
+   "total_stars": 4205,
+   "homepage": "https://wacrm.tech",
+   "readme": "wacrm — open-source WhatsApp CRM Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it. Website and docs: wacrm.tech** · Docs · Compare with Kommo, Trengo, Chatwoot and others · Guides This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at wacrm.tech. Not to be confused with** the WACRM Chrome extension, the WACRM Shopify app or wacrm.net. Those are separate products with a similar name; this project is the open-source one at wacrm.tech. How wacrm compares | | wacrm | Hosted WhatsApp CRM"
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "lang": "JavaScript",
+   "stars": "4,378",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis"
+   ],
+   "total_stars": 107161,
+   "homepage": "https://archify.si",
+   "readme": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs See what the community is creating—and imagine "
   },
   {
    "repo": "mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
    "lang": "Python",
-   "stars": "3,692",
-   "topics": [],
-   "total_stars": "",
+   "stars": "3,451",
+   "topics": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot",
+    "command-line",
+    "data-science"
+   ],
+   "total_stars": 83007,
    "homepage": "",
+   "readme": "/last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.** This README tracks the current v4 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace):** Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:** (`-g` installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, Open"
+  },
+  {
+   "repo": "figma/mcp-server-guide",
+   "desc": "A guide on how to use the Figma MCP server",
+   "lang": "Python",
+   "stars": "268",
+   "topics": [],
+   "total_stars": 2546,
+   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+   "readme": "Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. [!NOTE] Rate limits apply to Figma MCP server tools that read data from Figma. Some tools, such as those that write to Figma files, are exempt from the rate limits. Users on the Starter plan or with View or Collab seats on paid plans will be limited to up to 6 tool calls per month. Users with a Dev or Full seat on the Professional, Organization, or Enterprise plans have per minute rate limits, which follow the same limits as the Tier 1 Figma REST API. As with Figma’s REST API, Figma reserves the right "
+  },
+  {
+   "repo": "Asymptote-Labs/agent-beacon",
+   "desc": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+   "lang": "Go",
+   "stars": "654",
+   "topics": [
+    "agent-ai-cli",
+    "agent-harnesses",
+    "agent-security",
+    "browser-extension",
+    "ci",
+    "claude-code"
+   ],
+   "total_stars": 4402,
+   "homepage": "https://beacon.sh",
    "readme": ""
   },
   {
    "repo": "kunkundi/crossdesk",
    "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
    "lang": "C++",
-   "stars": "2,514",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "zhouxiaoka/autoclip",
-   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-   "lang": "Python",
-   "stars": "3,360",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "cursor/plugins",
-   "desc": "Cursor plugin specification and official plugins",
-   "lang": "TypeScript",
-   "stars": "1,782",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "cathrynlavery/diagram-design",
-   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-   "lang": "HTML",
-   "stars": "3,943",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "Infisical/infisical",
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "lang": "TypeScript",
-   "stars": "2,408",
+   "stars": "2,241",
    "topics": [],
    "total_stars": "",
    "homepage": "",
