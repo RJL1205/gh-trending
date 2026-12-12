@@ -1,14 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-11T11:03:52+00:00",
- "changed_at": "2026-12-11T11:03:52+00:00",
+ "fetched_at": "2026-12-12T11:23:02+00:00",
+ "changed_at": "2026-12-12T11:23:02+00:00",
  "count": 15,
  "items": [
   {
    "repo": "mksglu/context-mode",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
    "lang": "JavaScript",
-   "stars": "438",
+   "stars": "1,273",
    "topics": [
     "antigravity",
     "claude",
@@ -17,25 +17,25 @@
     "claude-code-plugins",
     "claude-code-skill"
    ],
-   "total_stars": 36082,
+   "total_stars": 37338,
    "homepage": "https://contextmode.ai",
-   "readme": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** K GitHub stars · 1.1M npm downloads** (read 2026-12-11, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gatewa"
+   "readme": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** K GitHub stars · 1.1M npm downloads** (read 2026-12-12, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gatewa"
   },
   {
    "repo": "cloudflare/security-audit-skill",
    "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "lang": "JavaScript",
-   "stars": "453",
+   "stars": "1,418",
    "topics": [],
-   "total_stars": 84374,
+   "total_stars": 85793,
    "homepage": "",
    "readme": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability harness. The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details. For humans Ask your coding agent"
   },
   {
    "repo": "langbot-app/LangBot",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, D",
+   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), ",
    "lang": "Python",
-   "stars": "832",
+   "stars": "926",
    "topics": [
     "agent",
     "coze",
@@ -44,7 +44,7 @@
     "dingtalk",
     "discord"
    ],
-   "total_stars": 22577,
+   "total_stars": 23487,
    "homepage": "https://space.langbot.app/cloud",
    "readme": "AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap What LangBot Can Do Look after your community**: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform AI bot in 5 minutes and connect DeepSeek to WeCha"
   },
@@ -52,7 +52,7 @@
    "repo": "koala73/worldmonitor",
    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "lang": "TypeScript",
-   "stars": "239",
+   "stars": "608",
    "topics": [
     "agent",
     "ai",
@@ -61,7 +61,7 @@
     "geopolitics",
     "mcp"
    ],
-   "total_stars": 92603,
+   "total_stars": 93193,
    "homepage": "https://www.worldmonitor.app",
    "readme": "World Monitor 简体中文 | 日本語 | Русский Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at www.worldmonitor.app, so please don't present a fork as the official site. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It | Surface | Get it | Docs | |---------|--------|------| | **Web app** | worldmonitor.app and the tech, finance, commodity, happy and energy variants | Getting Started | | **Desktop app** (T"
   },
@@ -69,7 +69,7 @@
    "repo": "KKKKhazix/khazix-skills",
    "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
    "lang": "Python",
-   "stars": "175",
+   "stars": "321",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -78,7 +78,7 @@
     "codex",
     "developer-tools"
    ],
-   "total_stars": 23305,
+   "total_stars": 23624,
    "homepage": "",
    "readme": "中文** · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。 📋 目录 | 名字 | 一句话 | 讲解 | |---|---|---| | 🎭 **agent-cast（多模型协作）** | 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 | 详细说明 | | 🧭 **leader（领导）** | 帮你把一句模糊的想法定义成一个清晰的**目标**，让 AI 拿着自己跑几个小时到完成 | — | | 💽 **storage-analyzer（清理垃圾）** | 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 | 公众号文章 | | 🔥 **aihot（AI HOT 资讯查询）** | 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key | aihot.news | | 🧹 **neat-freak（洁癖）** | 干完活跑一下 `/neat`，自动对齐项目文档、CLAUDE.md、Agent 记忆，并"
   },
@@ -86,14 +86,14 @@
    "repo": "hindsightai/hindsight",
    "desc": "Hindsight: Agent Memory That Learns",
    "lang": "Python",
-   "stars": "2,235",
+   "stars": "1,059",
    "topics": [
     "agentic-ai",
     "agents",
     "ai-memory",
     "memory"
    ],
-   "total_stars": 70160,
+   "total_stars": 71152,
    "homepage": "https://hindsight.ai/oss",
    "readme": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 **Vectorize is now Hindsight AI**: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at github.com/hindsightai. Read the announcement → Contents** Memory Performa"
   },
@@ -101,9 +101,9 @@
    "repo": "forcedotcom/sf-skills",
    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
    "lang": "Python",
-   "stars": "6",
+   "stars": "143",
    "topics": [],
-   "total_stars": 1435,
+   "total_stars": 1575,
    "homepage": "",
    "readme": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills."
   },
@@ -111,13 +111,13 @@
    "repo": "MiniMax-AI/minimax-code",
    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
    "lang": "TypeScript",
-   "stars": "201",
+   "stars": "263",
    "topics": [
     "coding-agents",
     "harness",
     "minimax"
    ],
-   "total_stars": 3189,
+   "total_stars": 3448,
    "homepage": "https://code.minimax.cn/about",
    "readme": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report · Capabilities · SDKs &amp; ACP · Bunny (Preview) · Documentation · Contributing English · 简体中文 MiniMax Code (`mcode`, v0.8.5)** pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors. | Pillar | What ships in"
   },
@@ -125,7 +125,7 @@
    "repo": "MervinPraison/PraisonAI",
    "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
    "lang": "Python",
-   "stars": "24",
+   "stars": "203",
    "topics": [
     "agents",
     "ai",
@@ -134,7 +134,7 @@
     "ai-agents",
     "ai-agents-sdk"
    ],
-   "total_stars": 9921,
+   "total_stars": 10119,
    "homepage": "https://praison.ai",
    "readme": "PraisonAI AI agents that run on your own computers, even fully offline.** M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip install \"praisonai-bot[gateway,bot]\" praisonai-bot onboard Code An agen"
   },
@@ -142,7 +142,7 @@
    "repo": "DietrichGebert/ponytail",
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "lang": "JavaScript",
-   "stars": "645",
+   "stars": "1,110",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -151,7 +151,7 @@
     "claude-code-plugin",
     "cursor-rules"
    ],
-   "total_stars": 208795,
+   "total_stars": 209890,
    "homepage": "https://ponytail.dev",
    "readme": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. % code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . Español &middot; 한국어 &middot; 简体中文 &middot; 日本語 Already built with Ponytail You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one. Ponytail puts him inside your AI agent. Numbers Two th"
   },
@@ -159,7 +159,7 @@
    "repo": "weave-os/router",
    "desc": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
    "lang": "Go",
-   "stars": "65",
+   "stars": "293",
    "topics": [
     "agentic-coding",
     "ai-gateway",
@@ -168,7 +168,7 @@
     "codex",
     "model-router"
    ],
-   "total_stars": 5839,
+   "total_stars": 6128,
    "homepage": "https://weaveos.com/products/router",
    "readme": "Weave Router Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it yourself with your own provider keys. For the best experience, use the managed router hosted by Weave. [!TIP] Want to use the router to get the most out of open source models for $10/month? Try Weave Max, first month free! The router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision. Get started For the hosted router, run the installer and follow the setup prompts: You'll need Node 18 or later. The hosted set"
   },
@@ -176,9 +176,9 @@
    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
    "desc": "",
    "lang": "Lua",
-   "stars": "12",
+   "stars": "108",
    "topics": [],
-   "total_stars": 2029,
+   "total_stars": 2135,
    "homepage": "",
    "readme": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + defence calculations: Calculate your skill DPS, damage over time, life/mana/ES totals and much more! Can factor in auras, buffs, charges, curses, monster resistances and more, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports all skills and support gems, and most passives and item modifiers Throu"
   },
@@ -186,12 +186,12 @@
    "repo": "XiaomingX/ai-money-maker-handbook",
    "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
    "lang": "CSS",
-   "stars": "1,184",
+   "stars": "710",
    "topics": [
     "awesome",
     "jobleap"
    ],
-   "total_stars": 11743,
+   "total_stars": 12449,
    "homepage": "https://mp.jobleap4u.com/",
    "readme": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 做内容搞流量**：通过搞流量找到需要产品的用户，与别人合作促成交易。 卖铲子而非挖金子**：挖金子风险大，卖工具更容易。 不想花钱就花时间**：通过时间不断试错找到赚钱的方法。 做资产而不是卖时间**：积累可以持续收益的资产，而不是一次性卖时间。 一条策略 自媒体流量是当下用AI做副业的最亲民路径。 常用资源清单 🌍 跨境出海技术栈 🤖 AI搞钱原则手册 🛠️ 构建你自己的X 📋 1000个中国独立开发者项目 📋 100k-us-domains:ai导航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 什么是 MAU 指标，什么是 ARR、PMF 可转债和可转换优先股区别 新型融资工具 SAFE 的定义和方案 出海产品运营的推广渠道 应用发布上线启动前的自查清单 出海常用技术栈组合 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ LTV/CAC ＞ 3？详解单位经济模型的健康度 定价权的艺术 —— 从成本加成到价值定价 股权激励（ESOP）设计的陷阱与 “三个篮子” 理论 VIE 架构（可变利益实体）的红线与红利 烧钱率（Burn Rate）与 “死亡谷” 的现金流规划 网络效应与规"
   },
@@ -199,7 +199,7 @@
    "repo": "zed-industries/gpui",
    "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
    "lang": "Rust",
-   "stars": "948",
+   "stars": "648",
    "topics": [
     "cross-platform",
     "desktop",
@@ -208,7 +208,7 @@
     "gpu-acceleration",
     "gpui"
    ],
-   "total_stars": 5023,
+   "total_stars": 5670,
    "homepage": "https://gpui.rs/",
    "readme": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0. Pre-1.0 Status GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes. Rust version:** GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (`rustup update stable`). Design Goals Fast:** Draws directly on each platform's graphics API (`Metal`, `DirectX 11`, `wgpu`, WebAssembly) at 120fps. Familiar layout & styling:** Flexbox layout"
   },
@@ -216,7 +216,7 @@
    "repo": "xtool-org/xtool",
    "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
    "lang": "Swift",
-   "stars": "531",
+   "stars": "512",
    "topics": [
     "ios",
     "linux",
@@ -225,7 +225,7 @@
     "windows",
     "xcode"
    ],
-   "total_stars": 17167,
+   "total_stars": 17676,
    "homepage": "https://xtool.sh",
    "readme": "xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. [!NOTE] xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See #449 for details. Overview xtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards. ✅ Build a SwiftPM package into an iOS app ✅ Sign and install iOS apps ✅ Interact with Apple Developer Services programmatically Getting Started Follow the guide to install `xtool` Installation (Linux/Windows) Installation (macOS) Create and run your first xtool-powered app by following the tutorial! Examples Screensho"
   }
