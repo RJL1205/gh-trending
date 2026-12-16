@@ -1,14 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-15T15:35:44+00:00",
- "changed_at": "2026-12-15T15:35:44+00:00",
+ "fetched_at": "2026-12-16T09:34:47+00:00",
+ "changed_at": "2026-12-16T09:34:47+00:00",
  "count": 11,
  "items": [
   {
    "repo": "BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": "1,689",
+   "stars": "1,685",
    "topics": [
     "agent",
     "ai",
@@ -17,7 +17,7 @@
     "cybersecurity",
     "generative-ai"
    ],
-   "total_stars": 15143,
+   "total_stars": 16976,
    "homepage": "https://decepticon.red",
    "readme": "Decepticon — Autonomous Red Team Agent Project status:** We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Coming soon: Self-hosted web workspace The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. Try the interactive preview** WEB DEMO Install These commands install the current OSS rel"
   },
@@ -25,7 +25,7 @@
    "repo": "heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "lang": "TypeScript",
-   "stars": "3,188",
+   "stars": "3,193",
    "topics": [
     "agent-skills",
     "ai",
@@ -34,7 +34,7 @@
     "ai-video-editor",
     "animation"
    ],
-   "total_stars": 106100,
+   "total_stars": 107613,
    "homepage": "https://hyperframes.studio",
    "readme": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor wit"
   },
@@ -42,7 +42,7 @@
    "repo": "NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
    "lang": "Python",
-   "stars": "671",
+   "stars": "672",
    "topics": [
     "ai",
     "ai-agent",
@@ -51,7 +51,7 @@
     "chatgpt",
     "claude"
    ],
-   "total_stars": 272745,
+   "total_stars": 273297,
    "homepage": "https://hermesagent.com",
    "readme": "Hermes Agent ☤ Hermes Agent | Hermes Desktop The self-improving AI agent built by Nous Research.** It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with `hermes model` — no code changes, no lock-in. A real terminal"
   },
@@ -59,7 +59,7 @@
    "repo": "horizon-rust/horizon",
    "desc": "Minecraft 26.3 rewritten in Rust.",
    "lang": "Rust",
-   "stars": "1,215",
+   "stars": "1,216",
    "topics": [
     "game-engine",
     "gamedev",
@@ -68,7 +68,7 @@
     "minecraft-java",
     "reimplementation"
    ],
-   "total_stars": 13639,
+   "total_stars": 14369,
    "homepage": "https://playhorizon.dev",
    "readme": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · Discord Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . What you get Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are. Multiplayer:** play on vanilla and Horizon servers or over LAN, or"
   },
@@ -76,9 +76,9 @@
    "repo": "twobirdsfly/Hentai-Park",
    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline ",
    "lang": "TypeScript",
-   "stars": "2,655",
+   "stars": "2,654",
    "topics": [],
-   "total_stars": 16998,
+   "total_stars": 18108,
    "homepage": "",
    "readme": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 稳定版**：v0.15.6 体验版**：v0.17.1 HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。 Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。 iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 macOS**：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 Linux** 可在 Ubuntu 26.04 x86_64 上本地构建和安装原生预览版，发布页暂未提供安装包。 Web**：可自行部署供一人使用，远程访问需要实例凭据，建议使用 HTTPS，可信私网也可用 HTTP 直连。各端之间没有自动同步。 平台说明与安装方"
   },
@@ -86,7 +86,7 @@
    "repo": "obra/superpowers",
    "desc": "An agentic skills framework &amp; software development methodology that works.",
    "lang": "Shell",
-   "stars": "589",
+   "stars": "588",
    "topics": [
     "ai",
     "brainstorming",
@@ -95,7 +95,7 @@
     "sdlc",
     "skills"
    ],
-   "total_stars": 338260,
+   "total_stars": 338846,
    "homepage": "",
    "readme": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry How it works It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, "
   },
@@ -103,7 +103,7 @@
    "repo": "mksglu/context-mode",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
    "lang": "JavaScript",
-   "stars": "970",
+   "stars": "968",
    "topics": [
     "antigravity",
     "claude",
@@ -112,17 +112,17 @@
     "claude-code-plugins",
     "claude-code-skill"
    ],
-   "total_stars": 40916,
+   "total_stars": 41502,
    "homepage": "https://contextmode.ai",
-   "readme": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** K GitHub stars · 1.2M npm downloads** (read 2026-12-15, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gatewa"
+   "readme": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** K GitHub stars · 1.2M npm downloads** (read 2026-12-16, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. See how the Gatewa"
   },
   {
    "repo": "shiyu-coder/Kronos",
    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
    "lang": "Python",
-   "stars": "321",
+   "stars": "76",
    "topics": [],
-   "total_stars": 49344,
+   "total_stars": 49605,
    "homepage": "",
    "readme": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Kronos is the **first open-source foundation model** for financial candlesticks (K-lines), trained on data from over **45 global exchanges**. 📰 News 🚩 **[2025.11.10]** Kronos has been accpeted by AAAI 2026. 🚩 **[2025.08.17]** We have released the scripts for fine-tuning! Check them out to adapt Kronos to your own tasks. 🚩 **[2025.08.02]** Our paper is now available on arXiv! 📜 Introduction Kronos** is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Krono"
   },
@@ -130,9 +130,9 @@
    "repo": "mattpocock/skills",
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars": "904",
+   "stars": "953",
    "topics": [],
-   "total_stars": 347911,
+   "total_stars": 348842,
    "homepage": "https://aihero.dev/skills",
    "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
   },
@@ -140,24 +140,24 @@
    "repo": "danieldaeschle/rusty-teams",
    "desc": "A fast, native Microsoft Teams chat client.",
    "lang": "Rust",
-   "stars": "616",
+   "stars": "621",
    "topics": [
     "artcraft",
     "gpui",
     "ms-teams",
     "rust"
    ],
-   "total_stars": 1588,
+   "total_stars": 2149,
    "homepage": "https://danieldaeschle.github.io/rusty-teams/",
-   "readme": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.** Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c-74acef432cda [!NOTE] Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install Download the build for your platform from Releases and sign in with your work account. Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. Starts from a local cache, then syncs live over the Teams realtime socket. Never sees your"
+   "readme": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.** Install · Features · How it works · Roadmap · Discord [!NOTE] Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install Download the build for your platform from Releases and sign in with your work account. Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. Starts from a local cache, then syncs live over the Teams realtime socket. Never sees your password. The Microsoft session stays in the sign-in browser profile; Google Ca"
   },
   {
    "repo": "openai/plugins",
    "desc": "OpenAI Plugins",
    "lang": "JavaScript",
-   "stars": "62",
+   "stars": "106",
    "topics": [],
-   "total_stars": 8962,
+   "total_stars": 9419,
    "homepage": "",
    "readme": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules `plugins/notion` f"
   }
