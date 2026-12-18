@@ -1,56 +1,34 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-17T01:52:42+00:00",
- "changed_at": "2026-12-17T01:52:42+00:00",
- "count": 12,
+ "fetched_at": "2026-12-18T00:54:34+00:00",
+ "changed_at": "2026-12-18T00:54:34+00:00",
+ "count": 11,
  "items": [
   {
    "repo": "openai/plugins",
    "desc": "OpenAI Plugins",
    "lang": "JavaScript",
-   "stars": "620",
+   "stars": "1,248",
    "topics": [],
-   "total_stars": 10149,
+   "total_stars": 11241,
    "homepage": "",
    "readme": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules `plugins/notion` f"
   },
   {
-   "repo": "danieldaeschle/rusty-teams",
-   "desc": "A fast, native Microsoft Teams chat client.",
-   "lang": "Rust",
-   "stars": "825",
-   "topics": [
-    "artcraft",
-    "gpui",
-    "ms-teams",
-    "rust"
-   ],
-   "total_stars": 2634,
-   "homepage": "https://danieldaeschle.github.io/rusty-teams/",
-   "readme": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.** Install · Features · How it works · Roadmap · Discord [!NOTE] Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install Download the build for your platform from Releases and sign in with your work account. On macOS you can also install it with Homebrew. `brew upgrade` then picks up new releases: The macOS app is not notarized yet (#876), so on the first start macOS blocks it. Allow it under System Settings > Privacy & Security > Open Anyway. Works in company tenants: just sign in with your work account. Nothing"
-  },
-  {
-   "repo": "heygen-com/hyperframes",
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "lang": "TypeScript",
-   "stars": "2,118",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "ai-agents",
-    "ai-video",
-    "ai-video-editor",
-    "animation"
-   ],
-   "total_stars": 108645,
-   "homepage": "https://hyperframes.studio",
-   "readme": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor wit"
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "1,347",
+   "topics": [],
+   "total_stars": 350849,
+   "homepage": "https://aihero.dev/skills",
+   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
   },
   {
    "repo": "shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars": "753",
+   "stars": "1,265",
    "topics": [
     "agentic-ai",
     "agentic-coding",
@@ -59,120 +37,44 @@
     "ai",
     "ai-agents"
    ],
-   "total_stars": 71362,
+   "total_stars": 72511,
    "homepage": "https://linkedin.com/in/shanraisshan",
    "readme": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | |---------|----------|-------------| | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mc"
   },
   {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "1,313",
-   "topics": [],
-   "total_stars": 349666,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
-  },
-  {
-   "repo": "BitterSecurity/Decepticon",
-   "desc": "Autonomous Hacking Agent for Red Team",
+   "repo": "google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars": "2,614",
+   "stars": "265",
    "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "autonomous-exploit-testing",
-    "cybersecurity",
-    "generative-ai"
+    "gemini",
+    "gemini-api",
+    "skills"
    ],
-   "total_stars": 18013,
-   "homepage": "https://decepticon.red",
-   "readme": "Decepticon — Autonomous Red Team Agent Project status:** We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Coming soon: Self-hosted web workspace The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser. Try the interactive preview** WEB DEMO Install These commands install the current OSS rel"
+   "total_stars": 5954,
+   "homepage": "https://ai.google.dev/gemini-api/docs",
+   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
   },
   {
-   "repo": "Zaneris/passenger",
-   "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP s",
-   "lang": "C#",
-   "stars": "523",
-   "topics": [
-    "avalonia",
-    "csharp",
-    "debugger",
-    "dotnet",
-    "ide",
-    "mcp"
-   ],
-   "total_stars": 1911,
-   "homepage": "https://passenger-ide.net",
-   "readme": "Passenger Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's new in 0.5.7 • What it does • Installing • Your coding agent • Buildi"
-  },
-  {
-   "repo": "horizon-rust/horizon",
-   "desc": "Minecraft 26.3 rewritten in Rust.",
+   "repo": "danieldaeschle/rusty-teams",
+   "desc": "A fast, native Microsoft Teams chat client.",
    "lang": "Rust",
-   "stars": "1,040",
+   "stars": "670",
    "topics": [
-    "game-engine",
-    "gamedev",
-    "linux",
-    "minecraft",
-    "minecraft-java",
-    "reimplementation"
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
    ],
-   "total_stars": 14845,
-   "homepage": "https://playhorizon.dev",
-   "readme": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · SMP · Discord Official SMP: play.playhorizon.dev Running on Horizon's Rust server. Join with Horizon or any Minecraft: Java Edition 26.3 client. Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . Official SMP Our community survival server at play.playhorizon.dev runs on Horizon's own Rust ser"
-  },
-  {
-   "repo": "jamwithai/production-agentic-rag-course",
-   "desc": "",
-   "lang": "Python",
-   "stars": "173",
-   "topics": [],
-   "total_stars": 10919,
-   "homepage": "",
-   "readme": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation) 📖 About This Course This is a **learner-focused project** where you'll build a complete research assistant system that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator** will teach you to build a **production-grade RAG system using industry best practices**. Unlike tutorials that jump straight to vect"
-  },
-  {
-   "repo": "vllm-project/vllm-ascend",
-   "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-   "lang": "Python",
-   "stars": "6",
-   "topics": [
-    "inference",
-    "llm",
-    "llm-serving",
-    "llmops",
-    "mlops",
-    "model-serving"
-   ],
-   "total_stars": 3373,
-   "homepage": "https://docs.vllm.ai/projects/ascend",
-   "readme": "vLLM Ascend Plugin | About Ascend | Documentation | Support Matrix | #SIG-Ascend | Users Forum | Weekly Meeting | English | 中文 Latest News* 🔥 [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/10] We released the new official version v0.30.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/05] We released the new official version v0.18.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/02] We release"
-  },
-  {
-   "repo": "aquasecurity/trivy",
-   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-   "lang": "Go",
-   "stars": "48",
-   "topics": [
-    "containers",
-    "devsecops",
-    "docker",
-    "go",
-    "golang",
-    "hacktoberfest"
-   ],
-   "total_stars": 40502,
-   "homepage": "https://trivy.dev",
-   "readme": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [📖 Documentation][docs] Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where it can find those issues. Targets (what Trivy can scan): Container Image Filesystem Git Repository (remote) Virtual Machine Image Kubernetes Scanners (what Trivy can find there): OS packages and software dependencies in use (SBOM) Known vulnerabilities (CVEs) IaC issues"
+   "total_stars": 3060,
+   "homepage": "http://rusty-teams.app/",
+   "readme": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.** Install · Features · How it works · Roadmap · Discord [!NOTE] Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time. Install On Windows, run the installer from Releases. Then sign in with your work account: nothing to register, so it works in company tenants too. [!NOTE] The macOS app is not notarized yet (#876), so macOS blocks the first start. Allow it under System Settings > Privacy & Security > Open Anyway. A nightly updates to newer nightlies and then to the next release. Homebrew installs update with `brew upgr"
   },
   {
    "repo": "gofiber/fiber",
    "desc": "⚡️ Express inspired web framework written in Go",
    "lang": "Go",
-   "stars": "33",
+   "stars": "385",
    "topics": [
     "express",
     "expressjs",
@@ -181,9 +83,91 @@
     "flexible",
     "framework"
    ],
-   "total_stars": 40701,
+   "total_stars": 40973,
    "homepage": "https://gofiber.io",
    "readme": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. Tool Sponsors - supporting Fiber with free IDE licenses and AI credits &nbsp; &nbsp; ⚙️ Installation Fiber requires **Go version `1.26` or higher** to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal: To learn more about Go modules and how they work, you can check out th"
+  },
+  {
+   "repo": "commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": "218",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "total_stars": 65326,
+   "homepage": "https://comma.ai/openpilot",
+   "readme": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: `bash Using openpilot in a car To use openpilot in a car, you need four things: Supported Device:** a comma four, available at comma.ai/shop/comma-four. Software:** The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL `openpilot.comma.ai` to install the release version. Supported Car:** Ensure that you have one of the 325+ supported cars. Car Harness:** You will also need a car harness to connect your comma four to your car. We have detai"
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "lang": "Go",
+   "stars": "369",
+   "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest"
+   ],
+   "total_stars": 40809,
+   "homepage": "https://trivy.dev",
+   "readme": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [📖 Documentation][docs] Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where it can find those issues. Targets (what Trivy can scan): Container Image Filesystem Git Repository (remote) Virtual Machine Image Kubernetes Scanners (what Trivy can find there): OS packages and software dependencies in use (SBOM) Known vulnerabilities (CVEs) IaC issues"
+  },
+  {
+   "repo": "Zaneris/passenger",
+   "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI c",
+   "lang": "C#",
+   "stars": "386",
+   "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp"
+   ],
+   "total_stars": 2155,
+   "homepage": "https://passenger-ide.net",
+   "readme": "Passenger Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's new in 0.5.7 • What it does • Installing • Your coding agent • Buildi"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "1,419",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai"
+   ],
+   "total_stars": 19183,
+   "homepage": "https://decepticon.red",
+   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Coming soon: Self-hosted web workspace The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image. The web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch "
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "lang": "Shell",
+   "stars": "571",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills"
+   ],
+   "total_stars": 339787,
+   "homepage": "",
+   "readme": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry How it works It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, "
   }
  ]
 }
