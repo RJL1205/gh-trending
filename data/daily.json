@@ -1,63 +1,29 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-19T23:57:32+00:00",
- "changed_at": "2026-12-19T23:57:32+00:00",
+ "fetched_at": "2026-12-21T00:36:09+00:00",
+ "changed_at": "2026-12-21T00:36:09+00:00",
  "count": 14,
  "items": [
   {
    "repo": "google/GNM",
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars": "329",
+   "stars": "1,240",
    "topics": [
     "3dmm",
     "digital-human",
     "gnm",
     "parametric-model"
    ],
-   "total_stars": 2919,
+   "total_stars": 4215,
    "homepage": "https://google.github.io/GNM/",
    "readme": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently inc"
-  },
-  {
-   "repo": "Leonxlnx/cinetic",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "lang": "TypeScript",
-   "stars": "1,319",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "total_stars": 5282,
-   "homepage": "",
-   "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
-  },
-  {
-   "repo": "sickn33/agentic-awesome-skills",
-   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-   "lang": "Python",
-   "stars": "83",
-   "topics": [
-    "agent-skills",
-    "agentic-skills",
-    "ai-agent-skills",
-    "ai-agents",
-    "ai-coding",
-    "ai-workflows"
-   ],
-   "total_stars": 52139,
-   "homepage": "https://aaskills.tech/",
-   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Run AAS Core locally** with Codex or Claude Code. Compatible tools Codex Cla"
   },
   {
    "repo": "HiveForensics-AI/knolo-core",
    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, determi",
    "lang": "JavaScript",
-   "stars": "12",
+   "stars": "327",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -66,39 +32,119 @@
     "knolo",
     "knowledge-bases"
    ],
-   "total_stars": 444,
+   "total_stars": 805,
    "homepage": "https://knolo.org",
    "readme": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge. Knowledge should be an asset you can inspect, verify, migrate, an"
   },
   {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "1,170",
-   "topics": [],
-   "total_stars": 353048,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
+   "repo": "Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": "1,369",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "total_stars": 6864,
+   "homepage": "",
+   "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
   },
   {
-   "repo": "commaai/openpilot",
-   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "lang": "Python",
-   "stars": "383",
+   "repo": "ag-ui-protocol/ag-ui",
+   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+   "lang": "TypeScript",
+   "stars": "57",
    "topics": [
-    "advanced-driver-assistance-systems",
-    "driver-assistance-systems",
-    "robotics"
+    "ag-ui-protocol",
+    "agent-frontend",
+    "agent-ui",
+    "agentic-workflow",
+    "ai-agents"
    ],
-   "total_stars": 66193,
-   "homepage": "https://comma.ai/openpilot",
-   "readme": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: `bash Using openpilot in a car To use openpilot in a car, you need four things: Supported Device:** a comma four, available at comma.ai/shop/comma-four. Software:** The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL `openpilot.comma.ai` to install the release version. Supported Car:** Ensure that you have one of the 325+ supported cars. Car Harness:** You will also need a car harness to connect your comma four to your car. We have detai"
+   "total_stars": 23340,
+   "homepage": "https://ag-ui.com",
+   "readme": "The open protocol that connects any agent to any app. Docs** · **Examples** · **Spec** · **Discord** AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.** Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack. [!IMPORTANT] AG-UI 1.0 is here.** T"
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": "180",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent"
+   ],
+   "total_stars": 23052,
+   "homepage": "https://jcode.sh",
+   "readme": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows:** Open PowerShell (not Git Bash) and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See Update channels and Linux self-dev prereleases. Video input:** Drop a cli"
+  },
+  {
+   "repo": "antirez/ds4",
+   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "lang": "C",
+   "stars": "202",
+   "topics": [],
+   "total_stars": 25045,
+   "homepage": "",
+   "readme": "DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash** (including the experimental vision model), DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), Mistral 5 Nano and Flash** (text and vision on Metal, CUDA and ROCm), and additionally **GLM 5.2 and 5.3**, **GLM 5.3 Flash** and DeepSeek V4 PRO**, and **Qwen3.8 Flash Next** (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B** for text and images on Metal, CUDA and ROC"
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": "613",
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows"
+   ],
+   "total_stars": 52769,
+   "homepage": "https://aaskills.tech/",
+   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Run AAS Core locally** with Codex or Claude "
+  },
+  {
+   "repo": "google-research/harness2",
+   "desc": "",
+   "lang": "Python",
+   "stars": "352",
+   "topics": [],
+   "total_stars": 30903,
+   "homepage": "",
+   "readme": "Recursive Agent Harnessing for an Open World A **harness** is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. **Harnessing** is the process of optimizing that system. Harness² is a plug-and-play framework for **recursive agent harnessing** in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed: Task-level recursion** refines the execution harness for the current task through a contrastive **Propose–Probe–Compose** step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts betw"
+  },
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface ",
+   "lang": "Python",
+   "stars": "188",
+   "topics": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills"
+   ],
+   "total_stars": 12956,
+   "homepage": "",
+   "readme": "claude-red Offensive security skills for Claude — drop-in `SKILL.md` files that turn Claude into a context-aware red team operator.** Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing Overview `claude-red` is a curated library of offensive security skills for the Claude Skills system. Each skill is a structured `SKILL.md` file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on dem"
   },
   {
    "repo": "fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars": "598",
+   "stars": "533",
    "topics": [
     "ai-notetaker",
     "byok",
@@ -107,76 +153,15 @@
     "mcp",
     "meeting-notes"
    ],
-   "total_stars": 11081,
+   "total_stars": 11767,
    "homepage": "https://anarlog.so",
    "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install | Platform | How to install | Status | | -------------------------------------------- | --"
-  },
-  {
-   "repo": "NVIDIA/physicsnemo",
-   "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-   "lang": "Python",
-   "stars": "305",
-   "topics": [
-    "cfd",
-    "deep-learning",
-    "machine-learning",
-    "nvidia-gpu",
-    "nvidia-warp",
-    "pde"
-   ],
-   "total_stars": 4116,
-   "homepage": "https://developer.nvidia.com/physicsnemo",
-   "readme": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes. For CUDA 12, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting Semiconductor packaging"
-  },
-  {
-   "repo": "antirez/ds4",
-   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "lang": "C",
-   "stars": "95",
-   "topics": [],
-   "total_stars": 24855,
-   "homepage": "",
-   "readme": "DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash** (including the experimental vision model), DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), Mistral 5 Nano and Flash** (text and vision on Metal, CUDA and ROCm), and additionally **GLM 5.2 and 5.3**, **GLM 5.3 Flash** and DeepSeek V4 PRO**, and **Qwen3.8 Flash Next** (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B** for text and images on Metal, CUDA and ROC"
-  },
-  {
-   "repo": "0x4m4/hexstrike-ai",
-   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and s",
-   "lang": "Python",
-   "stars": "334",
-   "topics": [
-    "0x4m4",
-    "ai",
-    "ai-agents",
-    "ai-cybersecurity",
-    "ai-hacking",
-    "ai-penetration-testing"
-   ],
-   "total_stars": 15724,
-   "homepage": "https://www.hexstrike.com/",
-   "readme": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents** Owned & developed by OTT Cybersecurity LLC** 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference Follow Our Social Accounts &nbsp;&nbsp; Architecture Overview HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works AI Agent Connection** - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol Intelligent Analysis** - Decision engine analyzes targe"
-  },
-  {
-   "repo": "seemoo-lab/openhaystack",
-   "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-   "lang": "Swift",
-   "stars": "189",
-   "topics": [
-    "airtag",
-    "apple",
-    "bluetooth",
-    "find-my",
-    "location-tracker",
-    "macos"
-   ],
-   "total_stars": 14939,
-   "homepage": "https://owlink.org",
-   "readme": "OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking _tags_ that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks. Table of contents What is _OpenHaystack_? History Disclaimer How to use _OpenHaystack_? System requirements Installation Usage How does Apple's Find My network work? Pairing Losing Finding Searching How to track other Bluetooth devices? OpenHaystack Mobile Authors References License What is _OpenHaystack_? OpenHaystack is an application that allows you to create your own accessories that are tracke"
   },
   {
    "repo": "immich-app/immich",
    "desc": "High performance self-hosted photo and video management solution.",
    "lang": "TypeScript",
-   "stars": "197",
+   "stars": "682",
    "topics": [
     "backup-tool",
     "flutter",
@@ -185,40 +170,58 @@
     "javascript",
     "mobile-app"
    ],
-   "total_stars": 122301,
+   "total_stars": 122963,
    "homepage": "https://immich.app",
    "readme": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം [!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! [!NOTE] You can find the main documentation, including installation guides, at https://immich.app/. Links Documentation About Installation Roadmap Demo Features Translations Contributing Demo Access the demo here. For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. Login credentials | Email | Password | | --------------- | -------- | | d"
   },
   {
-   "repo": "google-gemini/gemini-skills",
-   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-   "lang": "Python",
-   "stars": "464",
+   "repo": "openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": "511",
    "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest"
    ],
-   "total_stars": 7079,
-   "homepage": "https://ai.google.dev/gemini-api/docs",
-   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
+   "total_stars": 2943,
+   "homepage": "https://openhack.com",
+   "readme": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. OpenHack does two things: Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks. Scan history, findings, notes, and config"
   },
   {
-   "repo": "HKUDS/Vibe-Trading",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "lang": "Python",
-   "stars": "241",
+   "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+   "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+   "lang": "Assembly",
+   "stars": "42",
    "topics": [
-    "ai-agent",
-    "algorithmic-trading",
-    "backtesting",
-    "fintech",
-    "llm",
-    "mcp"
+    "ps5",
+    "ps5-homebrew",
+    "ps5-jailbreak",
+    "ps5-tools"
    ],
-   "total_stars": 40689,
-   "homepage": "https://vibetrading.wiki/",
-   "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
+   "total_stars": 933,
+   "homepage": "http://paypal.me/salwanstudios",
+   "readme": "PS5 Firmware 14.00 to 14.23 Jailbreak Research Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.** WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow. supported-brightgreen) [!TIP] New here? Start with the proof-of-concept writeups in `POCs/` and the retail 14.00 kernel R/W result.** Older POCs describe earlier stages and retain their original evidence grades. What is in this drop Legend: **[PROVEN]** demonstrated on a real console, **[ANALYSIS]** designed or decompiled but not yet run on hardware, **[REPORTED]** asserted in notes or external, **[CLOSED]** tested and ruled out. Proven"
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+   "lang": "Python",
+   "stars": "659",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface"
+   ],
+   "total_stars": 131494,
+   "homepage": "https://voicestudio.sh",
+   "readme": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Watch the HD tour What you can do Create local instrumental tracks or songs with ACE Music in **Music → Make Mus"
   }
  ]
 }
