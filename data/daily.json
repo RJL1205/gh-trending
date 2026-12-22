@@ -1,106 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-21T00:36:09+00:00",
- "changed_at": "2026-12-21T00:36:09+00:00",
- "count": 14,
+ "fetched_at": "2026-12-22T02:49:34+00:00",
+ "changed_at": "2026-12-22T02:49:34+00:00",
+ "count": 16,
  "items": [
   {
-   "repo": "google/GNM",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "lang": "Python",
-   "stars": "1,240",
-   "topics": [
-    "3dmm",
-    "digital-human",
-    "gnm",
-    "parametric-model"
-   ],
-   "total_stars": 4215,
-   "homepage": "https://google.github.io/GNM/",
-   "readme": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently inc"
-  },
-  {
-   "repo": "HiveForensics-AI/knolo-core",
-   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, determi",
-   "lang": "JavaScript",
-   "stars": "327",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "deterministic-search",
-    "gemini-cli-extension",
-    "knolo",
-    "knowledge-bases"
-   ],
-   "total_stars": 805,
-   "homepage": "https://knolo.org",
-   "readme": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge. Knowledge should be an asset you can inspect, verify, migrate, an"
-  },
-  {
-   "repo": "Leonxlnx/cinetic",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "lang": "TypeScript",
-   "stars": "1,369",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "total_stars": 6864,
-   "homepage": "",
-   "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
-  },
-  {
-   "repo": "ag-ui-protocol/ag-ui",
-   "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-   "lang": "TypeScript",
-   "stars": "57",
-   "topics": [
-    "ag-ui-protocol",
-    "agent-frontend",
-    "agent-ui",
-    "agentic-workflow",
-    "ai-agents"
-   ],
-   "total_stars": 23340,
-   "homepage": "https://ag-ui.com",
-   "readme": "The open protocol that connects any agent to any app. Docs** · **Examples** · **Spec** · **Discord** AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications.** Agents don't fit the request/response model. They stream tokens, call tools mid-response, update shared state, pause for a human, and spawn subagents, and every framework does it differently. AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a terminal, or Slack. [!IMPORTANT] AG-UI 1.0 is here.** T"
-  },
-  {
-   "repo": "1jehuang/jcode",
-   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "lang": "Rust",
-   "stars": "180",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-coding-agent",
-    "claude",
-    "cli",
-    "coding-agent"
-   ],
-   "total_stars": 23052,
-   "homepage": "https://jcode.sh",
-   "readme": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows:** Open PowerShell (not Git Bash) and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See Update channels and Linux self-dev prereleases. Video input:** Drop a cli"
-  },
-  {
-   "repo": "antirez/ds4",
-   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "lang": "C",
-   "stars": "202",
-   "topics": [],
-   "total_stars": 25045,
-   "homepage": "",
-   "readme": "DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash** (including the experimental vision model), DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), Mistral 5 Nano and Flash** (text and vision on Metal, CUDA and ROCm), and additionally **GLM 5.2 and 5.3**, **GLM 5.3 Flash** and DeepSeek V4 PRO**, and **Qwen3.8 Flash Next** (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B** for text and images on Metal, CUDA and ROC"
-  },
-  {
    "repo": "sickn33/agentic-awesome-skills",
-   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars": "613",
+   "stars": "753",
    "topics": [
     "agent-skills",
     "agentic-skills",
@@ -109,76 +17,47 @@
     "ai-coding",
     "ai-workflows"
    ],
-   "total_stars": 52769,
+   "total_stars": 53513,
    "homepage": "https://aaskills.tech/",
-   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Run AAS Core locally** with Codex or Claude "
+   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Choose skills for a project** or compare wri"
   },
   {
-   "repo": "google-research/harness2",
-   "desc": "",
-   "lang": "Python",
-   "stars": "352",
-   "topics": [],
-   "total_stars": 30903,
-   "homepage": "",
-   "readme": "Recursive Agent Harnessing for an Open World A **harness** is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. **Harnessing** is the process of optimizing that system. Harness² is a plug-and-play framework for **recursive agent harnessing** in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed: Task-level recursion** refines the execution harness for the current task through a contrastive **Propose–Probe–Compose** step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts betw"
-  },
-  {
-   "repo": "SnailSploit/Claude-Red",
-   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface ",
-   "lang": "Python",
-   "stars": "188",
-   "topics": [
-    "claude-ai",
-    "claude-pt",
-    "claude-skills",
-    "redteam",
-    "redteam-tools",
-    "skills"
-   ],
-   "total_stars": 12956,
-   "homepage": "",
-   "readme": "claude-red Offensive security skills for Claude — drop-in `SKILL.md` files that turn Claude into a context-aware red team operator.** Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing Overview `claude-red` is a curated library of offensive security skills for the Claude Skills system. Each skill is a structured `SKILL.md` file that primes Claude with expert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the tooling, the edge cases, and the escalation paths. Skills load on dem"
-  },
-  {
-   "repo": "fastrepl/anarlog",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-   "lang": "Rust",
-   "stars": "533",
-   "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes"
-   ],
-   "total_stars": 11767,
-   "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install | Platform | How to install | Status | | -------------------------------------------- | --"
-  },
-  {
-   "repo": "immich-app/immich",
-   "desc": "High performance self-hosted photo and video management solution.",
+   "repo": "Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars": "682",
+   "stars": "1,926",
    "topics": [
-    "backup-tool",
-    "flutter",
-    "google-photos",
-    "google-photos-alternative",
-    "javascript",
-    "mobile-app"
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
    ],
-   "total_stars": 122963,
-   "homepage": "https://immich.app",
-   "readme": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം [!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! [!NOTE] You can find the main documentation, including installation guides, at https://immich.app/. Links Documentation About Installation Roadmap Demo Features Translations Contributing Demo Access the demo here. For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. Login credentials | Email | Password | | --------------- | -------- | | d"
+   "total_stars": 9076,
+   "homepage": "",
+   "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
+  },
+  {
+   "repo": "google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": "1,839",
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "total_stars": 6873,
+   "homepage": "https://google.github.io/GNM/",
+   "readme": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently inc"
   },
   {
    "repo": "openhackai/OpenHack",
    "desc": "The #1 Open Source Pentest Harness",
    "lang": "TypeScript",
-   "stars": "511",
+   "stars": "1,134",
    "topics": [
     "agents",
     "ai",
@@ -187,30 +66,15 @@
     "llm",
     "pentest"
    ],
-   "total_stars": 2943,
+   "total_stars": 4180,
    "homepage": "https://openhack.com",
    "readme": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. OpenHack does two things: Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks. Scan history, findings, notes, and config"
-  },
-  {
-   "repo": "ZigZagBoi1/V14.00-v14.23-Research",
-   "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-   "lang": "Assembly",
-   "stars": "42",
-   "topics": [
-    "ps5",
-    "ps5-homebrew",
-    "ps5-jailbreak",
-    "ps5-tools"
-   ],
-   "total_stars": 933,
-   "homepage": "http://paypal.me/salwanstudios",
-   "readme": "PS5 Firmware 14.00 to 14.23 Jailbreak Research Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.** WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow. supported-brightgreen) [!TIP] New here? Start with the proof-of-concept writeups in `POCs/` and the retail 14.00 kernel R/W result.** Older POCs describe earlier stages and retain their original evidence grades. What is in this drop Legend: **[PROVEN]** demonstrated on a real console, **[ANALYSIS]** designed or decompiled but not yet run on hardware, **[REPORTED]** asserted in notes or external, **[CLOSED]** tested and ruled out. Proven"
   },
   {
    "repo": "debpalash/VoiceStudio",
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
    "lang": "Python",
-   "stars": "659",
+   "stars": "1,640",
    "topics": [
     "ai",
     "audiobook",
@@ -219,9 +83,187 @@
     "elevenlabs-alternative",
     "huggingface"
    ],
-   "total_stars": 131494,
+   "total_stars": 133286,
    "homepage": "https://voicestudio.sh",
    "readme": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Watch the HD tour What you can do Create local instrumental tracks or songs with ACE Music in **Music → Make Mus"
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": "793",
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes"
+   ],
+   "total_stars": 12631,
+   "homepage": "https://anarlog.so",
+   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install | Platform | How to install | Status | | -------------------------------------------- | --"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": "311",
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp"
+   ],
+   "total_stars": 41782,
+   "homepage": "https://vibetrading.wiki/",
+   "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": "678",
+   "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+   ],
+   "total_stars": 11971,
+   "homepage": "https://discord.gg/uVch4puUCs",
+   "readme": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit* `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things. `garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. `garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications."
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that dri",
+   "lang": "Python",
+   "stars": "115",
+   "topics": [
+    "3d-models",
+    "agent-skills",
+    "ai-agents",
+    "ai-art",
+    "blender",
+    "claude-code"
+   ],
+   "total_stars": 5744,
+   "homepage": "https://www.skills.sh/scenario-labs/skills",
+   "readme": "Scenario Agent Skills Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical. The expert tools at the bottom of the list work differently: teams of skills that drive DCC (digital content creation) software and game engines installed on your machine (ZBrush, Blender, Maya, 3ds Max, Unreal Engine, Unity, Godot, Roblox Studio, After Effects), distilled from expert tutorials, conference talks, and official documentation. They need the applica"
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "lang": "JavaScript",
+   "stars": "616",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm"
+   ],
+   "total_stars": 326363,
+   "homepage": "https://ecc.tools",
+   "readme": "Language: English | العربية | Português (Brasil) | 简体中文 | 繁體中文 | 日本語 | 한국어 | Türkçe | Русский | Tiếng Việt | ไทย | Deutsch | Español | Українська | Polski | বাংলা | Italiano | Français [!WARNING] Official sources only.** Install ECC only from verified channels: the GitHub repository github.com/affaan-m/ECC, the npm packages `ecc-universal` and `ecc-agentshield`, the GitHub App, the plugin slug `ecc@ecc`, and the project website ecc.tools. Third-party re-uploads and unofficial mirrors are not maintained or reviewed by the project and may contain malware. Install with Claude Code Use the guided setup or native plugin commands. Both install the same `ecc@ecc` plugin. Choose one and do not stack"
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": "442",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent"
+   ],
+   "total_stars": 23471,
+   "homepage": "https://jcode.sh",
+   "readme": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows:** Open PowerShell (not Git Bash) and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See Update channels and Linux self-dev prereleases. Video input:** Drop a cli"
+  },
+  {
+   "repo": "HuskerMinion/techo5",
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "lang": "Go",
+   "stars": "159",
+   "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5"
+   ],
+   "total_stars": 1762,
+   "homepage": "",
+   "readme": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud. What it does · Devices · Install · What's new · Screenshots · Stock vs TECHO5 · Credits TECHO5** turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices. It replaces Fire OS and Alexa with a small Alpine Linux system and one program that runs the whole device. Your voice goes to your own Home Assistant, not to Amazon. It started on the Echo Show 5, which is where the name comes from (Tech Echo 5). It now runs on Echo Shows, Dots, the Spot and more. See Supported devices. No unlock needed:** TECHO5 Panel is an Android app with the same software inside, for the Meta Portal and Andro"
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, determi",
+   "lang": "JavaScript",
+   "stars": "471",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension",
+    "knolo",
+    "knowledge-bases"
+   ],
+   "total_stars": 1221,
+   "homepage": "https://knolo.org",
+   "readme": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge. Knowledge should be an asset you can inspect, verify, migrate, an"
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": "396",
+   "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+   ],
+   "total_stars": 11674,
+   "homepage": "",
+   "readme": "Fire-Flyer File System (3FS) [!NOTE] Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: Performance and Usability Disaggregated Architecture**: Combines the throughput of thousan"
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "lang": "Python",
+   "stars": "137",
+   "topics": [
+    "a-stock",
+    "ai-agent",
+    "aigc",
+    "desktop-app",
+    "electron",
+    "equity-research"
+   ],
+   "total_stars": 78215,
+   "homepage": "https://dsa.zhulinsen.tech",
+   "readme": "📈 股票智能分析系统 &nbsp; 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览** · **功能特性** · **快速开始** · **推送效果** · **文档中心** · **完整指南** 简体中文 | English | 繁體中文 [!TIP] 🔎 **不知道选哪只股？** 开源选股 AlphaSift 每日选股+策略跟踪 → **免安装在线看今日选股** 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 | 能力 | 覆盖内容 | |------|------| | AI 决策报告 | 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 | | 多市场数据聚合 | 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K "
+  },
+  {
+   "repo": "MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars": "505",
+   "topics": [],
+   "total_stars": 12535,
+   "homepage": "https://designcode.io",
+   "readme": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build. At DesignCode, I teach courses on using AI tools to build apps and games. Skills from the cover | Try the page | How I made it | Open-source skills | | --- | --- | --- | | Exuvia | I used GPT-6.2 Astra on Extra High to code a 3D robot that follows the cursor and scans the interface. Rain collects on the glass buttons and drips off. | Project Scan UI · Rain on Controls | | Folvra | I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the dr"
   }
  ]
 }
