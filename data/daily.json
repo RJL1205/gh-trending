@@ -1,269 +1,365 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-22T02:49:34+00:00",
- "changed_at": "2026-12-22T02:49:34+00:00",
- "count": 16,
+ "fetched_at": "2026-12-24T01:43:13+00:00",
+ "changed_at": "2026-12-24T01:43:13+00:00",
+ "count": 23,
  "items": [
   {
-   "repo": "sickn33/agentic-awesome-skills",
-   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "repo": "mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing",
    "lang": "Python",
-   "stars": "753",
+   "stars": "14",
    "topics": [
-    "agent-skills",
-    "agentic-skills",
-    "ai-agent-skills",
-    "ai-agents",
-    "ai-coding",
-    "ai-workflows"
-   ],
-   "total_stars": 53513,
-   "homepage": "https://aaskills.tech/",
-   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Choose skills for a project** or compare wri"
-  },
-  {
-   "repo": "Leonxlnx/cinetic",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "lang": "TypeScript",
-   "stars": "1,926",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "total_stars": 9076,
-   "homepage": "",
-   "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
-  },
-  {
-   "repo": "google/GNM",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-   "lang": "Python",
-   "stars": "1,839",
-   "topics": [
-    "3dmm",
-    "digital-human",
-    "gnm",
-    "parametric-model"
-   ],
-   "total_stars": 6873,
-   "homepage": "https://google.github.io/GNM/",
-   "readme": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently inc"
-  },
-  {
-   "repo": "openhackai/OpenHack",
-   "desc": "The #1 Open Source Pentest Harness",
-   "lang": "TypeScript",
-   "stars": "1,134",
-   "topics": [
+    "agentops",
     "agents",
     "ai",
-    "cybersecurity",
-    "hacking",
-    "llm",
-    "pentest"
+    "ai-governance",
+    "apache-spark",
+    "evaluation"
    ],
-   "total_stars": 4180,
-   "homepage": "https://openhack.com",
-   "readme": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. OpenHack does two things: Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks. Scan history, findings, notes, and config"
+   "total_stars": 29513,
+   "homepage": "https://mlflow.org",
+   "readme": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over **60 million monthly downloads**, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's compreh"
   },
   {
-   "repo": "debpalash/VoiceStudio",
-   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+   "repo": "pydantic/pydantic",
+   "desc": "Data validation using Python type hints",
    "lang": "Python",
-   "stars": "1,640",
+   "stars": "34",
    "topics": [
-    "ai",
-    "audiobook",
-    "cuda",
-    "dubbing",
-    "elevenlabs-alternative",
-    "huggingface"
+    "hints",
+    "json-schema",
+    "parsing",
+    "pydantic",
+    "python",
+    "python310"
    ],
-   "total_stars": 133286,
-   "homepage": "https://voicestudio.sh",
-   "readme": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudio Pro · VoiceStudio Cloud 🇬🇧 English · 🇨🇳 简体中文 · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇷🇺 Русский · 🇸🇦 العربية · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇳 हिन्दी 🇮🇩 Bahasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Watch the HD tour What you can do Create local instrumental tracks or songs with ACE Music in **Music → Make Mus"
+   "total_stars": 30164,
+   "homepage": "https://pydantic.dev/docs/validation",
+   "readme": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfire :fire: Logfire is an observability and evaluation platform for AI applications and agents. Debug and trace agent execution, evaluate AI outputs, and manage model interactions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some breaking changes compared to Pydantic V1. If you're using Pydantic V1 you m"
   },
   {
-   "repo": "fastrepl/anarlog",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-   "lang": "Rust",
-   "stars": "793",
+   "repo": "apache/kafka",
+   "desc": "Apache Kafka - A distributed event streaming platform",
+   "lang": "Java",
+   "stars": "17",
    "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes"
+    "java",
+    "kafka",
+    "scala",
+    "streaming"
    ],
-   "total_stars": 12631,
-   "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install | Platform | How to install | Status | | -------------------------------------------- | --"
+   "total_stars": 34456,
+   "homepage": "https://kafka.apache.org/",
+   "readme": "Apache Kafka** is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Java installed. We build and test Apache Kafka with Java versions 17 and 25. The `release` parameter in javac is set to `11` for the clients and streams modules, and `17` for the rest, ensuring compatibility with their respective minimum Java versions. Similarly, the `release` parameter in scalac is set to `11` for the streams modules and `17` for the rest. Scala 2.13 is the only supported version in Apache Kafka. Build a JAR and run it Follow instructions in https:/"
   },
   {
-   "repo": "HKUDS/Vibe-Trading",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "lang": "Python",
-   "stars": "311",
+   "repo": "solidjs/solid",
+   "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "lang": "TypeScript",
+   "stars": "",
    "topics": [
-    "ai-agent",
-    "algorithmic-trading",
-    "backtesting",
-    "fintech",
-    "llm",
-    "mcp"
+    "declarative",
+    "fine-grained",
+    "javascript",
+    "jsx",
+    "performance",
+    "proxies"
    ],
-   "total_stars": 41782,
-   "homepage": "https://vibetrading.wiki/",
-   "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
+   "total_stars": 37194,
+   "homepage": "https://solidjs.com",
+   "readme": "Website • Docs • Tutorial • Playground • Discord** Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity. Declare your state and use it throughout your app — when a piece of state changes, only the code that depends on it re-runs. At a glance Try it in our Playground. Explain this! Solid compiles your JSX to real DOM operations at build time. The component function runs once on mount; reactivity is per-expression, not per-render. The `{doubled()}` expression compiles to a tracked update that only touches that one DOM position when `count()` changes. Reads update o"
   },
   {
-   "repo": "NVIDIA/garak",
-   "desc": "the LLM vulnerability scanner",
-   "lang": "Python",
-   "stars": "678",
-   "topics": [
-    "ai",
-    "llm-evaluation",
-    "llm-security",
-    "security-scanners",
-    "vulnerability-assessment"
-   ],
-   "total_stars": 11971,
-   "homepage": "https://discord.gg/uVch4puUCs",
-   "readme": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit* `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things. `garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. `garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications."
-  },
-  {
-   "repo": "scenario-labs/skills",
-   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that dri",
-   "lang": "Python",
-   "stars": "115",
-   "topics": [
-    "3d-models",
-    "agent-skills",
-    "ai-agents",
-    "ai-art",
-    "blender",
-    "claude-code"
-   ],
-   "total_stars": 5744,
-   "homepage": "https://www.skills.sh/scenario-labs/skills",
-   "readme": "Scenario Agent Skills Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how to create production-ready content with Scenario through the Scenario MCP server: images, video, audio, textures, skyboxes, 3D assets, and custom-trained models, for games, entertainment, and any creative vertical. The expert tools at the bottom of the list work differently: teams of skills that drive DCC (digital content creation) software and game engines installed on your machine (ZBrush, Blender, Maya, 3ds Max, Unreal Engine, Unity, Godot, Roblox Studio, After Effects), distilled from expert tutorials, conference talks, and official documentation. They need the applica"
-  },
-  {
-   "repo": "affaan-m/ECC",
-   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "repo": "sveltejs/svelte",
+   "desc": "web development for the rest of us",
    "lang": "JavaScript",
-   "stars": "616",
+   "stars": "24",
    "topics": [
-    "ai-agents",
-    "anthropic",
+    "compiler",
+    "template",
+    "ui"
+   ],
+   "total_stars": 90241,
+   "homepage": "https://svelte.dev",
+   "readme": "What is Svelte? Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM. Learn more at the Svelte website, or stop by the Discord chatroom. Supporting Svelte Svelte is an MIT-licensed open source project with its ongoing development made possible entirely by fantastic volunteers. If you'd like to support their efforts, please consider: Becoming a backer on Open Collective. Funds donated via Open Collective will be used for compensating expenses related to Svelte's development such as hosting costs. If sufficient donations are received, funds may also be used to support Sv"
+  },
+  {
+   "repo": "golang/go",
+   "desc": "The Go programming language",
+   "lang": "Go",
+   "stars": "45",
+   "topics": [
+    "go",
+    "golang",
+    "language",
+    "programming-language"
+   ],
+   "total_stars": 138407,
+   "homepage": "https://go.dev",
+   "readme": "The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4-by].* Our canonical Git repository is located at https://go.googlesource.com/go. There is a mirror of the repository at https://github.com/golang/go. Unless otherwise noted, the Go source files are distributed under the BSD-style license found in the LICENSE file. Download and Install Binary Distributions Official binary distributions are available at https://go.dev/dl/. After downloading a binary release, visit https://go.dev/doc/install for installation in"
+  },
+  {
+   "repo": "dmlc/xgboost",
+   "desc": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+   "lang": "C++",
+   "stars": "5",
+   "topics": [
+    "distributed-systems",
+    "gbdt",
+    "gbm",
+    "gbrt",
+    "machine-learning",
+    "xgboost"
+   ],
+   "total_stars": 29172,
+   "homepage": "https://xgboost.readthedocs.io/",
+   "readme": "eXtreme Gradient Boosting =========== Blog | Documentation | Resources | Contributors | Release Notes XGBoost is an optimized distributed gradient boosting library designed to be highly ***efficient***, ***flexible*** and ***portable***. It implements machine learning algorithms under the Gradient Boosting framework. XGBoost provides a parallel tree boosting (also known as GBDT, GBM) that solve many data science problems in a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples. License © Contributors, 2021. Licensed under an Apache-2 license. Contribute to XGBoost XGBoost"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "lang": "Python",
+   "stars": "55",
+   "topics": [
+    "amd",
+    "blackwell",
+    "cuda",
+    "deepseek",
+    "deepseek-v3",
+    "gpt"
+   ],
+   "total_stars": 99428,
+   "homepage": "https://vllm.ai",
+   "readme": "Easy, fast, and cheap LLM serving for everyone | Documentation | Blog | Paper | Twitter/X | User Forum | Developer Slack | 🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please visit vllm.ai/events to join us. About vLLM is a fast and easy-to-use library for LLM inference and serving. Originally developed in the Sky Computing Lab at UC Berkeley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: State-of-the-art serving throughput Efficient management of attention ke"
+  },
+  {
+   "repo": "n8n-io/n8n",
+   "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "lang": "TypeScript",
+   "stars": "139",
+   "topics": [
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow",
+    "development"
+   ],
+   "total_stars": 215150,
+   "homepage": "https://n8n.io",
+   "readme": "n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production. Key Capabilities AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human app"
+  },
+  {
+   "repo": "electron/electron",
+   "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+   "lang": "C++",
+   "stars": "17",
+   "topics": [
+    "c-plus-plus",
+    "chrome",
+    "css",
+    "electron",
+    "html",
+    "javascript"
+   ],
+   "total_stars": 124523,
+   "homepage": "https://electronjs.org",
+   "readme": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML and CSS. It is based on Node.js and Chromium and is used by the Visual Studio Code and many other apps. Follow @electronjs on Twitter for important announcements. This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use `npm`. The preferred method is to install Electron as a development dependency in your a"
+  },
+  {
+   "repo": "eslint/eslint",
+   "desc": "Find and fix problems in your JavaScript code.",
+   "lang": "JavaScript",
+   "stars": "4",
+   "topics": [
+    "ecmascript",
+    "eslint",
+    "javascript",
+    "linter",
+    "static-code-analysis"
+   ],
+   "total_stars": 27780,
+   "homepage": "https://eslint.org",
+   "readme": "ESLint Website | Configure ESLint | Rules | Contribute to ESLint | Report Bugs | Code of Conduct | X | Discord | Mastodon | Bluesky ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is similar to JSLint and JSHint with a few exceptions: ESLint uses Espree for JavaScript parsing. ESLint uses an AST to evaluate patterns in code. ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime. Table of Contents Installation and Usage Configuration Version Support Code of Conduct Filing Issues Frequently Asked Questions Releases Security Policy Semantic Versioning Policy ESM Dependencies License Team Spo"
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "lang": "Rust",
+   "stars": "649",
+   "topics": [
     "claude",
     "claude-code",
-    "developer-tools",
-    "llm"
+    "esp32",
+    "firmware",
+    "home-assistant",
+    "home-automation"
    ],
-   "total_stars": 326363,
-   "homepage": "https://ecc.tools",
-   "readme": "Language: English | العربية | Português (Brasil) | 简体中文 | 繁體中文 | 日本語 | 한국어 | Türkçe | Русский | Tiếng Việt | ไทย | Deutsch | Español | Українська | Polski | বাংলা | Italiano | Français [!WARNING] Official sources only.** Install ECC only from verified channels: the GitHub repository github.com/affaan-m/ECC, the npm packages `ecc-universal` and `ecc-agentshield`, the GitHub App, the plugin slug `ecc@ecc`, and the project website ecc.tools. Third-party re-uploads and unofficial mirrors are not maintained or reviewed by the project and may contain malware. Install with Claude Code Use the guided setup or native plugin commands. Both install the same `ecc@ecc` plugin. Choose one and do not stack"
+   "total_stars": 110077,
+   "homepage": "https://cognitum.one",
+   "readme": "π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi** ## Turn ordinary WiFi into a spatial intelligence / sensing system.** Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics. Works natively with the four major smart-home ecosystems: **Home Assistant** via the HA-DISCO MQTT publisher, **Apple Home & HomePod** as a discoverable HAP-1.1 bridge, **Google Home** + **Amazon Alexa** via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room with zero custom skills. Drop into any **Home Assi"
   },
   {
-   "repo": "1jehuang/jcode",
-   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-   "lang": "Rust",
-   "stars": "442",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-coding-agent",
-    "claude",
-    "cli",
-    "coding-agent"
-   ],
-   "total_stars": 23471,
-   "homepage": "https://jcode.sh",
-   "readme": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows:** Open PowerShell (not Git Bash) and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See Update channels and Linux self-dev prereleases. Video input:** Drop a cli"
-  },
-  {
-   "repo": "HuskerMinion/techo5",
-   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "repo": "gohugoio/hugo",
+   "desc": "The world’s fastest framework for building websites.",
    "lang": "Go",
-   "stars": "159",
+   "stars": "14",
    "topics": [
-    "alexa-alternative",
-    "alpine-linux",
-    "checkers",
-    "cronos",
-    "echo-show",
-    "echo-show-5"
+    "blog-engine",
+    "cms",
+    "content-management-system",
+    "documentation-tool",
+    "go",
+    "hugo"
    ],
-   "total_stars": 1762,
-   "homepage": "",
-   "readme": "Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud. What it does · Devices · Install · What's new · Screenshots · Stock vs TECHO5 · Credits TECHO5** turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices. It replaces Fire OS and Alexa with a small Alpine Linux system and one program that runs the whole device. Your voice goes to your own Home Assistant, not to Amazon. It started on the Echo Show 5, which is where the name comes from (Tech Echo 5). It now runs on Echo Shows, Dots, the Spot and more. See Supported devices. No unlock needed:** TECHO5 Panel is an Android app with the same software inside, for the Meta Portal and Andro"
+   "total_stars": 90884,
+   "homepage": "https://gohugo.io",
+   "readme": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]: CONTRIBUTING.md [create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=feature_request.md [details]: https://gohugo.io/host-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/ [features]: https://gohugo.io/about/features/ [forum]: https://disco"
   },
   {
-   "repo": "HiveForensics-AI/knolo-core",
-   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, determi",
-   "lang": "JavaScript",
-   "stars": "471",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "deterministic-search",
-    "gemini-cli-extension",
-    "knolo",
-    "knowledge-bases"
-   ],
-   "total_stars": 1221,
-   "homepage": "https://knolo.org",
-   "readme": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge. Knowledge should be an asset you can inspect, verify, migrate, an"
-  },
-  {
-   "repo": "deepseek-ai/3FS",
-   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-   "lang": "C++",
-   "stars": "396",
-   "topics": [
-    "ai-infra",
-    "distributed-file-system",
-    "erasure-coding",
-    "kvcache",
-    "rdma"
-   ],
-   "total_stars": 11674,
-   "homepage": "",
-   "readme": "Fire-Flyer File System (3FS) [!NOTE] Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: Performance and Usability Disaggregated Architecture**: Combines the throughput of thousan"
-  },
-  {
-   "repo": "ZhuLinsen/daily_stock_analysis",
-   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "lang": "Python",
-   "stars": "137",
+   "stars": "1,249",
    "topics": [
-    "a-stock",
-    "ai-agent",
-    "aigc",
-    "desktop-app",
-    "electron",
-    "equity-research"
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line"
    ],
-   "total_stars": 78215,
-   "homepage": "https://dsa.zhulinsen.tech",
-   "readme": "📈 股票智能分析系统 &nbsp; 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱 产品预览** · **功能特性** · **快速开始** · **推送效果** · **文档中心** · **完整指南** 简体中文 | English | 繁體中文 [!TIP] 🔎 **不知道选哪只股？** 开源选股 AlphaSift 每日选股+策略跟踪 → **免安装在线看今日选股** 💖 赞助商 (Sponsors) 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册 🖥️ 产品预览 点击动图查看完整演示 ✨ 功能特性 | 能力 | 覆盖内容 | |------|------| | AI 决策报告 | 核心结论、评分、趋势、买卖点位、风险警报、催化因素、操作检查清单 | | 多市场数据聚合 | 覆盖 A股、港股、美股、日股、韩股、台股、澳股（ASX）和 ETF，支持行情、K "
+   "total_stars": 168581,
+   "homepage": "https://www.uupm.cc/",
+   "readme": "UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Check Out Our New Skill: Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the "
   },
   {
-   "repo": "MengTo/Skills",
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-   "lang": "HTML",
-   "stars": "505",
+   "repo": "mongodb/mongo",
+   "desc": "The MongoDB Database",
+   "lang": "C++",
+   "stars": "7",
+   "topics": [
+    "c-plus-plus",
+    "database",
+    "mongodb",
+    "nosql"
+   ],
+   "total_stars": 28787,
+   "homepage": "https://www.mongodb.com/",
+   "readme": "MongoDB README Welcome to MongoDB! Components `mongod` - The database server. `mongos` - Sharding router. Download MongoDB https://www.mongodb.com/try/download/community Using homebrew `brew tap mongodb/brew` Using docker image `docker pull mongodb/mongodb-community-server` Download the MongoDB Shell https://www.mongodb.com/try/download/shell Using homebrew `brew install mongosh` Building See Building MongoDB. Running For command line options invoke: To run a single server database: Installing Compass You can install compass using the `install_compass` script packaged with MongoDB: This will download the appropriate MongoDB Compass package for your platform and install it. Drivers Client dri"
+  },
+  {
+   "repo": "keycloak/keycloak",
+   "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+   "lang": "Java",
+   "stars": "23",
+   "topics": [
+    "keycloak",
+    "oidc",
+    "saml"
+   ],
+   "total_stars": 38596,
+   "homepage": "https://www.keycloak.org",
+   "readme": "Open Source Identity and Access Management Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentication, user management, fine-grained authorization, and more. Help and Documentation Documentation User Mailing List - Mailing list for help and general questions about Keycloak Join #keycloak for general questions, or #keycloak-dev on Slack for design and development discussions, by creating an account at https://slack.cncf.io/. Reporting Security Vulnerabilities If you have found a security vulnerability, please look at the instructions on how to properly report i"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": "851",
    "topics": [],
-   "total_stars": 12535,
-   "homepage": "https://designcode.io",
-   "readme": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build. At DesignCode, I teach courses on using AI tools to build apps and games. Skills from the cover | Try the page | How I made it | Open-source skills | | --- | --- | --- | | Exuvia | I used GPT-6.2 Astra on Extra High to code a 3D robot that follows the cursor and scans the interface. Rain collects on the glass buttons and drips off. | Project Scan UI · Rain on Controls | | Folvra | I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the dr"
+   "total_stars": 8658,
+   "homepage": "https://reverseapi.dev",
+   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars": "2,957",
+   "topics": [],
+   "total_stars": 11210,
+   "homepage": "https://docs.nvidia.com/noca/docs/overview",
+   "readme": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. T"
+  },
+  {
+   "repo": "earendil-works/pi",
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "lang": "TypeScript",
+   "stars": "526",
+   "topics": [],
+   "total_stars": 128986,
+   "homepage": "",
+   "readme": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with extensions, skills, prompt templates, and themes. Bundle them as Pi packages and share via npm or git. Pi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way. Use Pi interactively, automate it in print or JSON mode, control it over RPC, or build apps with the Pi TypeScript SDK. See OpenClaw for a real-world integratio"
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "desc": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "lang": "TypeScript",
+   "stars": "34",
+   "topics": [
+    "android",
+    "appwrite",
+    "backend",
+    "backend-as-a-service",
+    "docker",
+    "firebase"
+   ],
+   "total_stars": 59228,
+   "homepage": "https://appwrite.io",
+   "readme": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in one place. English | 简体中文 Appwrite is an MCP and agent-first, open-source platform for building and scaling apps. MCP is included, so coding agents can operate on a live Appwrite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, Codex, and other agents through the hosted MCP server, or integrate a"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
+   "lang": "Go",
+   "stars": "414",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "total_stars": 60392,
+   "homepage": "https://open-codereview.ai",
+   "readme": "OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia | Português (Brasil) What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments wi"
+  },
+  {
+   "repo": "mrdoob/three.js",
+   "desc": "JavaScript 3D Library.",
+   "lang": "JavaScript",
+   "stars": "150",
+   "topics": [
+    "3d",
+    "augmented-reality",
+    "canvas",
+    "html5",
+    "javascript",
+    "svg"
+   ],
+   "total_stars": 122303,
+   "homepage": "https://threejs.org/",
+   "readme": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] JavaScript 3D library The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera, and a geometric cube, and it adds the cube to the scene. It then cre"
+  },
+  {
+   "repo": "evanw/esbuild",
+   "desc": "An extremely fast bundler for the web",
+   "lang": "Go",
+   "stars": "4",
+   "topics": [
+    "bundler",
+    "commonjs",
+    "compiler",
+    "css",
+    "esm",
+    "javascript"
+   ],
+   "total_stars": 40322,
+   "homepage": "https://esbuild.github.io/",
+   "readme": "Website | Getting started | Documentation | Plugins | FAQ Why? Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance, and create an easy-to-use modern bundler along the way. Major features: Extreme speed without needing a cache JavaScript, CSS, TypeScript, and JSX built-in A straightforward API for CLI, JS, and Go Bundles ESM and CommonJS modules Bundles CSS including CSS modules Tree shaking, minification, and source maps Local server, watch mode, and plugins Check out the getting started instructions if you want to give esbuild a try."
   }
  ]
 }

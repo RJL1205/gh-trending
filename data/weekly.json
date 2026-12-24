@@ -1,31 +1,14 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-22T02:49:40+00:00",
- "changed_at": "2026-12-22T02:49:40+00:00",
- "count": 13,
+ "fetched_at": "2026-12-24T01:43:18+00:00",
+ "changed_at": "2026-12-24T01:43:18+00:00",
+ "count": 14,
  "items": [
-  {
-   "repo": "BitterSecurity/Decepticon",
-   "desc": "Autonomous Hacking Agent for Red Team",
-   "lang": "Python",
-   "stars": "8,514",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "aof",
-    "autonomous-exploit-testing",
-    "cybersecurity"
-   ],
-   "total_stars": 21972,
-   "homepage": "https://decepticon.red",
-   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Roadmap Product priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, not a release date. Port Decepticon to Rust.** In progress. The installable release is still the Python CLI and Compose stack. The Rust runtime is an opt-in source preview. Migrate the "
-  },
   {
    "repo": "Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars": "6,203",
+   "stars": "9,219",
    "topics": [
     "agent-skills",
     "claude-code",
@@ -34,7 +17,7 @@
     "motion-design",
     "remotion"
    ],
-   "total_stars": 9076,
+   "total_stars": 11658,
    "homepage": "",
    "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
   },
@@ -42,9 +25,9 @@
    "repo": "openai/plugins",
    "desc": "OpenAI Plugins",
    "lang": "JavaScript",
-   "stars": "3,891",
+   "stars": "3,459",
    "topics": [],
-   "total_stars": 12640,
+   "total_stars": 12940,
    "homepage": "",
    "readme": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules `plugins/notion` f"
   },
@@ -52,7 +35,7 @@
    "repo": "shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars": "4,857",
+   "stars": "4,733",
    "topics": [
     "agentic-ai",
     "agentic-coding",
@@ -61,56 +44,15 @@
     "ai",
     "ai-agents"
    ],
-   "total_stars": 74869,
+   "total_stars": 75460,
    "homepage": "https://linkedin.com/in/shanraisshan",
    "readme": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | |---------|----------|-------------| | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mc"
-  },
-  {
-   "repo": "twobirdsfly/Hentai-Park",
-   "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline ",
-   "lang": "TypeScript",
-   "stars": "9,060",
-   "topics": [],
-   "total_stars": 23732,
-   "homepage": "",
-   "readme": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 稳定版**：v0.15.6 体验版**：v0.17.6 HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。 Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。 iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 macOS**：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 Linux** 可在 Ubuntu 26.04 x86_64 上本地构建和安装原生预览版，发布页暂未提供安装包。 Web**：可自行部署供一人使用，远程访问需要实例凭据，建议使用 HTTPS，可信私网也可用 HTTP 直连。各端之间没有自动同步。 平台说明与安装方"
-  },
-  {
-   "repo": "Ray-lea/Argus",
-   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "lang": "Rust",
-   "stars": "11,237",
-   "topics": [
-    "gpui",
-    "process-manager",
-    "rust",
-    "system-monitor",
-    "task-manager",
-    "windows"
-   ],
-   "total_stars": 31251,
-   "homepage": "https://argustask.com",
-   "readme": "Argus 快速、现代、信息丰富的 Windows 任务管理器** D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 | | Argus | 系统任务管理器 | | --- | --- | --- | | 页面切换与排序 | 28–52 ms | 127–871 ms | | 冷启动 | 739 ms | 2970 ms | | 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 | | 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 | | 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 | 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 性能 ：CPU 每核心、频率、温度"
-  },
-  {
-   "repo": "google-gemini/gemini-skills",
-   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-   "lang": "Python",
-   "stars": "2,247",
-   "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
-   ],
-   "total_stars": 7627,
-   "homepage": "https://ai.google.dev/gemini-api/docs",
-   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
   },
   {
    "repo": "deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars": "830",
+   "stars": "1,847",
    "topics": [
     "ai-infra",
     "distributed-file-system",
@@ -118,69 +60,15 @@
     "kvcache",
     "rdma"
    ],
-   "total_stars": 11674,
+   "total_stars": 12554,
    "homepage": "",
    "readme": "Fire-Flyer File System (3FS) [!NOTE] Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: Performance and Usability Disaggregated Architecture**: Combines the throughput of thousan"
-  },
-  {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "7,815",
-   "topics": [],
-   "total_stars": 354733,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
-  },
-  {
-   "repo": "magnitudedev/magnitude",
-   "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-   "lang": "Rust",
-   "stars": "4,335",
-   "topics": [],
-   "total_stars": 23917,
-   "homepage": "https://magnitude.dev",
-   "readme": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more). ⭐ Help us reach more developers and grow the Magnitude community. Star this repo! Get started Download the installer: macOS:** Apple silicon · Intel Windows:** x64 · ARM Linux x64:** .deb · .rpm · .pkg.tar.zst Linux ARM64:** .deb · .rpm Setting up a server? Install the CLI only: For more info, see CLI only. For Docker container installs, see Do"
-  },
-  {
-   "repo": "NousResearch/hermes-agent",
-   "desc": "The agent that grows with you",
-   "lang": "Python",
-   "stars": "3,412",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "anthropic",
-    "chatgpt",
-    "claude"
-   ],
-   "total_stars": 275245,
-   "homepage": "https://hermesagent.com",
-   "readme": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. What can Hermes do? Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with `hermes model` — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, "
-  },
-  {
-   "repo": "horizon-rust/horizon",
-   "desc": "Minecraft 26.3 rewritten in Rust.",
-   "lang": "Rust",
-   "stars": "3,261",
-   "topics": [
-    "game-engine",
-    "gamedev",
-    "linux",
-    "minecraft",
-    "minecraft-java",
-    "reimplementation"
-   ],
-   "total_stars": 15603,
-   "homepage": "https://playhorizon.dev",
-   "readme": "Minecraft 26.4.1, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are not Horizon. See official download sources . Install guide · Docs · Mods · SMP · Discord Official SMP: play.playhorizon.dev Running on Horizon's Rust server. Join with Horizon or any Minecraft: Java Edition 26.3 client. Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page . Official SMP Our community survival server at play.playhorizon.dev runs on Horizon's own Rust s"
   },
   {
    "repo": "fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars": "2,079",
+   "stars": "3,416",
    "topics": [
     "ai-notetaker",
     "byok",
@@ -189,9 +77,142 @@
     "mcp",
     "meeting-notes"
    ],
-   "total_stars": 12631,
+   "total_stars": 13819,
    "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install | Platform | How to install | Status | | -------------------------------------------- | --"
+   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: On Windows 10 or 11, x64 (beta), in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the command"
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": "2,498",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "total_stars": 7889,
+   "homepage": "https://ai.google.dev/gemini-api/docs",
+   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "5,794",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "total_stars": 23207,
+   "homepage": "https://decepticon.red",
+   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Decepticon Desktop — Early Access Coming soon to **macOS, Windows, and Linux**. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist →** \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Roadmap Product priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, n"
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": "11,651",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "total_stars": 34706,
+   "homepage": "https://argustask.com",
+   "readme": "Argus 快速、现代、信息丰富的 Windows 任务管理器** D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 | | Argus | 系统任务管理器 | | --- | --- | --- | | 页面切换与排序 | 28–52 ms | 127–871 ms | | 冷启动 | 739 ms | 2970 ms | | 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 | | 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 | | 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 | 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 性能 ：CPU 每核心、频率、温度"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": "2,748",
+   "topics": [],
+   "total_stars": 8658,
+   "homepage": "https://reverseapi.dev",
+   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
+  },
+  {
+   "repo": "commaai/openpilot",
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars": "1,937",
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "total_stars": 66660,
+   "homepage": "https://comma.ai/openpilot",
+   "readme": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: `bash Using openpilot in a car To use openpilot in a car, you need four things: Supported Device:** a comma four, available at comma.ai/shop/comma-four. Software:** The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL `openpilot.comma.ai` to install the release version. Supported Car:** Ensure that you have one of the 325+ supported cars. Car Harness:** You will also need a car harness to connect your comma four to your car. We have detai"
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": "2,785",
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp"
+   ],
+   "total_stars": 43158,
+   "homepage": "https://vibetrading.wiki/",
+   "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": "2,983",
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows"
+   ],
+   "total_stars": 54707,
+   "homepage": "https://aaskills.tech/",
+   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,925+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Choose skills for a project** or compare wri"
+  },
+  {
+   "repo": "0x4m4/hexstrike-ai",
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and s",
+   "lang": "Python",
+   "stars": "2,008",
+   "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing"
+   ],
+   "total_stars": 16566,
+   "homepage": "https://www.hexstrike.com/",
+   "readme": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents** Owned & developed by OTT Cybersecurity LLC** 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference Follow Our Social Accounts &nbsp;&nbsp; Architecture Overview HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works AI Agent Connection** - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol Intelligent Analysis** - Decision engine analyzes targe"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "7,195",
+   "topics": [],
+   "total_stars": 356240,
+   "homepage": "https://aihero.dev/skills",
+   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
   }
  ]
 }
