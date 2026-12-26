@@ -1,241 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-25T01:36:32+00:00",
- "changed_at": "2026-12-25T01:36:32+00:00",
- "count": 18,
+ "fetched_at": "2026-12-26T01:30:24+00:00",
+ "changed_at": "2026-12-26T01:30:24+00:00",
+ "count": 15,
  "items": [
-  {
-   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "lang": "Python",
-   "stars": "1,251",
-   "topics": [
-    "ai-skills",
-    "antigravity",
-    "claude",
-    "claude-code",
-    "codex",
-    "command-line"
-   ],
-   "total_stars": 170092,
-   "homepage": "https://www.uupm.cc/",
-   "readme": "UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Check Out Our New Skill: Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the "
-  },
-  {
-   "repo": "google-gemini/demolab",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-   "lang": "JavaScript",
-   "stars": "560",
-   "topics": [],
-   "total_stars": 9424,
-   "homepage": "",
-   "readme": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. Skills in this repo | Skill | Description | | :--- | :--- | | `deep-research` | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. | | `gemini-fro"
-  },
-  {
-   "repo": "google/skills",
-   "desc": "Agent Skills for Google products and technologies",
-   "lang": "Python",
-   "stars": "267",
-   "topics": [
-    "google",
-    "googlecloud",
-    "skills"
-   ],
-   "total_stars": 27463,
-   "homepage": "",
-   "readme": "Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global). If `npx` is not available in your environment, install Node.js, which includes `npm` and `npx`. Updating Skills To update previously installed skills to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Available Skills Getting started with Google Cloud** Authenticating and Authorizing to Google Cloud (IAM)** Google Cloud Recipe: Foundation Builder** Onboarding to Google Clou"
-  },
-  {
-   "repo": "NVIDIA/NOCA",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-   "lang": "Python",
-   "stars": "1,669",
-   "topics": [],
-   "total_stars": 12338,
-   "homepage": "https://docs.nvidia.com/noca/docs/overview",
-   "readme": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. T"
-  },
-  {
-   "repo": "earendil-works/pi",
-   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-   "lang": "TypeScript",
-   "stars": "422",
-   "topics": [],
-   "total_stars": 129412,
-   "homepage": "",
-   "readme": "New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md. Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with extensions, skills, prompt templates, and themes. Bundle them as Pi packages and share via npm or git. Pi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way. Use Pi interactively, automate it in print or JSON mode, control it over RPC, or build apps with the Pi TypeScript SDK. See OpenClaw for a real-world integratio"
-  },
-  {
-   "repo": "stablyai/orca",
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "lang": "TypeScript",
-   "stars": "3,035",
-   "topics": [
-    "ade",
-    "agent-ide",
-    "ai-agents",
-    "automation",
-    "bot",
-    "claude-code"
-   ],
-   "total_stars": 210894,
-   "homepage": "https://orca.dev",
-   "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside of your ADE Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orchestra"
-  },
-  {
-   "repo": "kalil0321/reverse-api-engineer",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "lang": "Python",
-   "stars": "986",
-   "topics": [],
-   "total_stars": 10054,
-   "homepage": "https://reverseapi.dev",
-   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
-  },
-  {
-   "repo": "f/prompts.chat",
-   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-   "lang": "MDX",
-   "stars": "127",
-   "topics": [
-    "ai",
-    "artificial-intelligence",
-    "awesome-list",
-    "chatgpt",
-    "chatgpt-prompts",
-    "claude"
-   ],
-   "total_stars": 181136,
-   "homepage": "https://prompts.chat",
-   "readme": "prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 View on GitHub • 🚀 Self-Host 🏆 Featured in Forbes · 🎓 Referenced by Harvard , Columbia · 📄 40+ academic citations · ❤️ Most liked dataset on Hugging Face ⭐ 143k+ GitHub stars · 🏅 GitHub Staff Pick · 🚀 First prompt library (Dec 2022) Loved by AI pioneers: Greg Brockman (OpenAI Co-Founder) · Wojciech Zaremba (OpenAI Co-Founder) · Clement Delangue (Hugging Face CEO) · Thomas Dohmke (Former GitHub CEO) What is this? A curated collection of **prompts** for AI chat models. Originally created "
-  },
-  {
-   "repo": "hacksider/Deep-Live-Cam",
-   "desc": "real time face swap and one-click video deepfake with only a single image",
-   "lang": "Python",
-   "stars": "450",
-   "topics": [
-    "ai",
-    "ai-deep-fake",
-    "ai-face",
-    "ai-webcam",
-    "artificial-intelligence",
-    "deep-fake"
-   ],
-   "total_stars": 101934,
-   "homepage": "https://deeplivecam.net/",
-   "readme": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design. We are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add "
-  },
-  {
-   "repo": "alibaba/open-code-review",
-   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
-   "lang": "Go",
-   "stars": "444",
-   "topics": [
-    "agent",
-    "agent-skills",
-    "code-review",
-    "code-review-assistant",
-    "harness",
-    "repository-level-context"
-   ],
-   "total_stars": 60862,
-   "homepage": "https://open-codereview.ai",
-   "readme": "OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia | Português (Brasil) What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments wi"
-  },
-  {
-   "repo": "BerriAI/litellm",
-   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,",
-   "lang": "Python",
-   "stars": "75",
-   "topics": [
-    "ai-gateway",
-    "anthropic",
-    "azure-openai",
-    "bedrock",
-    "gateway",
-    "langchain"
-   ],
-   "total_stars": 65789,
-   "homepage": "https://docs.litellm.ai/docs/",
-   "readme": "🚅 LiteLLM LiteLLM AI Gateway Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format. LiteLLM Proxy Server (AI Gateway) | Hosted Proxy | Enterprise Tier | Website What is LiteLLM LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format. Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a centralized service for your team or organization. Jump to LiteLLM Proxy (LLM Gateway) Docs** Jump to Supported LLM Providers** Why LiteLLM Managing LLM calls across providers gets c"
-  },
-  {
-   "repo": "fastrepl/anarlog",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-   "lang": "Rust",
-   "stars": "373",
-   "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes"
-   ],
-   "total_stars": 14194,
-   "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: On Windows 10 or 11, x64 (beta), in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the command"
-  },
-  {
-   "repo": "anthropics/skills",
-   "desc": "Public repository for Agent Skills",
-   "lang": "Python",
-   "stars": "414",
-   "topics": [
-    "agent-skills"
-   ],
-   "total_stars": 211907,
-   "homepage": "",
-   "readme": "Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: What are skills? Using skills in Claude How to create custom skills Equipping agents for the real world with Agent Skills About This Reposit"
-  },
-  {
-   "repo": "pingdotgg/t3code",
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "lang": "TypeScript",
-   "stars": "1,051",
-   "topics": [
-    "agent-orchestration",
-    "agents",
-    "ai",
-    "chatgpt",
-    "claude",
-    "claude-code"
-   ],
-   "total_stars": 111042,
-   "homepage": "https://t3.codes",
-   "readme": "T3 Code The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any ACP agent. If an agent is set up on your computer, T3 Code can control it. What you get Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to. Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex. Desktop, web, and phone.** "
-  },
-  {
-   "repo": "anthropics/sandbox-runtime",
-   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "lang": "TypeScript",
-   "stars": "435",
-   "topics": [],
-   "total_stars": 8384,
-   "homepage": "",
-   "readme": "Anthropic Sandbox Runtime (srt) A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. `srt` uses native OS sandboxing primitives (`sandbox-exec` on macOS, `bubblewrap` on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes. Beta Research Preview** The Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, A"
-  },
-  {
-   "repo": "pydantic/monty",
-   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-   "lang": "Rust",
-   "stars": "118",
-   "topics": [
-    "python",
-    "rust",
-    "sandbox",
-    "sandboxing"
-   ],
-   "total_stars": 9871,
-   "homepage": "https://pydantic.dev/docs/monty/",
-   "readme": "Monty A secure Python sandbox, written in Rust, for code written by AI. ______________________________________________________________________ Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: **OSS Monty**, the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes**, the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under **1ms** from a running pool (Agent Sandboxes: about **20ms**, over the network) compared to around **1500ms** for a sandbox service. Filesystem, environment variables and network do not exist inside the sandbox: it reaches the host only through "
-  },
   {
    "repo": "Thysrael/Horizon",
    "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
    "lang": "Python",
-   "stars": "361",
+   "stars": "950",
    "topics": [
     "aggregator",
     "feishu-bot",
@@ -244,19 +17,231 @@
     "news",
     "openclaw"
    ],
-   "total_stars": 16984,
+   "total_stars": 18106,
    "homepage": "https://www.horizon1123.top",
-   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.0.0 — Custom Processing Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your tas"
+   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion. Your taste shapes bo"
   },
   {
-   "repo": "x119/OpenIHU",
-   "desc": "Take control of your Volvo.",
-   "lang": "Python",
-   "stars": "37",
+   "repo": "ccch1mneyyy/dsh-Go",
+   "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+   "lang": "Dart",
+   "stars": "2,375",
+   "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "total_stars": 77704,
+   "homepage": "go.chimneys.ai",
+   "readme": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. DSH and your other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to"
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "lang": "JavaScript",
+   "stars": "870",
    "topics": [],
-   "total_stars": 238,
+   "total_stars": 10214,
    "homepage": "",
-   "readme": "OpenIHU Take control of your Volvo.** An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars. Website: https://openihu.com Why OpenIHU exists Volvo has decommissioned several connected apps on the older SPA1 Sensus platform: Local Search, Weather, Wikilocation, Yelp and Internet Maps. The HERE services they relied on are gone, and Volvo has said there will be no replacement apps. So we're building our own. OpenIHU's goal is new apps for Sensus that actually work: replacements for what was switched off, apps Sensus never had, and the tools and documentation that let anyone develop for the platform. What the community ha"
+   "readme": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. Skills in this repo | Skill | Description | | :--- | :--- | | `deep-research` | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. | | `gemini-fro"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
+   "lang": "Go",
+   "stars": "469",
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "total_stars": 61279,
+   "homepage": "https://open-codereview.ai",
+   "readme": "OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia | Português (Brasil) What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments wi"
+  },
+  {
+   "repo": "mlflow/mlflow",
+   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing",
+   "lang": "Python",
+   "stars": "69",
+   "topics": [
+    "agentops",
+    "agents",
+    "ai",
+    "ai-governance",
+    "apache-spark",
+    "evaluation"
+   ],
+   "total_stars": 30319,
+   "homepage": "https://mlflow.org",
+   "readme": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over **60 million monthly downloads**, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's compreh"
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars": "1,962",
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line"
+   ],
+   "total_stars": 171802,
+   "homepage": "https://www.uupm.cc/",
+   "readme": "UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Check Out Our New Skill: Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the "
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": "1,504",
+   "topics": [],
+   "total_stars": 11573,
+   "homepage": "https://reverseapi.dev",
+   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro",
+   "lang": "C",
+   "stars": "281",
+   "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin"
+   ],
+   "total_stars": 3778,
+   "homepage": "",
+   "readme": "echo-dot-assist Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.** The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. [!CAUTION] Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it can brick the Echo. A mistake in the firewall or the updates could"
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "lang": "TypeScript",
+   "stars": "83",
+   "topics": [
+    "claude-code",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "ink"
+   ],
+   "total_stars": 9672,
+   "homepage": "https://tui.chimneys.ai/",
+   "readme": "English · 简体中文 · Docs · Releases Quick Start Windows one-click installer (x64)**: download `dsh-tui-setup-win-x64.exe` from Releases — per-user, no admin, fully offline, with Node and DSH bundled. CLI install** (Node `^24.22.3 || >=26.13.1` for current DSH, pnpm ≥10): Sign in via `/auth` or `/provider` (or set `DEEPSEEK_API_KEY`), and run `/update` anytime for a one-shot aligned upgrade. Full setup and troubleshooting: Getting started. Windows security note**: the default Windows profile runs with `danger-full-access` and `never` approval. Tighten it before launching near sensitive credentials or untrusted repos — see Permissions and security boundary. Split Workspace, Side-by-Side Diffs &am"
+  },
+  {
+   "repo": "pydantic/monty",
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "lang": "Rust",
+   "stars": "294",
+   "topics": [
+    "python",
+    "rust",
+    "sandbox",
+    "sandboxing"
+   ],
+   "total_stars": 10231,
+   "homepage": "https://pydantic.dev/docs/monty/",
+   "readme": "Monty A secure Python sandbox, written in Rust, for code written by AI. ______________________________________________________________________ Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: **OSS Monty**, the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes**, the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under **1ms** from a running pool (Agent Sandboxes: about **20ms**, over the network) compared to around **1500ms** for a sandbox service. Filesystem, environment variables and network do not exist inside the sandbox: it reaches the host only through "
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "lang": "Go",
+   "stars": "340",
+   "topics": [
+    "android-vpn",
+    "fastly",
+    "firefox-vpn",
+    "free-to-use",
+    "masque",
+    "unofficial"
+   ],
+   "total_stars": 2496,
+   "homepage": "https://t.me/ArmanVPNClient",
+   "readme": "🇺🇸 English** &nbsp;/&nbsp; 🇨🇳 简体中文 &nbsp;/&nbsp; 🇷🇺 Русский &nbsp;/&nbsp; 🇮🇷 فارسی Arman VPN Unofficial project. Arman VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the disclaimer . What is Arman VPN? Arman VPN** is a free, open-source VPN that works with a Firefox Account. It carries your internet traffic through Mozilla's servers, on **Fastly**'s infrastructure, over secure **HTTP/1.1, HTTP/2, and HTTP/3** tunnels. For **Android, Windows, macOS, and Linux**; completely free, with no ads. 🚀 Main features ✈️ Cross-platform: Android, Windows, macOS, and Linux 📺 Android TV: works with the remote contr"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "desc": "The Open Standard for Generative UI",
+   "lang": "TypeScript",
+   "stars": "354",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript"
+   ],
+   "total_stars": 26032,
+   "homepage": "https://www.openui.com",
+   "readme": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and `@openuidev/channels` renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON. Docs · Playground · Discord · Contributing Important:** OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI na"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI,",
+   "lang": "Python",
+   "stars": "271",
+   "topics": [
+    "ai-gateway",
+    "anthropic",
+    "azure-openai",
+    "bedrock",
+    "gateway",
+    "langchain"
+   ],
+   "total_stars": 66060,
+   "homepage": "https://docs.litellm.ai/docs/",
+   "readme": "🚅 LiteLLM LiteLLM AI Gateway Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format. LiteLLM Proxy Server (AI Gateway) | Hosted Proxy | Enterprise Tier | Website What is LiteLLM LiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format. Use it as a **Python SDK** for direct library integration, or deploy the **AI Gateway (Proxy Server)** as a centralized service for your team or organization. Jump to LiteLLM Proxy (LLM Gateway) Docs** Jump to Supported LLM Providers** Why LiteLLM Managing LLM calls across providers gets c"
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "lang": "Python",
+   "stars": "142",
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok"
+   ],
+   "total_stars": 7424,
+   "homepage": "",
+   "readme": "Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X → New in v1.0: from one hero to a playable game. Three kinds of games, made from paintings and played in the browser: an HD-2D boss battle, a side-scroller with real depth, a living map to walk through. See how · ▶ Watch the film Q"
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "lang": "TypeScript",
+   "stars": "1,281",
+   "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ],
+   "total_stars": 112293,
+   "homepage": "https://t3.codes",
+   "readme": "T3 Code The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any ACP agent. If an agent is set up on your computer, T3 Code can control it. What you get Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to. Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex. Desktop, web, and phone.** "
   }
  ]
 }

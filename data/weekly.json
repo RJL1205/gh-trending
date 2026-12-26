@@ -1,14 +1,14 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-25T01:36:40+00:00",
- "changed_at": "2026-12-25T01:36:40+00:00",
+ "fetched_at": "2026-12-26T01:30:32+00:00",
+ "changed_at": "2026-12-26T01:30:32+00:00",
  "count": 15,
  "items": [
   {
    "repo": "Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars": "9,476",
+   "stars": "9,306",
    "topics": [
     "agent-skills",
     "claude-code",
@@ -17,7 +17,7 @@
     "motion-design",
     "remotion"
    ],
-   "total_stars": 12341,
+   "total_stars": 12950,
    "homepage": "",
    "readme": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. This one-minute showcase was made with Studio. The clips are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy `skills/cinetic-studio` into your agent’s skills directory. The v3 download contains th"
   },
@@ -25,7 +25,7 @@
    "repo": "deepseek-ai/3FS",
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars": "2,094",
+   "stars": "2,137",
    "topics": [
     "ai-infra",
     "distributed-file-system",
@@ -33,15 +33,25 @@
     "kvcache",
     "rdma"
    ],
-   "total_stars": 12701,
+   "total_stars": 12809,
    "homepage": "",
    "readme": "Fire-Flyer File System (3FS) [!NOTE] Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: Performance and Usability Disaggregated Architecture**: Combines the throughput of thousan"
+  },
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars": "4,978",
+   "topics": [],
+   "total_stars": 11574,
+   "homepage": "https://reverseapi.dev",
+   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
   },
   {
    "repo": "fastrepl/anarlog",
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars": "3,757",
+   "stars": "4,169",
    "topics": [
     "ai-notetaker",
     "byok",
@@ -50,15 +60,15 @@
     "mcp",
     "meeting-notes"
    ],
-   "total_stars": 14194,
+   "total_stars": 14463,
    "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: On Windows 10 or 11, x64 (beta), in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the command"
+   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp On macOS 15 or later: On Windows 10 or 11, x64 (beta), in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution. Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. anarlog is an open-source alternative to Granola. It takes notes "
   },
   {
    "repo": "shanraisshan/claude-code-best-practice",
    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
    "lang": "HTML",
-   "stars": "3,798",
+   "stars": "2,788",
    "topics": [
     "agentic-ai",
     "agentic-coding",
@@ -67,66 +77,31 @@
     "ai",
     "ai-agents"
    ],
-   "total_stars": 75690,
+   "total_stars": 75909,
    "homepage": "https://linkedin.com/in/shanraisshan",
    "readme": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the **How to Use** section to take full advantage of this repo. 🧠 CONCEPTS | Feature | Location | Description | |---------|----------|-------------| | **Subagents** | `.claude/agents/ .md` | | | **Commands** | `.claude/commands/ .md` | | | **Skills** | `.claude/skills/ /SKILL.md` | Official Skills · Skills for Mono-repos | | **Workflows** | `.claude/commands/weather-orchestrator.md` | | | **Hooks** | `.claude/hooks/` | Guide | | **MCP Servers** | `.claude/settings.json`, `.mc"
   },
   {
-   "repo": "kalil0321/reverse-api-engineer",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "repo": "NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
    "lang": "Python",
-   "stars": "3,416",
-   "topics": [],
-   "total_stars": 10054,
-   "homepage": "https://reverseapi.dev",
-   "readme": "Reverse API Engineer Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays"
-  },
-  {
-   "repo": "google-gemini/gemini-skills",
-   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-   "lang": "Python",
-   "stars": "2,406",
+   "stars": "2,675",
    "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
    ],
-   "total_stars": 8058,
-   "homepage": "https://ai.google.dev/gemini-api/docs",
-   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
-  },
-  {
-   "repo": "openai/plugins",
-   "desc": "OpenAI Plugins",
-   "lang": "JavaScript",
-   "stars": "2,416",
-   "topics": [],
-   "total_stars": 13077,
-   "homepage": "",
-   "readme": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules `plugins/notion` f"
-  },
-  {
-   "repo": "Ray-lea/Argus",
-   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-   "lang": "Rust",
-   "stars": "11,887",
-   "topics": [
-    "gpui",
-    "process-manager",
-    "rust",
-    "system-monitor",
-    "task-manager",
-    "windows"
-   ],
-   "total_stars": 36179,
-   "homepage": "https://argustask.com",
-   "readme": "Argus 快速、现代、信息丰富的 Windows 任务管理器** D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 | | Argus | 系统任务管理器 | | --- | --- | --- | | 页面切换与排序 | 28–52 ms | 127–871 ms | | 冷启动 | 739 ms | 2970 ms | | 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 | | 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 | | 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 | 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 性能 ：CPU 每核心、频率、温度"
+   "total_stars": 13245,
+   "homepage": "https://discord.gg/uVch4puUCs",
+   "readme": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit* `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things. `garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. `garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications."
   },
   {
    "repo": "HKUDS/Vibe-Trading",
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars": "3,183",
+   "stars": "3,482",
    "topics": [
     "ai-agent",
     "algorithmic-trading",
@@ -135,15 +110,15 @@
     "llm",
     "mcp"
    ],
-   "total_stars": 43437,
+   "total_stars": 43739,
    "homepage": "https://vibetrading.wiki/",
    "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
   },
   {
    "repo": "sickn33/agentic-awesome-skills",
-   "desc": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "desc": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars": "3,231",
+   "stars": "3,351",
    "topics": [
     "agent-skills",
     "agentic-skills",
@@ -152,15 +127,90 @@
     "ai-coding",
     "ai-workflows"
    ],
-   "total_stars": 54919,
+   "total_stars": 55065,
    "homepage": "https://aaskills.tech/",
-   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,946+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Choose skills for a project** or compare wri"
+   "readme": "Agentic Awesome Skills | AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,967+ installable skills for AI coding agents. Each `SKILL.md` file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” Browse the catalog** by topic or explore the full index on GitHub. Install individual skills** with GitHub CLI and pin them to a release. Choose skills for a project** or compare wri"
+  },
+  {
+   "repo": "Ray-lea/Argus",
+   "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "lang": "Rust",
+   "stars": "11,506",
+   "topics": [
+    "gpui",
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows"
+   ],
+   "total_stars": 37377,
+   "homepage": "https://argustask.com",
+   "readme": "Argus 快速、现代、信息丰富的 Windows 任务管理器** D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 | | Argus | 系统任务管理器 | | --- | --- | --- | | 页面切换与排序 | 28–52 ms | 127–871 ms | | 冷启动 | 739 ms | 2970 ms | | 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 | | 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 | | 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 | 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树、列表或分布查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。 性能 ：CPU 每核心、频率、温度"
+  },
+  {
+   "repo": "immich-app/immich",
+   "desc": "High performance self-hosted photo and video management solution.",
+   "lang": "TypeScript",
+   "stars": "2,295",
+   "topics": [
+    "backup-tool",
+    "flutter",
+    "google-photos",
+    "google-photos-alternative",
+    "javascript",
+    "mobile-app"
+   ],
+   "total_stars": 124118,
+   "homepage": "https://immich.app",
+   "readme": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം [!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! [!NOTE] You can find the main documentation, including installation guides, at https://immich.app/. Links Documentation About Installation Roadmap Demo Features Translations Contributing Demo Access the demo here. For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. Login credentials | Email | Password | | --------------- | -------- | | d"
+  },
+  {
+   "repo": "anomalyco/rune",
+   "desc": "Rune: Native UI framework",
+   "lang": "Rust",
+   "stars": "2,885",
+   "topics": [],
+   "total_stars": 14685,
+   "homepage": "",
+   "readme": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input. Use it with your agent Give your coding agent this repo. Have it start from `examples/hello`, the examples index, and `crates/rune/README.md`, then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a rev of `dev`; `dev` is never rewritten. Rune ships zero vendored cr"
+  },
+  {
+   "repo": "google-gemini/gemini-skills",
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars": "1,810",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "total_stars": 8211,
+   "homepage": "https://ai.google.dev/gemini-api/docs",
+   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": "1,435",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent"
+   ],
+   "total_stars": 24100,
+   "homepage": "https://jcode.sh",
+   "readme": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows:** Open PowerShell (not Git Bash) and run: The installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See Update channels and Linux self-dev prereleases. Video input:** Drop a cli"
   },
   {
    "repo": "0x4m4/hexstrike-ai",
    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and s",
    "lang": "Python",
-   "stars": "2,115",
+   "stars": "1,690",
    "topics": [
     "0x4m4",
     "ai",
@@ -169,49 +219,26 @@
     "ai-hacking",
     "ai-penetration-testing"
    ],
-   "total_stars": 16725,
+   "total_stars": 16872,
    "homepage": "https://www.hexstrike.com/",
    "readme": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents** Owned & developed by OTT Cybersecurity LLC** 📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference Follow Our Social Accounts &nbsp;&nbsp; Architecture Overview HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works AI Agent Connection** - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol Intelligent Analysis** - Decision engine analyzes targe"
   },
   {
-   "repo": "anomalyco/rune",
-   "desc": "Rune: Native UI framework",
-   "lang": "Rust",
-   "stars": "3,444",
-   "topics": [],
-   "total_stars": 14481,
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "commaai/openpilot",
-   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "lang": "Python",
-   "stars": "1,845",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "immich-app/immich",
-   "desc": "High performance self-hosted photo and video management solution.",
-   "lang": "TypeScript",
-   "stars": "2,210",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
-  },
-  {
-   "repo": "NVIDIA/garak",
-   "desc": "the LLM vulnerability scanner",
-   "lang": "Python",
-   "stars": "2,487",
-   "topics": [],
-   "total_stars": "",
-   "homepage": "",
-   "readme": ""
+   "repo": "Jakubantalik/transitions.dev",
+   "desc": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+   "lang": "HTML",
+   "stars": "1,047",
+   "topics": [
+    "design",
+    "motion",
+    "motionskill",
+    "product",
+    "skill",
+    "ui-design"
+   ],
+   "total_stars": 8052,
+   "homepage": "https://transitions.dev/",
+   "readme": "Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live library · Reference for coding agents · Agent skill · Motion Agent · Report an issue Transitions | # | Name | What it shows | |---|------|---------------| | 1 | **Card resize** | Smooth card resize transition. | | 2 | **Number pop-in** | Digit flip with blur and stagger. | | 3 | **Notification badge** | Diagonal slide with spring pop-in. | | 4 | **Text states swap** | Text swap transition with blur. | | 5 | **Menu dropdown** | Origin-aware open / close transition. | | 6 | "
   }
  ]
 }
