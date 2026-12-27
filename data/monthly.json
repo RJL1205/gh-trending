@@ -1,218 +1,134 @@
 {
  "since": "monthly",
- "fetched_at": "2026-12-26T01:30:41+00:00",
- "changed_at": "2026-12-26T01:30:41+00:00",
+ "fetched_at": "2026-12-27T00:59:29+00:00",
+ "changed_at": "2026-12-27T00:59:29+00:00",
  "count": 20,
  "items": [
   {
    "repo": "BaaRai/ARTEX",
    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "lang": "Go",
-   "stars": "32,473",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "artex",
-    "autonomous-agents",
-    "bug-bounty",
-    "docker"
-   ],
-   "total_stars": 52857,
+   "stars": "32,184",
+   "topics": [],
+   "total_stars": "",
    "homepage": "",
-   "readme": "ARTEX Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quick start · Install guide · Screenshots · How it works · Installation · Configuration · Security ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into **two linked graphs**: one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and re"
+   "readme": ""
   },
   {
    "repo": "jesdga95/basalt",
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
    "lang": "C++",
-   "stars": "7,891",
-   "topics": [
-    "blackwell",
-    "cuda",
-    "llm-inference",
-    "local-llm",
-    "moe",
-    "nvidia"
-   ],
-   "total_stars": 10032,
-   "homepage": "https://basaltllm.com",
-   "readme": "Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B** (opt-in), **Hy4.1-flash**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4**, **GLM-5.3-Flash**, **Mistral 5 Nano** and **Muse Glimmer 1.5**. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted:** spare Blackw"
+   "stars": "8,035",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "p-e-w/heretic",
    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "lang": "Python",
-   "stars": "6,998",
-   "topics": [
-    "abliteration",
-    "anti-censorship",
-    "anticensorship",
-    "censorship",
-    "censorship-resistance",
-    "llm"
-   ],
-   "total_stars": 49924,
-   "homepage": "https://heretic-project.org",
-   "readme": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship**, suppress slop, reduce sycophancy, and more. All in an afternoon, on your gaming PC. &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Modify any LLM that you can run on your hardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at a slight accuracy cost. Set the `quantization` option to `bnb_4bit` to en"
-  },
-  {
-   "repo": "openai/plugins",
-   "desc": "OpenAI Plugins",
-   "lang": "JavaScript",
-   "stars": "4,910",
+   "stars": "6,959",
    "topics": [],
-   "total_stars": 13176,
+   "total_stars": "",
    "homepage": "",
-   "readme": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/ /` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate marketplace at `.agents/plugins/api_marketplace.json`. Highlighted richer examples in this repo include: `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules `plugins/notion` f"
-  },
-  {
-   "repo": "stablyai/orca",
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "lang": "TypeScript",
-   "stars": "76,589",
-   "topics": [
-    "ade",
-    "agent-ide",
-    "ai-agents",
-    "automation",
-    "bot",
-    "claude-code"
-   ],
-   "total_stars": 213418,
-   "homepage": "https://orca.dev",
-   "readme": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside of your ADE Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → Features Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context. Docs → Orchestra"
+   "readme": ""
   },
   {
    "repo": "langbot-app/LangBot",
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT",
    "lang": "Python",
-   "stars": "7,999",
-   "topics": [
-    "agent",
-    "coze",
-    "deepseek",
-    "dify",
-    "dingtalk",
-    "discord"
-   ],
-   "total_stars": 27129,
-   "homepage": "https://space.langbot.app/cloud",
-   "readme": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open source: host it yourself or use it online. Website ｜ Docs ｜ Use Online ｜ Extension Marketplace ｜ Roadmap English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt / Türkçe / Português / हिन्दी / العربية What LangBot Can Do Look after your community**: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin, the bot replies using your community docs. See deploy a multi-platform A"
+   "stars": "8,146",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
-   "repo": "MengTo/Skills",
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-   "lang": "HTML",
-   "stars": "5,758",
+   "repo": "openai/plugins",
+   "desc": "OpenAI Plugins",
+   "lang": "JavaScript",
+   "stars": "4,980",
    "topics": [],
-   "total_stars": 14046,
-   "homepage": "https://designcode.io",
-   "readme": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build. At DesignCode, I teach courses on using AI tools to build apps and games. Skills from the cover | Try the page | How I made it | Open-source skills | | --- | --- | --- | | Exuvia | I used GPT-6.2 Astra on Extra High to code a 3D robot that follows the cursor and scans the interface. Rain collects on the glass buttons and drips off. | Project Scan UI · Rain on Controls | | Folvra | I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the dr"
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
+  },
+  {
+   "repo": "stablyai/orca",
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars": "76,151",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "VoltAgent/awesome-design-md",
    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "lang": "",
-   "stars": "17,655",
-   "topics": [
-    "awesome-list",
-    "design-md",
-    "design-system",
-    "design-tokens",
-    "figma",
-    "landing-page"
-   ],
-   "total_stars": 146337,
-   "homepage": "https://getdesign.md/design-md-pro",
-   "readme": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language. Built with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands"
+   "stars": "17,967",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "google-gemini/gemini-skills",
    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars": "3,447",
-   "topics": [
-    "gemini",
-    "gemini-api",
-    "skills"
-   ],
-   "total_stars": 8211,
-   "homepage": "https://ai.google.dev/gemini-api/docs",
-   "readme": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API."
+   "stars": "3,548",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "mksglu/context-mode",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
    "lang": "JavaScript",
-   "stars": "10,252",
-   "topics": [
-    "antigravity",
-    "claude",
-    "claude-code",
-    "claude-code-hooks",
-    "claude-code-plugins",
-    "claude-code-skill"
-   ],
-   "total_stars": 44494,
-   "homepage": "https://contextmode.ai/engine",
-   "readme": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.** Agents installing this repo: read install.md. K GitHub stars · 1.3M npm downloads** (read 2026-12-25, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn"
+   "stars": "10,371",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
+  },
+  {
+   "repo": "MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars": "5,835",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "mvanhorn/last30days-skill",
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
    "lang": "Python",
-   "stars": "13,118",
-   "topics": [
-    "agent-skills",
-    "ai-agent",
-    "artificial-intelligence",
-    "automation",
-    "claude-code-plugin",
-    "claude-code-skills"
-   ],
-   "total_stars": 87608,
+   "stars": "12,685",
+   "topics": [],
+   "total_stars": "",
    "homepage": "",
-   "readme": "/last30days English | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська | Bahasa Indonesia | 한국어 The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.** This README tracks the current v5 pipeline. The runtime skill spec lives in skills/last30days/SKILL.md, which is the source of truth for the latest command and setup behavior. Claude Code (recommended — auto-updates via marketplace):** Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:** (`-g` installs globally for your user, available across all projects. Drop it to scope per-project.) More install opt"
-  },
-  {
-   "repo": "elementalsouls/Claude-BugHunter",
-   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
-   "lang": "Python",
-   "stars": "18,972",
-   "topics": [
-    "ai-security",
-    "anthropic",
-    "application-security",
-    "bug-bounty",
-    "bugbounty",
-    "bugcrowd"
-   ],
-   "total_stars": 40939,
-   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
-   "readme": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · **88 skills** · 17 slash commands · **681 disclosed-report patterns** (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by **Sachin Sharma** — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; What is this? `claude-bughunter` is a drop-in skill bundle for t"
+   "readme": ""
   },
   {
    "repo": "ccch1mneyyy/dsh-Go",
    "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
    "lang": "Dart",
-   "stars": "47,045",
-   "topics": [
-    "ai-agent",
-    "android",
-    "android-app",
-    "coding-agent",
-    "deepseek",
-    "deepseek-harness"
-   ],
-   "total_stars": 77704,
-   "homepage": "go.chimneys.ai",
-   "readme": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. DSH and your other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to"
+   "stars": "48,794",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
   },
   {
    "repo": "cursor/plugins",
    "desc": "Cursor plugin specification and official plugins",
    "lang": "TypeScript",
-   "stars": "8,439",
+   "stars": "8,366",
    "topics": [],
    "total_stars": "",
    "homepage": "",
@@ -222,7 +138,7 @@
    "repo": "thesysdev/openui",
    "desc": "The Open Standard for Generative UI",
    "lang": "TypeScript",
-   "stars": "10,163",
+   "stars": "10,996",
    "topics": [],
    "total_stars": "",
    "homepage": "",
@@ -232,17 +148,17 @@
    "repo": "wondelai/skills",
    "desc": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
    "lang": "Shell",
-   "stars": "1,155",
+   "stars": "1,270",
    "topics": [],
    "total_stars": "",
    "homepage": "",
    "readme": ""
   },
   {
-   "repo": "google-labs-code/stitch-skills",
-   "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-   "lang": "TypeScript",
-   "stars": "6,255",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
+   "lang": "Python",
+   "stars": "17,677",
    "topics": [],
    "total_stars": "",
    "homepage": "",
@@ -252,17 +168,17 @@
    "repo": "unslothai/unsloth",
    "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
    "lang": "Python",
-   "stars": "5,206",
+   "stars": "5,253",
    "topics": [],
    "total_stars": "",
    "homepage": "",
    "readme": ""
   },
   {
-   "repo": "pingdotgg/t3code",
-   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-   "lang": "TypeScript",
-   "stars": "34,030",
+   "repo": "zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": "8,704",
    "topics": [],
    "total_stars": "",
    "homepage": "",
@@ -272,7 +188,17 @@
    "repo": "jundot/omlx",
    "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
    "lang": "Python",
-   "stars": "2,440",
+   "stars": "2,463",
+   "topics": [],
+   "total_stars": "",
+   "homepage": "",
+   "readme": ""
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "lang": "HTML",
+   "stars": "6,823",
    "topics": [],
    "total_stars": "",
    "homepage": "",
