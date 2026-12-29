@@ -1,31 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-28T01:30:23+00:00",
- "changed_at": "2026-12-28T01:30:23+00:00",
- "count": 13,
+ "fetched_at": "2026-12-29T03:54:46+00:00",
+ "changed_at": "2026-12-29T03:54:46+00:00",
+ "count": 11,
  "items": [
-  {
-   "repo": "Thysrael/Horizon",
-   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
-   "lang": "Python",
-   "stars": "1,579",
-   "topics": [
-    "aggregator",
-    "feishu-bot",
-    "llm",
-    "mcp",
-    "news",
-    "openclaw"
-   ],
-   "total_stars": 21099,
-   "homepage": "https://www.horizon1123.top",
-   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English** · 简体中文 · 日本語 · Français Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion"
-  },
   {
    "repo": "0x0funky/agent-sprite-forge",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars": "770",
+   "stars": "1,492",
    "topics": [
     "agent-skills",
     "antigravity",
@@ -34,163 +17,59 @@
     "gemini",
     "grok"
    ],
-   "total_stars": 9063,
+   "total_stars": 11176,
    "homepage": "",
    "readme": "Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog ▶ Films: what is new in v1.1 (75 s) · what each AI can do (66 s) · the three games above (1:43) Want it without the setup? We're thinking about a browser version: describe a character, get it back with all its moves. Would you use it? 3 questions → Using ASF in your product? We can adapt and maintain it for you. Talk to us on X o"
   },
   {
-   "repo": "Panniantong/Agent-Reach",
-   "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "repo": "Thysrael/Horizon",
+   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
    "lang": "Python",
-   "stars": "1,913",
+   "stars": "1,853",
    "topics": [
-    "agent-infrastructure",
-    "ai-agent",
-    "ai-search",
-    "automation",
-    "bilibili",
-    "claude-code"
+    "aggregator",
+    "feishu-bot",
+    "llm",
+    "mcp",
+    "news",
+    "openclaw"
    ],
-   "total_stars": 126796,
-   "homepage": "https://agent-reach.ai",
-   "readme": "👁️ Agent Reach 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 免费本地安装 · 云端版 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;(Brasil) &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 ❤️赞助商 想出现在这里？ 点击展开 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电"
+   "total_stars": 22862,
+   "homepage": "https://www.horizon1123.top",
+   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English** · 简体中文 · 日本語 · Français Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.1.0: Bluesky, GitHub Trending & WeCom Delivery** v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhi"
   },
   {
-   "repo": "sergebulaev/linkedin-skills",
-   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
-   "lang": "Python",
-   "stars": "675",
-   "topics": [
-    "agent-skill",
-    "agent-skills",
-    "ai-agents",
-    "ai-content",
-    "ai-marketing",
-    "anthropic"
-   ],
-   "total_stars": 8095,
-   "homepage": "https://cccrafts.ai",
-   "readme": "LinkedIn Marketing Skills for Claude Code and Codex Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too?** The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow. Install Pick whichever way you use Claude Code or Codex: Codex CLI To test a local clone before publishing changes: claude.ai (web) Open claude.ai and click **Customize** in the sidebar Open the **Plugins*"
-  },
-  {
-   "repo": "google/or-tools",
-   "desc": "Google's Operations Research tools:",
-   "lang": "C++",
-   "stars": "649",
-   "topics": [
-    "combinatorial-optimization",
-    "linear-programming",
-    "operations-research",
-    "optimization",
-    "or-tools"
-   ],
-   "total_stars": 15982,
-   "homepage": "https://developers.google.com/optimization/",
-   "readme": "OR-Tools - Google Optimization Tools \\ \\ \\ Google's software suite for combinatorial optimization. Table of Contents About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Veh"
-  },
-  {
-   "repo": "opendatalab/MinerU",
-   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "lang": "Python",
-   "stars": "963",
-   "topics": [
-    "ai4science",
-    "document-analysis",
-    "docx",
-    "extract-data",
-    "layout-analysis",
-    "ocr"
-   ],
-   "total_stars": 87220,
-   "homepage": "https://opendatalab.github.io/MinerU/",
-   "readme": "name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**. Try the web demo or run MinerU locally. MinerU 4.5 Broader real-world covera"
-  },
-  {
-   "repo": "google-gemini/demolab",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-   "lang": "JavaScript",
-   "stars": "504",
+   "repo": "thisnick/agent-wechat",
+   "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+   "lang": "Rust",
+   "stars": "841",
    "topics": [],
-   "total_stars": 11319,
-   "homepage": "",
-   "readme": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills built and tested by the Gemini team for designing and building standout apps, web interfaces, and interactive demos. Skills in this repo | Skill | Description | | :--- | :--- | | `deep-research` | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. | | `gemini-fro"
+   "total_stars": 3977,
+   "homepage": "https://thisnick.github.io/agent-wechat/",
+   "readme": "Agent WeChat English | 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation.** 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Official WeChat client chatting with Agent WeChat. Why Agent WeChat No"
   },
   {
-   "repo": "openai/whisper",
-   "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": "204",
-   "topics": [],
-   "total_stars": 116310,
-   "homepage": "",
-   "readme": "Whisper [[Blog]](https://openai.com/blog/whisper) [[Paper]](https://arxiv.org/abs/2212.04356) [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md) [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb) Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification. Approach A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language iden"
-  },
-  {
-   "repo": "yushui2022/Moltskin-Browser",
-   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-   "lang": "Python",
-   "stars": "227",
+   "stars": "1,546",
    "topics": [
-    "ai-agent",
-    "anti-detect-browser",
-    "browser-automation",
-    "claude-code",
-    "fingerprint-browser",
-    "mcp"
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
    ],
-   "total_stars": 1183,
-   "homepage": "https://moltskin.org/zh/",
-   "readme": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Community Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**. 🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *\"Clone `https://github.com/yushui2022/Molt"
-  },
-  {
-   "repo": "HeyPuter/everything",
-   "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
-   "lang": "JavaScript",
-   "stars": "1,529",
-   "topics": [
-    "adobe",
-    "cad",
-    "microsoft",
-    "office",
-    "photoshop",
-    "saas"
-   ],
-   "total_stars": 14574,
-   "homepage": "",
-   "readme": "The world’s software. Rebuilt, and open-sourced. English · 简体中文 · Español · 日本語 The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project. Office · Collaboration · Creative Tools · Engineering · Productivity · Finance · Business · Developer Tools · Games Getting started Requires Node.js 22.12 or newer. Office Application Alternative to Links &nbsp; Spreadsheet Microsoft Excel, Google Sheets, Apple Numbers Try it &nbsp;|&nbsp; Source &n"
-  },
-  {
-   "repo": "agegr/pi-web",
-   "desc": "Web UI for the pi coding agent",
-   "lang": "TypeScript",
-   "stars": "200",
-   "topics": [],
-   "total_stars": 9539,
-   "homepage": "https://agegr.github.io/pi-web/",
-   "readme": "Pi Web 中文文档 | 日本語 | Русский Local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Features Session workspace**: browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, and compaction details. Two ways to branch**: **New session** creates an independent session file from an earlier message; **Edit from here** creates a branch inside the current session. Reference another session**: type `#` in the composer, choose a conversation, and include its "
-  },
-  {
-   "repo": "lusor-ai/lusor",
-   "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-   "lang": "TypeScript",
-   "stars": "58",
-   "topics": [
-    "android",
-    "android-automation",
-    "blood",
-    "herdr-layout",
-    "herdr-mod",
-    "ios-automation"
-   ],
-   "total_stars": 1777,
-   "homepage": "https://lusor.ai",
-   "readme": "Watch the product video Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with `@lusor/sdk` and `npx lusor-ai`.** Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic `phone.*` scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Androi"
+   "total_stars": 28532,
+   "homepage": "https://decepticon.red",
+   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published `v2.2.2` Compose uses `decepticon-langgraph` and `langgraph dev`. Live source Compose starts `decepticon-quantum-agent` and execs `decepticon-quantum-server`. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Decepticon Desktop — Early Access Coming soon to **macOS, Windows, and Linux**. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist →** \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo R"
   },
   {
    "repo": "NVIDIA/warp",
    "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
    "lang": "Python",
-   "stars": "230",
+   "stars": "680",
    "topics": [
     "cuda",
     "differentiable-programming",
@@ -199,9 +78,110 @@
     "nvidia",
     "nvidia-warp"
    ],
-   "total_stars": 8099,
+   "total_stars": 8768,
    "homepage": "https://nvidia.github.io/warp/stable/",
    "readme": "NVIDIA Warp Documentation** | Changelog Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU. Warp comes with a rich set of primitives for physics simulation, robotics, geometry processing, and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines with frameworks such as PyTorch, JAX and Paddle. A selection of physical simulations computed with Warp Quick Start Simulate one million particles under gravitational attraction, in 20 lines: Installing Warp requires Python 3.11 or newer. We publish `warp-lang` "
+  },
+  {
+   "repo": "lusor-ai/lusor",
+   "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+   "lang": "TypeScript",
+   "stars": "920",
+   "topics": [
+    "android",
+    "android-automation",
+    "blood",
+    "herdr-layout",
+    "herdr-mod",
+    "ios-automation"
+   ],
+   "total_stars": 2721,
+   "homepage": "https://lusor.ai",
+   "readme": "Watch the product video Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with `@lusor/sdk` and `npx lusor-ai`.** Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic `phone.*` scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Androi"
+  },
+  {
+   "repo": "google/or-tools",
+   "desc": "Google's Operations Research tools:",
+   "lang": "C++",
+   "stars": "605",
+   "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+   ],
+   "total_stars": 16627,
+   "homepage": "https://developers.google.com/optimization/",
+   "readme": "OR-Tools - Google Optimization Tools \\ \\ \\ Google's software suite for combinatorial optimization. Table of Contents About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Veh"
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+   "lang": "Python",
+   "stars": "532",
+   "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp"
+   ],
+   "total_stars": 1793,
+   "homepage": "https://moltskin.org/zh/",
+   "readme": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**. 🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *\"Clone `https://githu"
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "lang": "Python",
+   "stars": "2,232",
+   "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code"
+   ],
+   "total_stars": 128901,
+   "homepage": "https://agent-reach.ai",
+   "readme": "👁️ Agent Reach 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 免费本地安装 · 云端版 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;(Brasil) &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 ❤️赞助商 想出现在这里？ 点击展开 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电"
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": "1,071",
+   "topics": [
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "layout-analysis",
+    "ocr"
+   ],
+   "total_stars": 88491,
+   "homepage": "https://opendatalab.github.io/MinerU/",
+   "readme": "name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**. Try the web demo or run MinerU locally. MinerU 4.5 Broader real-world covera"
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
+   "lang": "Python",
+   "stars": "910",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic"
+   ],
+   "total_stars": 9043,
+   "homepage": "https://cccrafts.ai",
+   "readme": "LinkedIn Marketing Skills for Claude Code and Codex Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too?** The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow. Install Pick whichever way you use Claude Code or Codex: Codex CLI To test a local clone before publishing changes: claude.ai (web) Open claude.ai and click **Customize** in the sidebar Open the **Plugins*"
   }
  ]
 }
