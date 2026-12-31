@@ -1,14 +1,14 @@
 {
  "since": "weekly",
- "fetched_at": "2026-12-30T02:04:58+00:00",
- "changed_at": "2026-12-30T02:04:58+00:00",
- "count": 18,
+ "fetched_at": "2026-12-31T01:51:47+00:00",
+ "changed_at": "2026-12-31T01:51:47+00:00",
+ "count": 13,
  "items": [
   {
    "repo": "Thysrael/Horizon",
    "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
    "lang": "Python",
-   "stars": "7,285",
+   "stars": "8,288",
    "topics": [
     "aggregator",
     "feishu-bot",
@@ -17,35 +17,15 @@
     "news",
     "openclaw"
    ],
-   "total_stars": 23861,
+   "total_stars": 24587,
    "homepage": "https://www.horizon1123.top",
-   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English** · 简体中文 · 日本語 · Français Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.1.0: Bluesky, GitHub Trending & WeCom Delivery** v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhi"
-  },
-  {
-   "repo": "NVIDIA/NOCA",
-   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-   "lang": "Python",
-   "stars": "7,007",
-   "topics": [],
-   "total_stars": 14530,
-   "homepage": "https://docs.nvidia.com/noca/docs/overview",
-   "readme": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. T"
-  },
-  {
-   "repo": "kalil0321/reverse-api-engineer",
-   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-   "lang": "Python",
-   "stars": "8,120",
-   "topics": [],
-   "total_stars": 15434,
-   "homepage": "https://reverseapi.dev",
-   "readme": "English · 简体中文 · Türkçe Say what you want from a website that has no API. Browse it yourself, or let an agent do it. rae reads the requests behind the pages, writes a client in your language and checks that it works. Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others. Quick start · Docs · Changelog · Contributing · MIT license Would you use a hosted version of rae? Tell us what you need rae hides recognized credentials from the model by default. Use `purge` to remove saved recordings and conversations."
+   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English** · 简体中文 · 繁體中文 · 日本語 · Français · 한국어 · Türkçe Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.1.0: Bluesky, GitHub Trending & WeCom Delivery** v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, th"
   },
   {
    "repo": "0x0funky/agent-sprite-forge",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars": "5,225",
+   "stars": "7,338",
    "topics": [
     "agent-skills",
     "antigravity",
@@ -54,64 +34,35 @@
     "gemini",
     "grok"
    ],
-   "total_stars": 13162,
+   "total_stars": 14838,
    "homepage": "",
    "readme": "Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4 The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Grok clip. ▶ Play the game in the film: HUNDRED B"
   },
   {
-   "repo": "hacksider/Deep-Live-Cam",
-   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "repo": "kalil0321/reverse-api-engineer",
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars": "2,906",
-   "topics": [
-    "ai",
-    "ai-deep-fake",
-    "ai-face",
-    "ai-webcam",
-    "artificial-intelligence",
-    "deep-fake"
-   ],
-   "total_stars": 103256,
-   "homepage": "https://deeplivecam.net/",
-   "readme": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design. We are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add "
+   "stars": "7,506",
+   "topics": [],
+   "total_stars": 16129,
+   "homepage": "https://reverseapi.dev",
+   "readme": "English · 简体中文 · Türkçe Say what you want from a website that has no API. Browse it yourself, or let an agent do it. rae reads the requests behind the pages, writes a client in your language and checks that it works. Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others. Quick start · Docs · Changelog · Contributing · MIT license Would you use a hosted version of rae? Tell us what you need rae hides recognized credentials from the model by default. Use `purge` to remove saved recordings and conversations."
   },
   {
-   "repo": "Leonxlnx/cinetic",
-   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-   "lang": "TypeScript",
-   "stars": "5,743",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-skills",
-    "launch-video",
-    "motion-design",
-    "remotion"
-   ],
-   "total_stars": 15813,
-   "homepage": "",
-   "readme": "Watch with sound · 40 seconds · 1080p60 · Captions · Credits · Film source Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. New in 3.1** · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how to build a scene around a single line. Install Studio · Try the edit · Study the cut · Field guide Install Studio For the version in this checkout, copy `skills/cinetic-studio` into your agen"
-  },
-  {
-   "repo": "google/GNM",
-   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "repo": "NVIDIA/NOCA",
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "lang": "Python",
-   "stars": "3,589",
-   "topics": [
-    "3dmm",
-    "digital-human",
-    "gnm",
-    "parametric-model"
-   ],
-   "total_stars": 11406,
-   "homepage": "https://google.github.io/GNM/",
-   "readme": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently inc"
+   "stars": "4,788",
+   "topics": [],
+   "total_stars": 14991,
+   "homepage": "https://docs.nvidia.com/noca/docs/overview",
+   "readme": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. T"
   },
   {
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "lang": "Python",
-   "stars": "8,920",
+   "stars": "8,594",
    "topics": [
     "ai-skills",
     "antigravity",
@@ -120,49 +71,15 @@
     "codex",
     "command-line"
    ],
-   "total_stars": 175838,
+   "total_stars": 176686,
    "homepage": "https://www.uupm.cc/",
    "readme": "UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. If you find this useful, consider supporting the project: Other projects NextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh Check Out Our New Skill: Turn an idea into a 3D scene worth exploring. Visual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the "
-  },
-  {
-   "repo": "mlflow/mlflow",
-   "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing",
-   "lang": "Python",
-   "stars": "1,505",
-   "topics": [
-    "agentops",
-    "agents",
-    "ai",
-    "ai-governance",
-    "apache-spark",
-    "evaluation"
-   ],
-   "total_stars": 30864,
-   "homepage": "https://mlflow.org",
-   "readme": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over **60 million monthly downloads**, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's compreh"
-  },
-  {
-   "repo": "fastrepl/anarlog",
-   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-   "lang": "Rust",
-   "stars": "2,379",
-   "topics": [
-    "ai-notetaker",
-    "byok",
-    "gpui",
-    "local-first",
-    "mcp",
-    "meeting-notes"
-   ],
-   "total_stars": 15358,
-   "homepage": "https://anarlog.so",
-   "readme": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlogapp On macOS 15 or later: On Windows 10 or 11, x64 (beta), in PowerShell: The first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store. On Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution. Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. anarlog is an open-source alternative to Granola. It takes notes "
   },
   {
    "repo": "Panniantong/Agent-Reach",
    "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
    "lang": "Python",
-   "stars": "6,938",
+   "stars": "8,092",
    "topics": [
     "agent-infrastructure",
     "ai-agent",
@@ -171,109 +88,15 @@
     "bilibili",
     "claude-code"
    ],
-   "total_stars": 130353,
+   "total_stars": 131277,
    "homepage": "https://agent-reach.ai",
    "readme": "👁️ Agent Reach 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 免费本地安装 · 云端版 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;(Brasil) &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 ❤️赞助商 想出现在这里？ 点击展开 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电"
-  },
-  {
-   "repo": "Gamer92000/echo-dot-assist",
-   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro",
-   "lang": "C",
-   "stars": "1,641",
-   "topics": [
-    "assist",
-    "echo-dot",
-    "esphome-api",
-    "home-assistant",
-    "music-assistant",
-    "sendspin"
-   ],
-   "total_stars": 4562,
-   "homepage": "",
-   "readme": "echo-dot-assist Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.** The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. [!CAUTION] Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it can brick the Echo. A mistake in the firewall or the updates could"
-  },
-  {
-   "repo": "sergebulaev/linkedin-skills",
-   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
-   "lang": "Python",
-   "stars": "2,594",
-   "topics": [
-    "agent-skill",
-    "agent-skills",
-    "ai-agents",
-    "ai-content",
-    "ai-marketing",
-    "anthropic"
-   ],
-   "total_stars": 9420,
-   "homepage": "https://cccrafts.ai",
-   "readme": "LinkedIn Marketing Skills for Claude Code and Codex Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too?** The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow. Install Pick whichever way you use Claude Code or Codex: Codex CLI To test a local clone before publishing changes: claude.ai (web) Open claude.ai and click **Customize** in the sidebar Open the **Plugins*"
-  },
-  {
-   "repo": "HKUDS/Vibe-Trading",
-   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "lang": "Python",
-   "stars": "2,686",
-   "topics": [
-    "ai-agent",
-    "algorithmic-trading",
-    "backtesting",
-    "fintech",
-    "llm",
-    "mcp"
-   ],
-   "total_stars": 44868,
-   "homepage": "https://vibetrading.wiki/",
-   "readme": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 Backtesting &nbsp;·&nbsp; Algorithmic Trading &nbsp;·&nbsp; Quantitative Finance Website &nbsp;&middot;&nbsp; Docs &nbsp;&middot;&nbsp; News &nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&nbsp; Contributors 🎮 What if you ran the central bank? Set interest r"
-  },
-  {
-   "repo": "BitterSecurity/Decepticon",
-   "desc": "Autonomous Hacking Agent for Red Team",
-   "lang": "Python",
-   "stars": "7,201",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "aof",
-    "autonomous-exploit-testing",
-    "cybersecurity"
-   ],
-   "total_stars": 30492,
-   "homepage": "https://decepticon.red",
-   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published `v2.2.2` Compose uses `decepticon-langgraph` and `langgraph dev`. Live source Compose starts `decepticon-quantum-agent` and execs `decepticon-quantum-server`. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Decepticon Desktop — Early Access Coming soon to **macOS, Windows, and Linux**. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist →** \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo R"
-  },
-  {
-   "repo": "anthropics/sandbox-runtime",
-   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-   "lang": "TypeScript",
-   "stars": "1,075",
-   "topics": [],
-   "total_stars": 8754,
-   "homepage": "",
-   "readme": "Anthropic Sandbox Runtime (srt) A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. `srt` uses native OS sandboxing primitives (`sandbox-exec` on macOS, `bubblewrap` on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes. Beta Research Preview** The Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, A"
-  },
-  {
-   "repo": "google/or-tools",
-   "desc": "Google's Operations Research tools:",
-   "lang": "C++",
-   "stars": "2,132",
-   "topics": [
-    "combinatorial-optimization",
-    "linear-programming",
-    "operations-research",
-    "optimization",
-    "or-tools"
-   ],
-   "total_stars": 16903,
-   "homepage": "https://developers.google.com/optimization/",
-   "readme": "OR-Tools - Google Optimization Tools \\ \\ \\ Google's software suite for combinatorial optimization. Table of Contents About OR-Tools Codemap Installation Quick Start Documentation Contributing License About OR-Tools Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems. The suite contains: Two constraint programming solver (CP* and CP-SAT). Two linear programming solvers (Glop and PDLP). Wrappers around commercial and other open source solvers, including mixed integer solvers (MPSolver and MathOpt). Bin packing, set covering, and knapsack algorithms. Algorithms for the Traveling Salesman Problem and Veh"
   },
   {
    "repo": "opendatalab/MinerU",
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "lang": "Python",
-   "stars": "3,455",
+   "stars": "3,770",
    "topics": [
     "ai4science",
     "document-analysis",
@@ -282,9 +105,111 @@
     "iwork",
     "layout-analysis"
    ],
-   "total_stars": 89065,
+   "total_stars": 89787,
    "homepage": "https://opendatalab.github.io/MinerU/",
    "readme": "name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDF/OFD files, images, and office documents into **AI-ready Markdown and struct"
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
+   "lang": "Python",
+   "stars": "2,790",
+   "topics": [
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic"
+   ],
+   "total_stars": 9625,
+   "homepage": "https://cccrafts.ai",
+   "readme": "LinkedIn Marketing Skills for Claude Code and Codex Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. On another platform too?** The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow. Install Pick whichever way you use Claude Code or Codex: Codex CLI To test a local clone before publishing changes: claude.ai (web) Open claude.ai and click **Customize** in the sidebar Open the **Plugins*"
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars": "2,399",
+   "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake"
+   ],
+   "total_stars": 103574,
+   "homepage": "https://deeplivecam.net/",
+   "readme": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design. We are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add "
+  },
+  {
+   "repo": "anhao/ai-pose-gallery-zh",
+   "desc": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao,",
+   "lang": "TypeScript",
+   "stars": "2,377",
+   "topics": [
+    "ai-art",
+    "character-design",
+    "character-reference",
+    "character-sheet",
+    "chinese",
+    "cloudflare-pages"
+   ],
+   "total_stars": 13398,
+   "homepage": "https://ai-pose-gallery.anhao.app",
+   "readme": "AI 角色参考与合成工作台 · 中文版（4合1） 中文** | 한국어 原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图**，支持 **中文 / English / ไทย / 한국어** 四语界面，内置 **零安装 Remote MCP 服务（`/mcp`）**、**角色卡创作台（`/character-studio`）**、**双模式 AI 角色合成工作台** 与 **原生 ComfyUI 自定义节点插件（`custom_nodes`）**。 手机端预览 在线演示：** Remote MCP 端点（零安装直连）：** `https://ai-pose-gallery.anhao.app/mcp`（详见下方 Remote MCP 接入指南 或网页端 `/mcp-guide`） 原始站点：** 姿势库（白模）： 姿势深度图库（Depth）： 服装库： 人像库： 原有图库作者：** ギア（@giaaibusi）；二次元服装作者：たき AI（@taki_auto · CharaDB）。 中文版维护：** Anhao · X @anhao_ai GitHub：** ⚠️ **免责声明（必读"
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro",
+   "lang": "C",
+   "stars": "1,662",
+   "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin"
+   ],
+   "total_stars": 4708,
+   "homepage": "",
+   "readme": "echo-dot-assist Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.** The Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across the room and over its own music. Only Alexa goes. In its place runs `hassmic`, a small daemon that Home Assistant finds as an ESPHome device, with no YAML and no add-on. [!CAUTION] Vibecoded, unaudited, your risk.** Code, notes and docs were written by an AI (Claude) in conversation with the author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it can brick the Echo. A mistake in the firewall or the updates could"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "desc": "Autonomous Hacking Agent for Red Team",
+   "lang": "Python",
+   "stars": "8,483",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "aof",
+    "autonomous-exploit-testing",
+    "cybersecurity"
+   ],
+   "total_stars": 32171,
+   "homepage": "https://decepticon.red",
+   "readme": "Install Required:** Docker with Compose v2, running. macOS, Linux, WSL2** Windows (PowerShell)** `onboard` sets up your model and API key. Manual install: setup guide. What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published `v2.2.2` also includes an optional web dashboard, started with `/web`; current `main` has removed it (#1172). Published `v2.2.2` Compose uses `decepticon-langgraph` and `langgraph dev`. Live source Compose starts `decepticon-quantum-agent` and execs `decepticon-quantum-server`. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. CLI commands, coding agents"
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": "5,078",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "total_stars": 16398,
+   "homepage": "",
+   "readme": "Watch with sound · 40 seconds · 1080p60 · Captions · Credits · Film source Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**. New in 3.1** · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how to build a scene around a single line. Install Studio · Try the edit · Study the cut · Field guide Install Studio For the version in this checkout, copy `skills/cinetic-studio` into your agen"
   }
  ]
 }

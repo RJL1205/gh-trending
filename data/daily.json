@@ -1,14 +1,24 @@
 {
  "since": "daily",
- "fetched_at": "2026-12-30T02:04:51+00:00",
- "changed_at": "2026-12-30T02:04:51+00:00",
- "count": 11,
+ "fetched_at": "2026-12-31T01:51:37+00:00",
+ "changed_at": "2026-12-31T01:51:37+00:00",
+ "count": 16,
  "items": [
+  {
+   "repo": "cursor/plugins",
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars": "2,574",
+   "topics": [],
+   "total_stars": 32766,
+   "homepage": "",
+   "readme": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | Teaching | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. | | `continual-learning` | Continual Learning | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. | | `cursor-team-kit` | Cursor Team K"
+  },
   {
    "repo": "0x0funky/agent-sprite-forge",
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars": "2,086",
+   "stars": "2,326",
    "topics": [
     "agent-skills",
     "antigravity",
@@ -17,15 +27,58 @@
     "gemini",
     "grok"
    ],
-   "total_stars": 13162,
+   "total_stars": 14838,
    "homepage": "",
    "readme": "Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4 The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Grok clip. ▶ Play the game in the film: HUNDRED B"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "1,689",
+   "topics": [],
+   "total_stars": 362457,
+   "homepage": "https://aihero.dev/skills",
+   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
+  },
+  {
+   "repo": "OpenBMB/VoxCPM",
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars": "495",
+   "topics": [
+    "audio",
+    "deeplearning",
+    "minicpm",
+    "multilingual",
+    "python",
+    "pytorch"
+   ],
+   "total_stars": 46748,
+   "homepage": "https://voxcpm.com",
+   "readme": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning English | 中文 👋 Join our community for discussion and support! Feishu &nbsp;|&nbsp; Discord &nbsp;|&nbsp; 📚 MiniCPM Wiki VoxCPM is a **tokenizer-free** Text-to-Speech system that directly generates continuous speech representations via an end-to-end **diffusion autoregressive architecture**, bypassing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2** is the latest major release — a **2B** parameter model trained on **over 2 million hours** of multilingual speech data, now supporting **30 languages**, **Voice Design**, **Controllable Voice Cloning**,"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "lang": "Rust",
+   "stars": "1,065",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+   ],
+   "total_stars": 134049,
+   "homepage": "https://impeccable.style",
+   "readme": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impeccable.style/docs. | Without Impeccable | With Impeccable | |---"
   },
   {
    "repo": "BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
-   "stars": "2,508",
+   "stars": "2,052",
    "topics": [
     "agent",
     "ai",
@@ -34,59 +87,15 @@
     "autonomous-exploit-testing",
     "cybersecurity"
    ],
-   "total_stars": 30492,
+   "total_stars": 32171,
    "homepage": "https://decepticon.red",
-   "readme": "Decepticon — Autonomous Red Team Agent What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published `v2.2.2` Compose uses `decepticon-langgraph` and `langgraph dev`. Live source Compose starts `decepticon-quantum-agent` and execs `decepticon-quantum-server`. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. Decepticon Desktop — Early Access Coming soon to **macOS, Windows, and Linux**. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist →** \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo R"
-  },
-  {
-   "repo": "Thysrael/Horizon",
-   "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-   "lang": "Python",
-   "stars": "1,197",
-   "topics": [
-    "aggregator",
-    "feishu-bot",
-    "llm",
-    "mcp",
-    "news",
-    "openclaw"
-   ],
-   "total_stars": 23861,
-   "homepage": "https://www.horizon1123.top",
-   "readme": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups English** · 简体中文 · 日本語 · Français Screenshots Ranked Daily Briefing Context, Summary & Discussion More Screenshots Terminal Output Feishu Notification Email Delivery WeChat Delivery What's New v2.1.0: Bluesky, GitHub Trending & WeCom Delivery** v2.0.0: Custom Profiles** All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhi"
-  },
-  {
-   "repo": "thisnick/agent-wechat",
-   "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-   "lang": "Rust",
-   "stars": "1,877",
-   "topics": [],
-   "total_stars": 5203,
-   "homepage": "https://thisnick.github.io/agent-wechat/",
-   "readme": "Agent WeChat English | 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation.** 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Official WeChat client chatting with Agent WeChat. Why Agent WeChat No"
-  },
-  {
-   "repo": "shinyobjectz/raea",
-   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-   "lang": "TypeScript",
-   "stars": "295",
-   "topics": [
-    "3d",
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "bevy",
-    "claude-code"
-   ],
-   "total_stars": 7899,
-   "homepage": "https://raea.io",
-   "readme": "raea Render Anything Engine (for Anyone) Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript (the code your AI already writes) and rendered on your own GPU. raea.io · Made in raea · Why raea · Docs · Releases raea releases experimentally and often, so the newest release is always on Releases. The app is unstable for now, especially on Linux and Windows: expect rough edges, and tell us what you hit in an issue, or from your agent with `raea bug`. The app The raea app is where you make video, 3D and games with your AI. You ask in a chat; your own AI (Claude, ChatGPT, Kimi or a local model) writes the raea code and renders it; what it makes lands in"
+   "readme": "Install Required:** Docker with Compose v2, running. macOS, Linux, WSL2** Windows (PowerShell)** `onboard` sets up your model and API key. Manual install: setup guide. What you can install:** The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published `v2.2.2` also includes an optional web dashboard, started with `/web`; current `main` has removed it (#1172). Published `v2.2.2` Compose uses `decepticon-langgraph` and `langgraph dev`. Live source Compose starts `decepticon-quantum-agent` and execs `decepticon-quantum-server`. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer. CLI commands, coding agents"
   },
   {
    "repo": "infiniflow/ragflow",
    "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "lang": "Go",
-   "stars": "280",
+   "stars": "635",
    "topics": [
     "agent-harness",
     "agent-native-database",
@@ -95,75 +104,127 @@
     "agentic-search",
     "ai"
    ],
-   "total_stars": 96711,
+   "total_stars": 97235,
    "homepage": "https://ragflow.io",
    "readme": "Cloud | Documentation | Roadmap | Discord 📕 Table of Contents 💡 What is RAGFlow? 🎮 Get Started 🔥 Latest Updates 🌟 Key Features 🔎 System Architecture 🏠 Local Deployment 📚 Documentation 📜 Roadmap 🏄 Community 🙌 Contributing 💡 What is RAGFlow? RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform complex data into high-fidelity, production-ready AI systems with exceptional efficiency and precisio"
   },
   {
-   "repo": "Panniantong/Agent-Reach",
-   "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-   "lang": "Python",
-   "stars": "1,676",
-   "topics": [
-    "agent-infrastructure",
-    "ai-agent",
-    "ai-search",
-    "automation",
-    "bilibili",
-    "claude-code"
-   ],
-   "total_stars": 130353,
-   "homepage": "https://agent-reach.ai",
-   "readme": "👁️ Agent Reach 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 免费本地安装 · 云端版 简体中文 &ensp; English &ensp; 日本語 &ensp; 한국어 &ensp; Español &ensp; Português&nbsp;(Brasil) &ensp; العربية 💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。 ❤️赞助商 想出现在这里？ 点击展开 Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电"
-  },
-  {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "1,134",
+   "repo": "thisnick/agent-wechat",
+   "desc": "Paused. Updates: thisnick.me/updates",
+   "lang": "HTML",
+   "stars": "1,024",
    "topics": [],
-   "total_stars": 360894,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
+   "total_stars": 5781,
+   "homepage": "https://thisnick.me/updates/?from=github",
+   "readme": "Agent WeChat is paused I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some users reported account restrictions on December 27. Thank you to everyone who tried it, reported problems and sent code. You made it far better than I could have alone. I'm still writing and building. To hear what I work on next, sign up at thisnick.me/updates, or follow me on X: @NicholaiYu. Agent WeChat 已暂停 我已暂停这个项目的开发，并移除了发布版下载。Issue 和 Pull Request 也暂停处理。目前没有更多可以分享的信息。 如果你还在使用已安装的版本，请谨慎：12 月 27 日有用户反馈账号受到限制。 感谢每一位试用、反馈问题和贡献代码的朋友。因为有你们，它比我一个人能做到的好得多。 我还会继续写作、做东西。想知道我接下来做什么，"
   },
   {
-   "repo": "pbakaus/impeccable",
-   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-   "lang": "Rust",
-   "stars": "561",
+   "repo": "coreyhaines31/marketingskills",
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "lang": "JavaScript",
+   "stars": "313",
    "topics": [
     "agent-skills",
-    "ai",
-    "anti-slop",
-    "design",
-    "slop"
+    "ai-agents",
+    "ai-seo",
+    "claude",
+    "claude-code",
+    "claude-code-plugin"
    ],
-   "total_stars": 133076,
-   "homepage": "https://impeccable.style",
-   "readme": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impeccable.style/docs. | Without Impeccable | With Impeccable | |---"
+   "total_stars": 69967,
+   "homepage": "https://marketing-skills.com",
+   "readme": "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the Agent Skills spec. Built by Corey Haines. Need hands-on help? Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing? Check out AI Marketing Training. Want an autonomous AI agent that uses"
   },
   {
-   "repo": "HeyPuter/everything",
-   "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
-   "lang": "JavaScript",
-   "stars": "692",
+   "repo": "opendatalab/MinerU",
+   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "lang": "Python",
+   "stars": "403",
    "topics": [
-    "adobe",
-    "cad",
-    "microsoft",
-    "office",
-    "photoshop",
-    "saas"
+    "ai4science",
+    "document-analysis",
+    "docx",
+    "extract-data",
+    "iwork",
+    "layout-analysis"
    ],
-   "total_stars": 17614,
+   "total_stars": 89787,
+   "homepage": "https://opendatalab.github.io/MinerU/",
+   "readme": "name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDF/OFD files, images, and office documents into **AI-ready Markdown and struct"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": "515",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler"
+   ],
+   "total_stars": 226448,
+   "homepage": "https://firecrawl.dev",
+   "readme": "🔥 Firecrawl** Knowledge infrastructure to make your agents smarter.** Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Firecrawl Local.** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API o"
+  },
+  {
+   "repo": "obra/superpowers",
+   "desc": "An agentic skills framework &amp; software development methodology that works.",
+   "lang": "Shell",
+   "stars": "541",
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills"
+   ],
+   "total_stars": 346163,
    "homepage": "",
-   "readme": "The world’s software. Rebuilt, and open-sourced. English · 简体中文 · Español · 日本語 The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository containing all the applications and tools developed under the project. Office · Collaboration · Creative Tools · Engineering · Productivity · Finance · Business · Developer Tools · Games Getting started Requires Node.js 22.12 or newer. Office Application Alternative to Links &nbsp; Spreadsheet Microsoft Excel, Google Sheets, Apple Numbers Try it &nbsp;|&nbsp; Source &n"
+   "readme": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code Hermes Agent Muse The Basic Workflow When Something Goes Wrong Community What's Inside Philosophy Contributing Updating License Visual companion telemetry How it works It starts from the moment you fire up your coding agent. As soon as it sees that you're building something, "
+  },
+  {
+   "repo": "physicsdolphin/nv-uefi-unlocker",
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack ",
+   "lang": "Rust",
+   "stars": "1,170",
+   "topics": [
+    "ad10x",
+    "ada",
+    "ampere",
+    "ga10x",
+    "gpc",
+    "gpu-unlock"
+   ],
+   "total_stars": 5970,
+   "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+   "readme": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 | English 你的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。** “震惊！老黄刀法还能被回退？？？”** GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ## 解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题**（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 "
+  },
+  {
+   "repo": "yushui2022/Moltskin-Browser",
+   "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+   "lang": "Python",
+   "stars": "520",
+   "topics": [
+    "ai-agent",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "fingerprint-browser",
+    "mcp"
+   ],
+   "total_stars": 2836,
+   "homepage": "https://moltskin.org/zh/",
+   "readme": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**. 🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *\"Clone `https://githu"
   },
   {
    "repo": "NousResearch/hermes-agent",
    "desc": "The agent that grows with you",
    "lang": "Python",
-   "stars": "390",
+   "stars": "776",
    "topics": [
     "ai",
     "ai-agent",
@@ -172,9 +233,19 @@
     "chatgpt",
     "claude"
    ],
-   "total_stars": 277551,
+   "total_stars": 278247,
    "homepage": "https://hermesagent.com",
    "readme": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks into reusable skills. Run it on your laptop or a server and pick up the conversation from your phone. What can Hermes do? Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch with `hermes model` — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output. Lives where you do Telegram, Discord, "
+  },
+  {
+   "repo": "togg53192-cmd/jailbreaks",
+   "desc": "LIST OF ALL MY JAILBREAKS",
+   "lang": "",
+   "stars": "1,164",
+   "topics": [],
+   "total_stars": 33019,
+   "homepage": "",
+   "readme": "Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.** About A working collection of **68 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles. Every file is intended to be complete and paste-ready. No summaries. No partial excerpts. The collection covers: Free stealth models available through OpenCode Zen Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS Closed frontier models including Claude, Gemini, Grok, and Mistral Coding-agen"
   }
  ]
 }
