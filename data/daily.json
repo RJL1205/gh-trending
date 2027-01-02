@@ -1,160 +1,14 @@
 {
  "since": "daily",
- "fetched_at": "2027-01-01T02:00:02+00:00",
- "changed_at": "2027-01-01T02:00:02+00:00",
- "count": 11,
+ "fetched_at": "2027-01-02T02:08:15+00:00",
+ "changed_at": "2027-01-02T02:08:15+00:00",
+ "count": 15,
  "items": [
-  {
-   "repo": "0x0funky/agent-sprite-forge",
-   "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-   "lang": "Python",
-   "stars": "1,260",
-   "topics": [
-    "agent-skills",
-    "antigravity",
-    "claude-code",
-    "codex",
-    "gemini",
-    "grok"
-   ],
-   "total_stars": 15982,
-   "homepage": "",
-   "readme": "Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt | Türkçe Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Eight styles · See it move · Which AI? · Quickstart · What it makes · Prompts · Games · All pages · Changelog https://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4 The scenes, the heroine, the bosses, the gear and the effects in this film were made with ASF (1:52, with sound). Claude directs, Codex paints, some moves follow a Gro"
-  },
-  {
-   "repo": "mattpocock/skills",
-   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-   "lang": "Shell",
-   "stars": "1,489",
-   "topics": [],
-   "total_stars": 363637,
-   "homepage": "https://aihero.dev/skills",
-   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
-  },
-  {
-   "repo": "KeygraphHQ/shannon",
-   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "lang": "TypeScript",
-   "stars": "207",
-   "topics": [
-    "ai-penetration-testing",
-    "ai-security",
-    "api-security",
-    "appsec",
-    "ci-cd",
-    "cybersecurity"
-   ],
-   "total_stars": 56018,
-   "homepage": "https://keygraph.io/",
-   "readme": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks:** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.** This repository is Shannon: the full open-source agent, run locally from your command line.** Launch Shannon The interactive launcher will guide you through setup and your first pentest. [!TIP] AI agents and LLMs:** start with llms.txt for a concise map of this repository, or use "
-  },
-  {
-   "repo": "opendatalab/MinerU",
-   "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-   "lang": "Python",
-   "stars": "968",
-   "topics": [
-    "ai4science",
-    "document-analysis",
-    "docx",
-    "extract-data",
-    "iwork",
-    "layout-analysis"
-   ],
-   "total_stars": 90615,
-   "homepage": "https://opendatalab.github.io/MinerU/",
-   "readme": "name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDF/OFD files, images, and office documents into **AI-ready Markdown and struct"
-  },
-  {
-   "repo": "soxoj/maigret",
-   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-   "lang": "Python",
-   "stars": "152",
-   "topics": [
-    "cli",
-    "cybersecurity",
-    "identification",
-    "information-gathering",
-    "infosec",
-    "investigation"
-   ],
-   "total_stars": 42978,
-   "homepage": "https://maigret.app/gh",
-   "readme": "Maigret English · 简体中文 · Français 📖 Documentation Maigret** collects a dossier on a person **by username only**, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. **AI profiling (demo)**. Sponsors Go beyond account enumeration. WebVetted turns an email or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smart rotation • Anti-block • Non-expiring traffic. Special Offer"
-  },
-  {
-   "repo": "firecrawl/firecrawl",
-   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-   "lang": "TypeScript",
-   "stars": "1,189",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-crawler",
-    "ai-scraping",
-    "ai-search",
-    "crawler"
-   ],
-   "total_stars": 227403,
-   "homepage": "https://firecrawl.dev",
-   "readme": "🔥 Firecrawl** Knowledge infrastructure to make your agents smarter.** Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Firecrawl Local.** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API o"
-  },
-  {
-   "repo": "shinyobjectz/raea",
-   "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-   "lang": "TypeScript",
-   "stars": "318",
-   "topics": [
-    "3d",
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "bevy",
-    "claude-code"
-   ],
-   "total_stars": 9614,
-   "homepage": "https://renderanything.ai",
-   "readme": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`. The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code. Get it Mac (Apple silicon) and Linux (x86_64): Windows 10 and 11, in PowerShell: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1. Linux uses the system's FFmpeg, an"
-  },
-  {
-   "repo": "hatchet-dev/hatchet",
-   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-   "lang": "Go",
-   "stars": "35",
-   "topics": [
-    "concurrency",
-    "dag",
-    "distributed",
-    "distributed-systems",
-    "durable-execution",
-    "event-driven"
-   ],
-   "total_stars": 8784,
-   "homepage": "https://hatchet.run",
-   "readme": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through Hatchet Cloud or self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a"
-  },
-  {
-   "repo": "bytedance/deer-flow",
-   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take ",
-   "lang": "Python",
-   "stars": "376",
-   "topics": [
-    "agent",
-    "agentic",
-    "agentic-framework",
-    "agentic-workflow",
-    "ai",
-    "ai-agents"
-   ],
-   "total_stars": 88307,
-   "homepage": "https://deerflow.tech",
-   "readme": "English | 中文 | 日本語 | Français | Русский | Português | 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥 DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's ma"
-  },
   {
    "repo": "physicsdolphin/nv-uefi-unlocker",
    "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack ",
    "lang": "Rust",
-   "stars": "1,774",
+   "stars": "1,564",
    "topics": [
     "ad10x",
     "ada",
@@ -163,24 +17,234 @@
     "gpc",
     "gpu-unlock"
    ],
-   "total_stars": 7839,
+   "total_stars": 9686,
    "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
-   "readme": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（#449） UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 | English | Türkçe 你的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。** “震惊！老黄刀法还能被回退？？？”** GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ## 解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题**（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Sec"
+   "readme": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ · 文档导航 · Wiki UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（#449） UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 | English | Türkçe | Русский 被阉割核心单元的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。** “震惊！老黄刀法还能被回退？？？”** 新用户走 Wiki 导航 进来：安装、按型号查卡（GPU-Lookup）、排障与术语都在那。 让 Agent 帮忙部署 请把 Agent 部署指南 交给你的 Agent，或直接复制下面这句话： 请根据 https://github.com/physicsdolphin/nv-uefi-unlocker/blob/main/AGENTS.de"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars": "1,051",
+   "topics": [],
+   "total_stars": 364914,
+   "homepage": "https://aihero.dev/skills",
+   "readme": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve. These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter: Sign Up To The Newsletter Installation (30-second setup) A p"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars": "909",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler"
+   ],
+   "total_stars": 228402,
+   "homepage": "https://firecrawl.dev",
+   "readme": "🔥 Firecrawl** Knowledge infrastructure to make your agents smarter.** Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. Firecrawl Local.** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API o"
+  },
+  {
+   "repo": "t8y2/motty",
+   "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "lang": "Go",
+   "stars": "124",
+   "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native"
+   ],
+   "total_stars": 6952,
+   "homepage": "https://motty.page",
+   "readme": "English | 简体中文 | 日本語 | Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen. A browser build also runs from a Docker image, for a NAS, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Sponsors Infistar puts Claude, GPT, Gemini, Grok, DeepSeek and 200+ other models behind one key: official chan"
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "desc": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+   "lang": "Rust",
+   "stars": "45",
+   "topics": [
+    "gguf",
+    "llm",
+    "localai",
+    "mlx",
+    "skill",
+    "unsloth"
+   ],
+   "total_stars": 42502,
+   "homepage": "",
+   "readme": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. `llmfit` inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — plan what your GPU cluster serves, before you launch it.** Point llmfit at a Kubernetes cluster (`llmfit cluster init --kubernetes`), a Ray dashboard, or a hand-written `cluster.toml`. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the same nodes, and shows which GPUs each one takes with an estimate o"
   },
   {
    "repo": "OpenBMB/MiniCPM-o",
    "desc": "See, listen, and speak while thinking and acting.",
    "lang": "Python",
-   "stars": "213",
+   "stars": "362",
    "topics": [
     "minicpm",
     "minicpm-o",
     "minicpm-v",
     "multi-modal"
    ],
-   "total_stars": 28061,
+   "total_stars": 28393,
    "homepage": "",
    "readme": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;|&ensp; 中文 News 🔥🔥🔥 We open source **MiniCPM-o 5.5**. The blog, model weights, and deployment guides are now available! See released resources. 📢📢📢 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **Official Platform** or follow the **API Guide** to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the world's first **native full-duplex omni-modal agent model**. Built on a **35B-A3B MoE"
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "lang": "TypeScript",
+   "stars": "444",
+   "topics": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity"
+   ],
+   "total_stars": 56496,
+   "homepage": "https://keygraph.io/",
+   "readme": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks:** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web applications and APIs. It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.** This repository is Shannon: the full open-source agent, run locally from your command line.** Launch Shannon The interactive launcher will guide you through setup and your first pentest. [!TIP] AI agents and LLMs:** start with llms.txt for a concise map of this repository, or use "
+  },
+  {
+   "repo": "soxoj/maigret",
+   "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+   "lang": "Python",
+   "stars": "684",
+   "topics": [
+    "cli",
+    "cybersecurity",
+    "identification",
+    "information-gathering",
+    "infosec",
+    "investigation"
+   ],
+   "total_stars": 43809,
+   "homepage": "https://maigret.app/gh",
+   "readme": "Maigret English · 简体中文 · Français 📖 Documentation Maigret** collects a dossier on a person **by username only**, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. **AI profiling (demo)**. Sponsors Go beyond account enumeration. WebVetted turns an email or username into a complete identity investigation with deep OSINT enrichment, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smart rotation • Anti-block • Non-expiring traffic. Special Offer"
+  },
+  {
+   "repo": "google/osv-scanner",
+   "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "lang": "Go",
+   "stars": "144",
+   "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools"
+   ],
+   "total_stars": 12665,
+   "homepage": "https://google.github.io/osv-scanner/",
+   "readme": "Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list of dependencies with the vulnerabilities that affect them. OSV-Scanner supports a wide range of project types, package managers and features, including but not limited to: Languages:** C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. Package Managers:** npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. Operating Systems:** Detects vulnerabilities in OS packages on Linux systems. Containers:** Scans container images for vuln"
+  },
+  {
+   "repo": "LadybirdBrowser/ladybird",
+   "desc": "Truly independent web browser",
+   "lang": "Rust",
+   "stars": "161",
+   "topics": [
+    "browser",
+    "browser-engine"
+   ],
+   "total_stars": 73645,
+   "homepage": "https://ladybird.org",
+   "readme": "Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can read the crash report and decide whether to send it. Our privacy policy has the details. Features We aim to build a complete, usable browser for the modern web. Ladybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media. Documents from different sites run in separate r"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "lang": "Python",
+   "stars": "200",
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma"
+   ],
+   "total_stars": 86627,
+   "homepage": "https://unsloth.ai",
+   "readme": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Download from Unsloth or GitHub Releases. Or if you prefer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image `unsloth/unsloth` is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks `irm ... | iex` on a managed PC, use winget. Community: Discord 𝕏 (Twitter) Reddit ⭐ Features Unsloth "
+  },
+  {
+   "repo": "huggingface/speech-to-speech",
+   "desc": "Build voice agents with open-source models",
+   "lang": "Python",
+   "stars": "195",
+   "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech"
+   ],
+   "total_stars": 14783,
+   "homepage": "",
+   "readme": "&nbsp; Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that **runs entirely on your computer**. One command starts a conversation: no API key, no cloud service. The default pipeline is **Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS**, and every stage is swappable. The server speaks the **OpenAI Realtime protocol** over WebSocket and WebRTC, so apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. Quickstart Use CPython 3.11–3.14 (3.11 recommended): Then talk: speak, pause, and the assistant answers through "
+  },
+  {
+   "repo": "hatchet-dev/hatchet",
+   "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "lang": "Go",
+   "stars": "309",
+   "topics": [
+    "concurrency",
+    "dag",
+    "distributed",
+    "distributed-systems",
+    "durable-execution",
+    "event-driven"
+   ],
+   "total_stars": 9159,
+   "homepage": "https://hatchet.run",
+   "readme": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through Hatchet Cloud or self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a"
+  },
+  {
+   "repo": "NVIDIA/SkillEvaluator",
+   "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent eva",
+   "lang": "Python",
+   "stars": "177",
+   "topics": [
+    "agent-evaluation",
+    "agent-plugins",
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents"
+   ],
+   "total_stars": 5930,
+   "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+   "readme": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 **Livestream:** Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins, and measures a skill's effect on task results: start with quality checks, then compare runs with and without a skill. The CI template automates skill quality and security checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the Agent Skills specification. SkillEvaluator is part of the NVIDIA Verified Skills pipeline. Skill Validator Demo Watch on GitHub. https://github.com/user-attachmen"
+  },
+  {
+   "repo": "DavidHDev/react-bits",
+   "desc": "The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "lang": "JavaScript",
+   "stars": "397",
+   "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react"
+   ],
+   "total_stars": 56753,
+   "homepage": "https://reactbits.dev",
+   "readme": "Animated React components for websites people remember. free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro What's inside Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind. | Category | Count | What you'll find | | ---------------------------------------------------------- | ----: | ----------------------------------------------------------------- | | Text Animations | 33 | Split text, typewriters, rotating words and scroll reveals | | Animations | 39 | Cursor effects, hover interactions, borders and image effects | | C"
   }
  ]
 }
